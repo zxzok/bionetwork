@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-11-21T12:03:29.439422Z",
+      "created": "2026-11-30T22:41:47.515055Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-21T12:03:29.492532Z",
+      "last_modified": "2026-11-30T22:41:47.522891Z",
       "mimetype": null,
       "name": "examples",
       "path": "examples",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-11-21T12:03:29.494066Z",
+      "created": "2026-11-30T22:41:47.523239Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-21T12:03:29.769941Z",
+      "last_modified": "2026-11-30T22:41:47.581592Z",
       "mimetype": null,
       "name": "practice",
       "path": "practice",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-11-21T12:03:29.439194Z",
+  "created": "2026-11-30T22:41:47.514984Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-11-21T12:03:29.494101Z",
+  "last_modified": "2026-11-30T22:41:47.523247Z",
   "mimetype": null,
   "name": "",
   "path": "",

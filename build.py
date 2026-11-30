@@ -992,7 +992,7 @@ def build_search(papers, resources, terms):
         qs = [q for v in quiz_file(f"V{ser['n']}").values() for q in v]
         if qs:
             idx.append({"t": f"第 {ser['n']} 讲测验：{ser['title']}", "u": f"quiz-V{ser['n']}.html", "k": "课程视频", "d": f"{len(qs)} 题",
-                        "s": "题目只考这一讲视频里讲过的内容", "x": plain_text(" ".join(str(q.get("q", "")) for q in qs), 2000)})
+                        "s": f'题目只考这一讲{"视频" if any(e["ready"] for e in ser["episodes"]) else "课上"}讲过的内容', "x": plain_text(" ".join(str(q.get("q", "")) for q in qs), 2000)})
     secs = project_sections()
     if secs:
         idx.append({"t": "课程论文选题", "u": "project.html", "k": "课程论文", "d": f"{len(secs)} 个题目", "s": "课程论文的题目、公开数据集、要求与评分",
@@ -1040,6 +1040,11 @@ def courses_home():
             + ('　<a href="project.html">课程论文选题 →</a>' if (CONTENT / "project.md").exists() else "") + '</p></section>')
 
 
+def soon_label(s):
+    """Label for episodes without a video: 制作中 while a series is partly out, 待上线 for an outline-only series."""
+    return "制作中" if any(x["ready"] for x in s["episodes"]) else "待上线"
+
+
 def build_courses():
     """课程视频: the lecture series, one player with a per-lesson playlist (data: content/lectures.json, see tools/lectures.py)."""
     f = CONTENT / "lectures.json"
@@ -1056,7 +1061,7 @@ def build_courses():
         n = f'<span class="cv-num">{e["ep"]:02d}</span>'
         if not e["ready"]:
             return (f'<li class="cv-ep soon"><span class="cv-ep-in">{n}<span class="cv-thumb blank" aria-hidden="true"></span>'
-                    f'<span class="cv-ep-t">{E(e["title"])}<small>制作中</small></span></span></li>')
+                    f'<span class="cv-ep-t">{E(e["title"])}<small>{soon_label(s)}</small></span></span></li>')
         return (f'<li class="cv-ep"><a class="cv-ep-in" href="#{e["id"]}" data-ep="{e["id"]}">{n}'
                 f'<span class="cv-thumb"><img src="media/lectures/{e["id"]}.jpg" alt="" loading="lazy" width="320" height="180"><span class="cv-bar"><i></i></span></span>'
                 f'<span class="cv-ep-t">{E(e["title"])}<small>{hms(e["duration"])}<span class="cv-done" aria-label="已看完">已看完</span></small></span></a></li>')
@@ -1065,9 +1070,10 @@ def build_courses():
     for s in series:
         r = [e for e in s["episodes"] if e["ready"]]
         dur = sum(e.get("duration") or 0 for e in r)
-        stat = f'{len(r)} 集 · {hms(dur, True)}' + (f' · 另有 {len(s["episodes"]) - len(r)} 集制作中' if len(r) < len(s["episodes"]) else "")
+        stat = (f'{len(r)} 集 · {hms(dur, True)}' + (f' · 另有 {len(s["episodes"]) - len(r)} 集制作中' if len(r) < len(s["episodes"]) else "")
+                if r else f'{len(s["episodes"])} 集 · 视频待上线')
         tabs.append(f'<button class="cv-tab" type="button" role="tab" data-series="{s["n"]}" aria-selected="{"true" if s is first else "false"}"'
-                    f'{" disabled" if not r else ""}><span class="cv-tab-n">第 {s["n"]} 讲</span><b>{E(s["title"])}</b>'
+                    f'><span class="cv-tab-n">第 {s["n"]} 讲</span><b>{E(s["title"])}</b>'
                     f'<small>{stat}</small><span class="cv-meter" aria-hidden="true"><i></i></span></button>')
 
     lists = []
@@ -1075,7 +1081,10 @@ def build_courses():
         rel = "".join(f'<a href="{t}.html">{E(ttitle(t))}</a>' for t in s["topics"] if t in TMETA)
         lists.append(f'<div class="cv-pl" data-series="{s["n"]}"{"" if s is first else " hidden"}>'
                      f'<div class="cv-pl-head"><span class="cv-pl-n">第 {s["n"]} 讲 · {E(s["en"])}</span><h2>{E(s["title"])}</h2>'
-                     f'<p>{E(s["dek"])}</p><p class="cv-pl-prog" data-prog="{s["n"]}"></p></div>'
+                     f'<p>{E(s["dek"])}</p>'
+                     + ('' if any(e["ready"] for e in s["episodes"]) else
+                        '<p class="small">本讲视频暂未上线。下面是分集大纲，可以先阅读配套专题、做本讲测验。</p>')
+                     + f'<p class="cv-pl-prog" data-prog="{s["n"]}"></p></div>'
                      f'<ol class="cv-eps">{"".join(ep_item(s, e) for e in s["episodes"])}</ol>'
                      + (f'<div class="cv-rel"><b>配套阅读</b>{rel}</div>' if rel else "") + '</div>')
 
@@ -1086,7 +1095,7 @@ def build_courses():
             what = e["content"] or e["points"]
             t = (f'<a href="#{e["id"]}" data-ep="{e["id"]}">{E(e["full_title"] or e["title"])}</a>' if e["ready"] else E(e["full_title"] or e["title"]))
             rows.append(f'<tr><td class="cv-c-n">{e["ep"]}</td><td class="cv-c-t">{t}</td><td class="cv-c-w">{E(what)}</td>'
-                        f'<td class="cv-c-p">{E(e["ppt"])}</td><td class="cv-c-d">{hms(e["duration"]) if e["ready"] else "制作中"}</td></tr>')
+                        f'<td class="cv-c-p">{E(e["ppt"])}</td><td class="cv-c-d">{hms(e["duration"]) if e["ready"] else soon_label(s)}</td></tr>')
         syl.append(f'<h3 id="syllabus-{s["n"]}"><span>第 {s["n"]} 讲</span>{E(s["title"])}</h3><div class="table-wrap"><table class="cv-syl">'
                    '<thead><tr><th>集</th><th>标题</th><th>内容</th><th>课件页</th><th>时长</th></tr></thead>'
                    f'<tbody>{"".join(rows)}</tbody></table></div>')
@@ -1322,9 +1331,13 @@ def build_quizzes():
         if not qs:
             continue
         lv = quiz_levels(qs)
+        if any(e["ready"] for e in s["episodes"]):
+            dek, meta3 = "题目只考这一讲视频里讲过的内容，可以边看边做。", ("视频", f'<a href="courses.html#{s["episodes"][0]["id"]}">观看本讲视频</a>')
+        else:
+            dek, meta3 = "题目只考这一讲课上讲过的内容。本讲视频暂未上线。", ("分集", f'<a href="courses.html#syllabus-{s["n"]}">查看分集大纲</a>')
         body = (doc_head(['<a href="courses.html">课程视频</a>', f'<a href="courses.html#syllabus-{s["n"]}">第 {s["n"]} 讲 {E(s["title"])}</a>'],
                          f'<b>Lecture quiz</b><span>{E(s["en"])}</span>', f"第 {s['n']} 讲测验：{s['title']}",
-                         "题目只考这一讲视频里讲过的内容，可以边看边做。", [("题量", f"{len(qs)} 题"), ("难度", lv), ("视频", f'<a href="courses.html#{s["episodes"][0]["id"]}">观看本讲视频</a>')])
+                         dek, [("题量", f"{len(qs)} 题"), ("难度", lv), meta3])
                 + QUIZ_HELP + f'<section class="block">{quiz_box(qid, qid, "post", len(qs))}</section>' + quiz_script({qid: quiz_js(qs)}))
         write_page(f"quiz-{qid}.html", f"第 {s['n']} 讲测验 · {s['title']}", f"课程视频第 {s['n']} 讲《{s['title']}》测验", "courses", body, with_rail=False)
 
@@ -1340,7 +1353,7 @@ def course_quiz_panels(series):
         data[qid] = quiz_js(qs)
         out.append(f'<details class="cv-qz" data-series="{s["n"]}"{"" if s is series[0] else " hidden"}>'
                    f'<summary data-lec="{qid}"><b>本讲测验</b><span>第 {s["n"]} 讲 {E(s["title"])} · {len(qs)} 题</span></summary>'
-                   f'<div class="cv-qz-body"><p class="small">题目只考这一讲视频里讲过的内容。选择后立即显示对错与解析；作答记录只保存在本浏览器。'
+                   f'<div class="cv-qz-body"><p class="small">题目只考这一讲{"视频" if any(e["ready"] for e in s["episodes"]) else "课上"}讲过的内容。选择后立即显示对错与解析；作答记录只保存在本浏览器。'
                    f'<a href="quiz-{qid}.html">在单独页面中打开 →</a></p>{quiz_box(qid, qid, "post", len(qs))}</div></details>')
     if not out:
         return ""

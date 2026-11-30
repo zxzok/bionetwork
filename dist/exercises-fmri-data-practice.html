@@ -1,0 +1,497 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>动手练习 · fMRI 数据与脑网络分析实践 · 生物医学网络科学</title><meta name="description" content="fMRI 数据与脑网络分析实践：可在浏览器中运行并自动核对的练习"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Serif+SC:wght@600;700&display=swap"><link rel="stylesheet" href="assets/css/site.css?v=27b56190"><script>try{var t=localStorage.getItem("bcna:theme");if(t)document.documentElement.setAttribute("data-theme",JSON.parse(t))}catch(e){}</script></head><body class="dom-brain"><header class="topbar"><div class="topbar-inner"><button class="menu-btn" type="button" aria-label="打开知识目录" aria-expanded="false">☰ 目录</button><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" opacity=".55"><line x1="6" y1="7" x2="18" y2="5"/><line x1="6" y1="7" x2="13" y2="19"/><line x1="18" y1="5" x2="13" y2="19"/><line x1="18" y1="5" x2="22" y2="15"/><line x1="13" y1="19" x2="22" y2="15"/></g><circle cx="6" cy="7" r="3" fill="#3047c2"/><circle cx="18" cy="5" r="2.4" fill="#3047c2"/><circle cx="13" cy="19" r="4" fill="#d9661f"/><circle cx="22" cy="15" r="2.2" fill="#3047c2"/></svg><span>生物医学网络科学<small>Biomedical Network Science</small></span></a><nav class="topnav" aria-label="主导航"><a href="index.html">首页</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html" aria-current="page">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a></nav><form class="top-search" action="search.html" role="search"><input type="search" name="q" placeholder="搜索概念、算法、论文…" aria-label="站内搜索"></form><button class="theme-btn" type="button" aria-label="切换深浅色">◐</button></div></header><div class="shell"><nav class="rail tree" aria-label="知识体系"><details class="dom-theory"><summary>网络基础理论</summary><ol><li><a href="d-theory.html">领域概览</a></li><li><a href="network-basics.html" data-lec="L01">复杂系统与网络的数学表示</a></li><li><a href="network-metrics.html" data-lec="L02">网络结构指标与随机图</a></li><li><a href="network-models.html" data-lec="L03">小世界与无标度网络模型</a></li><li><a href="community-structure.html" data-lec="L04">社团结构与社区发现</a></li><li><a href="degree-correlations.html">度相关性与网络结构的高阶统计</a></li><li><a href="network-construction.html">网络构建与统计验证</a></li></ol></details><details class="dom-dynamics"><summary>网络动力学与控制</summary><ol><li><a href="d-dynamics.html">领域概览</a></li><li><a href="spreading.html" data-lec="L05">网络上的传播与免疫</a></li><li><a href="synchronization.html" data-lec="L06">同步与协同动力学</a></li><li><a href="robustness.html">网络鲁棒性、渗流与级联失效</a></li><li><a href="controllability.html" data-lec="L07">网络可控性与稳定性</a></li></ol></details><details class="dom-brain" open><summary>脑网络与连接组</summary><ol><li><a href="d-brain.html">领域概览</a></li><li><a href="brain-connectome.html" data-lec="L09">脑连接组：结构与功能连接</a></li><li><a href="dynamic-brain-networks.html" data-lec="L10">动态功能连接与多层脑网络</a></li><li><a href="fmri-data-practice.html" data-lec="L17">fMRI 数据与脑网络分析实践</a><ol class="sub"><li><a href="fmri-data-practice.bold-signal.html"><span class="n">01</span>BOLD 信号与神经血管耦合</a></li><li><a href="fmri-data-practice.hrf-design.html"><span class="n">02</span>血流动力学响应与实验设计</a></li><li><a href="fmri-data-practice.glm.html"><span class="n">03</span>一般线性模型与组水平推断</a></li><li><a href="fmri-data-practice.task-rest-naturalistic.html"><span class="n">04</span>任务态、静息态与自然观影</a></li><li><a href="fmri-data-practice.preprocessing-pipeline.html"><span class="n">05</span>预处理流程</a></li><li><a href="fmri-data-practice.motion-denoising.html"><span class="n">06</span>头动与去噪</a></li><li><a href="fmri-data-practice.data-formats.html"><span class="n">07</span>数据格式：DICOM、NIfTI 与 BIDS</a></li><li><a href="fmri-data-practice.tool-ecosystem.html"><span class="n">08</span>分析工具生态</a></li><li><a href="fmri-data-practice.nilearn-pipeline.html"><span class="n">09</span>从 4D 影像到连接矩阵</a></li><li><a href="fmri-data-practice.group-inference-pitfalls.html"><span class="n">10</span>组间比较与预测建模的统计陷阱</a></li><li><a href="fmri-data-practice.open-data.html"><span class="n">11</span>公开数据资源与使用规范</a></li><li><a href="fmri-data-practice.methods-reporting.html"><span class="n">12</span>方法部分怎么写</a></li><li><a href="fmri-data-practice.derivations.html"><span class="n">13</span>数学推导与算法</a></li><li><a href="fmri-data-practice.frontiers.html"><span class="n">14</span>研究前沿与开放问题</a></li><li><a href="fmri-data-practice.biomedical.html"><span class="n">15</span>生物医学应用</a></li><li><a href="fmri-data-practice.limitations.html"><span class="n">16</span>适用范围与常见误用</a></li></ol></li></ol></details><details class="dom-symptom"><summary>症状网络与网络精神病学</summary><ol><li><a href="d-symptom.html">领域概览</a></li><li><a href="symptom-networks.html" data-lec="L11">症状网络与网络精神病学</a></li></ol></details><details class="dom-molecular"><summary>分子网络与基因调控</summary><ol><li><a href="d-molecular.html">领域概览</a></li><li><a href="molecular-networks.html" data-lec="L12">生物分子网络与拓扑特征</a></li><li><a href="gene-network-inference.html" data-lec="L13">基因调控网络推断与共表达分析</a></li></ol></details><details class="dom-medicine"><summary>网络医学与药物网络</summary><ol><li><a href="d-medicine.html">领域概览</a></li><li><a href="network-medicine.html" data-lec="L14">疾病模块、网络邻近度与药物重定位</a></li></ol></details><details class="dom-methods"><summary>计算方法与研究规范</summary><ol><li><a href="d-methods.html">领域概览</a></li><li><a href="analysis-workflow.html" data-lec="L08">网络分析流程与 NetworkX 实践</a></li><li><a href="reproducible-research.html" data-lec="L15">研究问题、可复现分析与敏感性分析</a></li><li><a href="reporting-frontiers.html" data-lec="L16">结果呈现与研究前沿</a></li></ol></details><div class="tree-links"><a href="index.html">首页</a><a href="lab.html">可视化实验室</a><a href="code.html">计算方法与代码库</a><a href="papers.html">文献知识库</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="search.html">站内搜索</a><a href="about.html">关于本站</a></div></nav><main id="main"><header class="doc-head"><nav class="crumb"><a href="d-brain.html">脑网络与连接组</a> <span class="sep">/</span> <a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a></nav><div class="eyebrow" style="margin-top:14px"><b>Exercises</b><span>fMRI data in practice: from scanner to connectivity matrix</span></div><h1>动手练习：fMRI 数据与脑网络分析实践</h1><p class="dek">每个任务给出说明、起始代码和自动核对；可以直接在浏览器中运行，也可以下载 Notebook 在本地完成。</p><dl class="doc-meta"><div><dt>任务</dt><dd>6 个</dd></div><div><dt>下载</dt><dd><a href="notebooks/exercises-fmri-data-practice.ipynb" download>学生版 Notebook</a> · <a href="notebooks/exercises-fmri-data-practice-solution.ipynb" download>答案版 Notebook</a> · 数据：<a href="data/devfmri_schaefer100_ts.csv" download>devfmri_schaefer100_ts.csv</a>、<a href="data/devfmri_confounds.csv" download>devfmri_confounds.csv</a>、<a href="data/devfmri_participants.csv" download>devfmri_participants.csv</a>、<a href="data/devfmri_schaefer100_nodes.csv" download>devfmri_schaefer100_nodes.csv</a></dd></div><div><dt>浏览器</dt><dd><a class="lite-link" href="lite/notebooks/index.html?path=practice/exercises-fmri-data-practice.ipynb" target="_blank" rel="noopener">在 JupyterLite 中打开 ↗</a></dd></div></dl></header><section class="block ex-intro"><p class="small"><span class="py-status">首次运行需加载 Python 环境（约 20–40 秒），之后每次运行只需一两秒。各任务共享同一个 Python 会话。</span></p><ol class="ex-toc"><li><a href="#task-1">由头动参数计算帧位移 FD</a></li><li><a href="#task-2">剔帧（scrubbing）与被试排除</a></li><li><a href="#task-3">混杂回归与功能连接矩阵</a></li><li><a href="#task-4">组间比较：逐边线性模型、头动协变量与 FDR</a></li><li><a href="#task-5">分类：普通准确率、平衡准确率与多数类基线</a></li><li><a href="#task-6">开放小分析：两种去噪方案下的 QC-FC</a></li></ol></section><section class="block ex-task" id="task-1"><h2><span class="tag">Task 1</span>由头动参数计算帧位移 FD</h2><div class="prose"><p>本练习全部使用真实数据：nilearn 提供的发育 fMRI 数据集（OpenNeuro
+ds000228，Richardson 等, 2018；fMRIPrep 预处理并降采样到 4 mm，CC BY
+4.0）中的 40 人——31 名 3–4 岁儿童、9 名 19–39
+岁成人，扫描时都在观看同一段动画短片，每人 168 个时间点，TR = 2 s。setup
+已读入四个文件（来源与提取方法见 <code>data/SOURCES.md</code>
+和本专题的<a
+href="case-fmri-data-practice.html">真实数据案例</a>）：</p>
+<ul>
+<li><code>BOLD</code>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>×</mo><mn>168</mn><mo>×</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">40\times168\times100</annotation></semantics></math>，Schaefer
+100
+区图谱每个脑区的平均信号，单位是相对该脑区均值的百分比信号变化；<strong>没有做任何去噪</strong>；</li>
+<li><code>motion</code>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>×</mo><mn>168</mn><mo>×</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">40\times168\times6</annotation></semantics></math>，fMRIPrep
+估计的头动参数，3 个平移（mm）和 3 个旋转（弧度）；</li>
+<li><code>fd_given</code>：fMRIPrep
+算好的帧位移；<code>child</code>：是否为儿童（布尔数组）。</li>
+</ul>
+<p>帧位移（framewise displacement，Power 等,
+2012）衡量相邻两帧之间头部移动了多少：
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">F</mi><mi mathvariant="normal">D</mi></mrow><mi>t</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><msub><mi>x</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">|</mo><mi>+</mi><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><msub><mi>y</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">|</mo><mi>+</mi><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><msub><mi>z</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">|</mo><mi>+</mi><mi>r</mi><mrow><mo stretchy="true" form="prefix">(</mo><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><msub><mi>α</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">|</mo><mi>+</mi><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><msub><mi>β</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">|</mo><mi>+</mi><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><msub><mi>γ</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">|</mo><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>r</mi><mo>=</mo><mn>50</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">mm</mtext><mo>,</mo></mrow><annotation encoding="application/x-tex">\mathrm{FD}_t=|\Delta x_t|+|\Delta y_t|+|\Delta z_t|+r\left(|\Delta\alpha_t|+|\Delta\beta_t|+|\Delta\gamma_t|\right),\qquad r=50\ \text{mm},</annotation></semantics></math>
+其中
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math>
+是与前一帧之差；旋转乘以
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>，相当于把角度换算成半径
+50 mm 球面（约为大脑皮层到头部中心的距离）上的弧长。第 1
+帧没有前一帧，记为 0。</p>
+<p>写函数 <code>framewise_displacement(m, radius=50.0)</code>（输入
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>×</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">T\times6</annotation></semantics></math>，返回长度
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+的数组），算出全部被试的
+<code>fd</code>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>×</mo><mn>168</mn></mrow><annotation encoding="application/x-tex">40\times168</annotation></semantics></math>）、每人的平均
+FD <code>mean_fd</code>（对全部 168 帧取平均），以及与数据中 FD
+列的最大绝对差 <code>max_diff</code>。</p>
+<p>期望看到：<code>max_diff</code> 小于 0.001
+mm（差别来自头动参数存储时的四舍五入）；儿童平均 FD 约 0.36 mm，成人约
+0.21 mm，有 3 名儿童超过 0.9 mm。儿童的 FD
+不仅均值大，离散度也大得多：方差齐性
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+检验
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>≈</mo><mn>0.15</mn></mrow><annotation encoding="application/x-tex">p\approx0.15</annotation></semantics></math>，Welch
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+检验
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>≈</mo><mn>0.04</mn></mrow><annotation encoding="application/x-tex">p\approx0.04</annotation></semantics></math>。“头动差异不显著”本来就不是可以忽略头动的理由，何况结论还取决于检验方法——见<a
+href="fmri-data-practice.motion-denoising.html">头动与去噪</a>。</p></div><details class="ex-hint"><summary>提示</summary><div class="prose"><p><code>d = np.abs(np.diff(m, axis=0))</code>，再把
+<code>d[:, 3:]</code> 乘以 <code>radius</code>，按行求和后在最前面补一个
+0。</p></div></details><details class="ex-setup"><summary>准备代码（运行时自动执行）</summary><div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy <span class="im">import</span> stats</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>ts <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/devfmri_schaefer100_ts.csv&quot;</span>)</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>conf <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/devfmri_confounds.csv&quot;</span>)</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>part <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/devfmri_participants.csv&quot;</span>)</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>nodes <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/devfmri_schaefer100_nodes.csv&quot;</span>)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>subs <span class="op">=</span> part[<span class="st">&quot;participant_id&quot;</span>].tolist()</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>n_sub, T, N <span class="op">=</span> <span class="bu">len</span>(subs), <span class="dv">168</span>, <span class="dv">100</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="cf">assert</span> ts[<span class="st">&quot;participant_id&quot;</span>].unique().tolist() <span class="op">==</span> subs <span class="kw">and</span> conf[<span class="st">&quot;participant_id&quot;</span>].unique().tolist() <span class="op">==</span> subs</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>BOLD <span class="op">=</span> ts.iloc[:, <span class="dv">2</span>:].to_numpy().reshape(n_sub, T, N)        <span class="co"># 被试 × 时间 × 脑区（百分比信号变化）</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>MOTION <span class="op">=</span> [<span class="st">&quot;trans_x&quot;</span>, <span class="st">&quot;trans_y&quot;</span>, <span class="st">&quot;trans_z&quot;</span>, <span class="st">&quot;rot_x&quot;</span>, <span class="st">&quot;rot_y&quot;</span>, <span class="st">&quot;rot_z&quot;</span>]</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>motion <span class="op">=</span> conf[MOTION].to_numpy().reshape(n_sub, T, <span class="dv">6</span>)        <span class="co"># 平移 mm，旋转 弧度</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>fd_given <span class="op">=</span> conf[<span class="st">&quot;framewise_displacement&quot;</span>].to_numpy().reshape(n_sub, T)</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>child <span class="op">=</span> (part[<span class="st">&quot;group&quot;</span>] <span class="op">==</span> <span class="st">&quot;child&quot;</span>).to_numpy()</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;</span><span class="sc">%d</span><span class="st"> 名被试（儿童 </span><span class="sc">%d</span><span class="st">、成人 </span><span class="sc">%d</span><span class="st">），每人 </span><span class="sc">%d</span><span class="st"> 个时间点 × </span><span class="sc">%d</span><span class="st"> 个脑区&quot;</span> <span class="op">%</span> (n_sub, child.<span class="bu">sum</span>(), (<span class="op">~</span>child).<span class="bu">sum</span>(), T, N))</span></code></pre></div>
+</details><div class="cell ex-cell" data-task="0"><div class="cell-head"><h3>你的代码</h3><div><button class="btn run" type="button">在浏览器中运行</button> <button class="btn ghost reset" type="button">还原</button> <button class="btn ghost copy" type="button">复制</button></div></div><textarea rows="9" spellcheck="false" aria-label="任务 1 代码">def framewise_displacement(m, radius=50.0):
+    # TODO: 相邻帧差的绝对值；旋转乘以 radius；按行求和；第 1 帧记 0
+    return None
+
+
+fd = None           # TODO: 40 × 168
+mean_fd = None      # TODO: 每人平均 FD
+max_diff = None     # TODO: 与 fd_given 的最大绝对差</textarea><div class="ex-result" aria-live="polite"></div><div class="out" aria-live="polite"></div></div><p class="small">运行时依次执行准备代码、你的代码和自动核对。</p><details class="ex-sol"><summary>查看参考答案</summary><div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> framewise_displacement(m, radius<span class="op">=</span><span class="fl">50.0</span>):</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    d <span class="op">=</span> np.<span class="bu">abs</span>(np.diff(m, axis<span class="op">=</span><span class="dv">0</span>))</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    d[:, <span class="dv">3</span>:] <span class="op">*=</span> radius</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.concatenate([[<span class="fl">0.0</span>], d.<span class="bu">sum</span>(axis<span class="op">=</span><span class="dv">1</span>)])</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>fd <span class="op">=</span> np.array([framewise_displacement(m) <span class="cf">for</span> m <span class="kw">in</span> motion])</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>mean_fd <span class="op">=</span> fd.mean(axis<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>max_diff <span class="op">=</span> np.<span class="bu">abs</span>(fd <span class="op">-</span> fd_given).<span class="bu">max</span>()</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>p_pooled <span class="op">=</span> stats.ttest_ind(mean_fd[child], mean_fd[<span class="op">~</span>child]).pvalue</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>p_welch <span class="op">=</span> stats.ttest_ind(mean_fd[child], mean_fd[<span class="op">~</span>child], equal_var<span class="op">=</span><span class="va">False</span>).pvalue</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;与数据中 FD 列的最大差 </span><span class="sc">%.5f</span><span class="st"> mm&quot;</span> <span class="op">%</span> max_diff)</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;平均 FD：儿童 </span><span class="sc">%.3f</span><span class="st"> mm，成人 </span><span class="sc">%.3f</span><span class="st"> mm（方差齐性 t 检验 p = </span><span class="sc">%.2f</span><span class="st">，Welch t 检验 p = </span><span class="sc">%.2f</span><span class="st">）；超过 0.9 mm 的 </span><span class="sc">%d</span><span class="st"> 人&quot;</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>      <span class="op">%</span> (mean_fd[child].mean(), mean_fd[<span class="op">~</span>child].mean(), p_pooled, p_welch, (mean_fd <span class="op">&gt;</span> <span class="fl">0.9</span>).<span class="bu">sum</span>()))</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>plt.figure(figsize<span class="op">=</span>(<span class="fl">4.5</span>, <span class="fl">3.5</span>))</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> k, (lab, sel) <span class="kw">in</span> <span class="bu">enumerate</span>(((<span class="st">&quot;child&quot;</span>, child), (<span class="st">&quot;adult&quot;</span>, <span class="op">~</span>child))):</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>    plt.scatter(k <span class="op">+</span> <span class="fl">0.08</span> <span class="op">*</span> np.random.default_rng(k).standard_normal(sel.<span class="bu">sum</span>()), mean_fd[sel], s<span class="op">=</span><span class="dv">18</span>)</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>plt.axhline(<span class="fl">0.5</span>, color<span class="op">=</span><span class="st">&quot;gray&quot;</span>, ls<span class="op">=</span><span class="st">&quot;--&quot;</span>)</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>plt.xticks([<span class="dv">0</span>, <span class="dv">1</span>], [<span class="st">&quot;children (3-4 y)&quot;</span>, <span class="st">&quot;adults&quot;</span>])</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">&quot;mean FD (mm)&quot;</span>)</span></code></pre></div>
+<p class="small">参考答案只是一种写法；只要核对通过，其他写法同样正确。</p></details></section><section class="block ex-task" id="task-2"><h2><span class="tag">Task 2</span>剔帧（scrubbing）与被试排除</h2><div class="prose"><p>头动大的帧会带来大幅、全脑同步的信号跳变，回归也去不干净。<strong>剔帧</strong>（scrubbing
+/
+censoring）直接把这些帧删掉。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mrow><mi mathvariant="normal">F</mi><mi mathvariant="normal">D</mi></mrow><mi>t</mi></msub><annotation encoding="application/x-tex">\mathrm{FD}_t</annotation></semantics></math>
+描述的是第
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t-1</annotation></semantics></math>
+帧到第
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+帧之间的移动，所以把超阈值的帧和它前后各一帧一起删掉。</p>
+<ol type="1">
+<li>写函数 <code>censor_mask(f, thr=0.5)</code>：输入一名被试的 FD
+序列，返回布尔数组，<code>True</code> 表示保留；凡是
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">F</mi><mi mathvariant="normal">D</mi></mrow><mi>t</mi></msub><mo>&gt;</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\mathrm{FD}_t&gt;0.5</annotation></semantics></math>
+mm 的帧，删掉第
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t-1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t+1</annotation></semantics></math>
+帧；</li>
+<li>用数据里的 <code>fd_given</code>（保证大家结果一致）算出
+<code>keep</code>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>×</mo><mn>168</mn></mrow><annotation encoding="application/x-tex">40\times168</annotation></semantics></math>
+布尔数组）和每人保留帧的比例 <code>frac_kept</code>；</li>
+<li>按规则排除被试：平均 FD &gt; 0.5 mm，或保留帧不足 50%，得到布尔数组
+<code>use</code>（<code>True</code> = 进入后续分析）。</li>
+</ol>
+<p>期望看到：保留比例从约 10% 到 100% 不等；排除 6 人（5 名儿童、1
+名成人），剩下 26 名儿童、8 名成人。</p>
+<p>想一想：被排除的几乎都是最小、最好动的孩子，剩下的儿童还能代表“3–4
+岁儿童”吗？阈值 0.5 mm、50% 都是惯例，不是定律，换成 0.2 mm 或 70%
+会怎样？结论对这些选择敏感时，应作为敏感性分析报告（见<a
+href="fmri-data-practice.motion-denoising.html">头动与去噪</a>）。</p></div><details class="ex-hint"><summary>提示</summary><div class="prose"><p><code>bad = f &gt; thr</code>；<code>drop = bad.copy()</code>；<code>drop[:-1] |= bad[1:]</code>
+删前一帧，<code>drop[1:] |= bad[:-1]</code> 删后一帧。</p></div></details><div class="cell ex-cell" data-task="1"><div class="cell-head"><h3>你的代码</h3><div><button class="btn run" type="button">在浏览器中运行</button> <button class="btn ghost reset" type="button">还原</button> <button class="btn ghost copy" type="button">复制</button></div></div><textarea rows="9" spellcheck="false" aria-label="任务 2 代码">def censor_mask(f, thr=0.5):
+    # TODO: 返回布尔数组，True = 保留
+    return None
+
+
+keep = None         # TODO: 40 × 168
+frac_kept = None    # TODO
+use = None          # TODO: 平均 FD &lt;= 0.5 且保留比例 &gt;= 0.5</textarea><div class="ex-result" aria-live="polite"></div><div class="out" aria-live="polite"></div></div><p class="small">运行时依次执行准备代码、你的代码和自动核对。</p><details class="ex-sol"><summary>查看参考答案</summary><div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> censor_mask(f, thr<span class="op">=</span><span class="fl">0.5</span>):</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    bad <span class="op">=</span> f <span class="op">&gt;</span> thr</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    drop <span class="op">=</span> bad.copy()</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    drop[:<span class="op">-</span><span class="dv">1</span>] <span class="op">|=</span> bad[<span class="dv">1</span>:]</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    drop[<span class="dv">1</span>:] <span class="op">|=</span> bad[:<span class="op">-</span><span class="dv">1</span>]</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="op">~</span>drop</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>keep <span class="op">=</span> np.array([censor_mask(f) <span class="cf">for</span> f <span class="kw">in</span> fd_given])</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>frac_kept <span class="op">=</span> keep.mean(axis<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>use <span class="op">=</span> (fd_given.mean(axis<span class="op">=</span><span class="dv">1</span>) <span class="op">&lt;=</span> <span class="fl">0.5</span>) <span class="op">&amp;</span> (frac_kept <span class="op">&gt;=</span> <span class="fl">0.5</span>)</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;保留帧比例：最低 </span><span class="sc">%.2f</span><span class="st">，中位数 </span><span class="sc">%.2f</span><span class="st">&quot;</span> <span class="op">%</span> (frac_kept.<span class="bu">min</span>(), np.median(frac_kept)))</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;排除：&quot;</span>, [s <span class="cf">for</span> s, u <span class="kw">in</span> <span class="bu">zip</span>(subs, use) <span class="cf">if</span> <span class="kw">not</span> u])</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;剩余：儿童 </span><span class="sc">%d</span><span class="st">，成人 </span><span class="sc">%d</span><span class="st">&quot;</span> <span class="op">%</span> ((use <span class="op">&amp;</span> child).<span class="bu">sum</span>(), (use <span class="op">&amp;</span> <span class="op">~</span>child).<span class="bu">sum</span>()))</span></code></pre></div>
+<p class="small">参考答案只是一种写法；只要核对通过，其他写法同样正确。</p></details></section><section class="block ex-task" id="task-3"><h2><span class="tag">Task 3</span>混杂回归与功能连接矩阵</h2><div class="prose"><p>对任务 2 保留下来的 34
+人，用回归去掉与神经活动无关的信号，再算功能连接（见<a
+href="fmri-data-practice.nilearn-pipeline.html">从 4D
+影像到连接矩阵</a>）。</p>
+<ol type="1">
+<li>写函数 <code>confound_design(m, ph)</code>：输入一名被试的头动参数
+<code>m</code>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>×</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">T\times6</annotation></semantics></math>）和白质、脑脊液信号
+<code>ph</code>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>×</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">T\times2</annotation></semantics></math>），返回
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>×</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">T\times28</annotation></semantics></math>
+的设计矩阵，列为：截距；线性趋势 <code>np.linspace(-1, 1, T)</code>；6
+个头动参数；它们的一阶差分（与前一帧之差，第 1 行为 0）；这 12
+列的平方（合称 <strong>24 参数模型</strong>，Friston 24 / Satterthwaite
+等, 2013）；白质、脑脊液信号；</li>
+<li>写函数 <code>denoise(Y, D, k)</code>：只用保留帧（<code>k</code> 为
+<code>True</code> 的行）做最小二乘拟合
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>D</mi><mi>β</mi><mo>+</mo><mi>E</mi></mrow><annotation encoding="application/x-tex">Y=D\beta+E</annotation></semantics></math>，返回保留帧上的残差
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>；</li>
+<li>对每名保留的被试（按 <code>sub_use</code>
+的顺序）计算残差的相关矩阵，取上三角（<code>iu</code>，共 4950 条边）做
+Fisher
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>z</mi><annotation encoding="application/x-tex">z</annotation></semantics></math>
+变换，存为
+<code>fc_z</code>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>34</mn><mo>×</mo><mn>4950</mn></mrow><annotation encoding="application/x-tex">34\times4950</annotation></semantics></math>）；</li>
+<li>作为对照，只剔帧、不回归（仍减去均值）算一遍相关，比较全部边、全部被试的平均相关
+<code>mean_r_raw</code>（不回归）与
+<code>mean_r_clean</code>（回归后）。</li>
+</ol>
+<p>期望看到：回归前平均相关约 0.34，回归后约
+0.23——白质、脑脊液信号和头动带来的全脑共同成分被去掉了。回归后的平均相关是否“更真实”？这取决于被去掉的共同成分里有多少是神经信号，这正是全局信号回归争议的核心。</p></div><details class="ex-hint"><summary>提示</summary><div class="prose"><p>差分
+<code>np.vstack([np.zeros((1, 6)), np.diff(m, axis=0)])</code>；<code>np.linalg.lstsq(D[k], Y[k], rcond=None)[0]</code>；相关矩阵
+<code>np.corrcoef(E.T)</code>（每一列是一个脑区）。</p></div></details><details class="ex-setup"><summary>准备代码（运行时自动执行）</summary><div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>phys <span class="op">=</span> conf[[<span class="st">&quot;white_matter&quot;</span>, <span class="st">&quot;csf&quot;</span>]].to_numpy().reshape(n_sub, T, <span class="dv">2</span>)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>iu <span class="op">=</span> np.triu_indices(N, <span class="dv">1</span>)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co"># 任务 2 的参考结果，保证后续任务的输入一致</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>_b <span class="op">=</span> fd_given <span class="op">&gt;</span> <span class="fl">0.5</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>_d <span class="op">=</span> _b.copy()</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>_d[:, :<span class="op">-</span><span class="dv">1</span>] <span class="op">|=</span> _b[:, <span class="dv">1</span>:]</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>_d[:, <span class="dv">1</span>:] <span class="op">|=</span> _b[:, :<span class="op">-</span><span class="dv">1</span>]</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>keep_ref <span class="op">=</span> <span class="op">~</span>_d</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>use_ref <span class="op">=</span> (fd_given.mean(axis<span class="op">=</span><span class="dv">1</span>) <span class="op">&lt;=</span> <span class="fl">0.5</span>) <span class="op">&amp;</span> (keep_ref.mean(axis<span class="op">=</span><span class="dv">1</span>) <span class="op">&gt;=</span> <span class="fl">0.5</span>)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>sub_use <span class="op">=</span> np.where(use_ref)[<span class="dv">0</span>]</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;进入分析：</span><span class="sc">%d</span><span class="st"> 人&quot;</span> <span class="op">%</span> <span class="bu">len</span>(sub_use))</span></code></pre></div>
+</details><div class="cell ex-cell" data-task="2"><div class="cell-head"><h3>你的代码</h3><div><button class="btn run" type="button">在浏览器中运行</button> <button class="btn ghost reset" type="button">还原</button> <button class="btn ghost copy" type="button">复制</button></div></div><textarea rows="14" spellcheck="false" aria-label="任务 3 代码">def confound_design(m, ph):
+    # TODO: 截距、线性趋势、6 个头动、6 个差分、12 个平方、白质、脑脊液 → T × 28
+    return None
+
+
+def denoise(Y, D, k):
+    # TODO: 只用保留帧拟合，返回保留帧上的残差
+    return None
+
+
+fc_z = None          # TODO: 34 × 4950
+mean_r_raw = None    # TODO
+mean_r_clean = None  # TODO</textarea><div class="ex-result" aria-live="polite"></div><div class="out" aria-live="polite"></div></div><p class="small">运行时依次执行准备代码、你的代码和自动核对。</p><details class="ex-sol"><summary>查看参考答案</summary><div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> confound_design(m, ph):</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    n <span class="op">=</span> <span class="bu">len</span>(m)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    deriv <span class="op">=</span> np.vstack([np.zeros((<span class="dv">1</span>, m.shape[<span class="dv">1</span>])), np.diff(m, axis<span class="op">=</span><span class="dv">0</span>)])</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    p12 <span class="op">=</span> np.hstack([m, deriv])</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.column_stack([np.ones(n), np.linspace(<span class="op">-</span><span class="dv">1</span>, <span class="dv">1</span>, n), p12, p12 <span class="op">**</span> <span class="dv">2</span>, ph])</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> denoise(Y, D, k):</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    beta <span class="op">=</span> np.linalg.lstsq(D[k], Y[k], rcond<span class="op">=</span><span class="va">None</span>)[<span class="dv">0</span>]</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> Y[k] <span class="op">-</span> D[k] <span class="op">@</span> beta</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>fc_z, raw_r <span class="op">=</span> [], []</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> s <span class="kw">in</span> sub_use:</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>    E <span class="op">=</span> denoise(BOLD[s], confound_design(motion[s], phys[s]), keep_ref[s])</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>    fc_z.append(np.arctanh(np.corrcoef(E.T)[iu]))</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>    raw_r.append(np.corrcoef(BOLD[s][keep_ref[s]].T)[iu])</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>fc_z <span class="op">=</span> np.array(fc_z)</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>mean_r_raw <span class="op">=</span> <span class="bu">float</span>(np.mean(raw_r))</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>mean_r_clean <span class="op">=</span> <span class="bu">float</span>(np.tanh(fc_z).mean())</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;平均相关：不回归 </span><span class="sc">%.3f</span><span class="st">，24 参数 + 白质 + 脑脊液回归后 </span><span class="sc">%.3f</span><span class="st">&quot;</span> <span class="op">%</span> (mean_r_raw, mean_r_clean))</span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">9</span>, <span class="dv">4</span>))</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> a, M, title <span class="kw">in</span> ((ax[<span class="dv">0</span>], np.mean(raw_r, <span class="dv">0</span>), <span class="st">&quot;scrubbed only&quot;</span>), (ax[<span class="dv">1</span>], np.tanh(fc_z).mean(<span class="dv">0</span>), <span class="st">&quot;24P + WM + CSF&quot;</span>)):</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>    F <span class="op">=</span> np.eye(N)</span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>    F[iu] <span class="op">=</span> M</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>    F[iu[<span class="dv">1</span>], iu[<span class="dv">0</span>]] <span class="op">=</span> M</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>    a.imshow(F, cmap<span class="op">=</span><span class="st">&quot;RdBu_r&quot;</span>, vmin<span class="op">=-</span><span class="fl">0.8</span>, vmax<span class="op">=</span><span class="fl">0.8</span>)</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>    a.set_title(title)</span></code></pre></div>
+<p class="small">参考答案只是一种写法；只要核对通过，其他写法同样正确。</p></details></section><section class="block ex-task" id="task-4"><h2><span class="tag">Task 4</span>组间比较：逐边线性模型、头动协变量与 FDR</h2><div class="prose"><p>儿童与成人哪些连接不同？对 4950 条边逐一拟合线性模型（见<a
+href="fmri-data-practice.group-inference-pitfalls.html">组间比较与预测建模的统计陷阱</a>）：
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mi>e</mi></msub><mo>=</mo><msub><mi>β</mi><mn>0</mn></msub><mo>+</mo><msub><mi>β</mi><mn>1</mn></msub><mspace width="0.167em"></mspace><mtext mathvariant="normal">child</mtext><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><mspace width="0.167em"></mspace><mover><mrow><mi mathvariant="normal">F</mi><mi mathvariant="normal">D</mi></mrow><mo accent="true">¯</mo></mover><mo>+</mo><mi>ε</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">z_{e} = \beta_0+\beta_1\,\text{child}+\beta_2\,\overline{\mathrm{FD}}+\varepsilon,</annotation></semantics></math>
+检验
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\beta_1</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><msub><mover><mi>β</mi><mo accent="true">̂</mo></mover><mn>1</mn></msub><mi>/</mi><msqrt><mrow><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><msup><mi>D</mi><mi>⊤</mi></msup><mi>D</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>1</mn></mrow></msup><msub><mo stretchy="false" form="postfix">]</mo><mn>11</mn></msub></mrow></msqrt></mrow><annotation encoding="application/x-tex">t=\hat\beta_1/\sqrt{\hat\sigma^2\,[(D^\top D)^{-1}]_{11}}</annotation></semantics></math>，自由度
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">n-p</annotation></semantics></math>。再用
+Benjamini–Hochberg 方法控制错误发现率（FDR）：把
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+个
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+值从小到大排序，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo></mrow></msub><mo>=</mo><msub><mrow><mi mathvariant="normal">min</mi><mo>&#8289;</mo></mrow><mrow><mi>j</mi><mo>≥</mo><mi>i</mi></mrow></msub><mspace width="0.167em"></mspace><msub><mi>p</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>j</mi><mo stretchy="false" form="postfix">)</mo></mrow></msub><mspace width="0.167em"></mspace><mi>m</mi><mi>/</mi><mi>j</mi></mrow><annotation encoding="application/x-tex">q_{(i)}=\min_{j\ge i}\, p_{(j)}\,m/j</annotation></semantics></math>。</p>
+<p>setup 给出了参考的连接矩阵
+<code>Zfc</code>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>34</mn><mo>×</mo><mn>4950</mn></mrow><annotation encoding="application/x-tex">34\times4950</annotation></semantics></math>，与任务
+3 的流程相同）、组别 <code>grp</code>（1 = 儿童）和平均 FD
+<code>mfd</code>。</p>
+<ol type="1">
+<li>写函数 <code>glm_t(Y, D, j)</code>：对 <code>Y</code>
+的每一列同时拟合，返回第 <code>j</code> 个系数的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+值和双侧
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+值；</li>
+<li>写函数 <code>bh_fdr(p)</code>：返回 BH 校正后的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+值；</li>
+<li>分别用设计矩阵
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>1</mn><mo>,</mo><mtext mathvariant="normal">child</mtext><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,\text{child}]</annotation></semantics></math>
+和
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>1</mn><mo>,</mo><mtext mathvariant="normal">child</mtext><mo>,</mo><mover><mrow><mi mathvariant="normal">F</mi><mi mathvariant="normal">D</mi></mrow><mo accent="true">¯</mo></mover><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,\text{child},\overline{\mathrm{FD}}]</annotation></semantics></math>
+得到 <code>p_plain</code>、<code>p_fd</code>，以及
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>&lt;</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">q&lt;0.05</annotation></semantics></math>
+的边数 <code>n_sig_plain</code>、<code>n_sig_fd</code>。</li>
+</ol>
+<p>期望看到：不控制头动约 210 条边显著，加入平均 FD 后只剩约 55 条。</p>
+<p>想一想：减少的那部分是“头动造成的假差异”，还是两组真实差异中恰好与头动共线的部分？儿童本来就动得多，组别与
+FD
+相关，协变量会同时去掉混杂和一部分真实效应。更稳妥的做法包括按头动匹配两组、扩大样本、报告不同去噪方案下的结果。</p></div><details class="ex-hint"><summary>提示</summary><div class="prose"><p>只有组别一列时，这个模型就是方差齐性的两样本
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+检验，可以用 <code>stats.ttest_ind</code> 核对
+<code>p_plain</code>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+值用 <code>2 * stats.t.sf(np.abs(t), df)</code>。</p></div></details><details class="ex-setup"><summary>准备代码（运行时自动执行）</summary><div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> _fc_ref(s):</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    m, k <span class="op">=</span> motion[s], keep_ref[s]</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    dv <span class="op">=</span> np.vstack([np.zeros((<span class="dv">1</span>, <span class="dv">6</span>)), np.diff(m, axis<span class="op">=</span><span class="dv">0</span>)])</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    p12 <span class="op">=</span> np.hstack([m, dv])</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    D <span class="op">=</span> np.column_stack([np.ones(T), np.linspace(<span class="op">-</span><span class="dv">1</span>, <span class="dv">1</span>, T), p12, p12 <span class="op">**</span> <span class="dv">2</span>, phys[s]])[k]</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    Y <span class="op">=</span> BOLD[s][k]</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    E <span class="op">=</span> Y <span class="op">-</span> D <span class="op">@</span> np.linalg.lstsq(D, Y, rcond<span class="op">=</span><span class="va">None</span>)[<span class="dv">0</span>]</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.arctanh(np.corrcoef(E.T)[iu])</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>Zfc <span class="op">=</span> np.array([_fc_ref(s) <span class="cf">for</span> s <span class="kw">in</span> sub_use])</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>grp <span class="op">=</span> child[sub_use].astype(<span class="bu">float</span>)</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>mfd <span class="op">=</span> fd_given[sub_use].mean(axis<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;儿童 </span><span class="sc">%d</span><span class="st">、成人 </span><span class="sc">%d</span><span class="st">；组别与平均 FD 的相关 r = </span><span class="sc">%.2f</span><span class="st">&quot;</span> <span class="op">%</span> (grp.<span class="bu">sum</span>(), (<span class="dv">1</span> <span class="op">-</span> grp).<span class="bu">sum</span>(), np.corrcoef(grp, mfd)[<span class="dv">0</span>, <span class="dv">1</span>]))</span></code></pre></div>
+</details><div class="cell ex-cell" data-task="3"><div class="cell-head"><h3>你的代码</h3><div><button class="btn run" type="button">在浏览器中运行</button> <button class="btn ghost reset" type="button">还原</button> <button class="btn ghost copy" type="button">复制</button></div></div><textarea rows="13" spellcheck="false" aria-label="任务 4 代码">def glm_t(Y, D, j):
+    # TODO: beta = lstsq；残差方差 sigma2 = RSS / (n - p)；se = sqrt(sigma2 * inv(D&#x27;D)[j, j])
+    return None, None
+
+
+def bh_fdr(p):
+    # TODO: 返回 BH q 值，顺序与输入一致
+    return None
+
+
+p_plain, p_fd = None, None
+n_sig_plain, n_sig_fd = None, None</textarea><div class="ex-result" aria-live="polite"></div><div class="out" aria-live="polite"></div></div><p class="small">运行时依次执行准备代码、你的代码和自动核对。</p><details class="ex-sol"><summary>查看参考答案</summary><div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> glm_t(Y, D, j):</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    n, k <span class="op">=</span> D.shape</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    beta <span class="op">=</span> np.linalg.lstsq(D, Y, rcond<span class="op">=</span><span class="va">None</span>)[<span class="dv">0</span>]</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    resid <span class="op">=</span> Y <span class="op">-</span> D <span class="op">@</span> beta</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    sigma2 <span class="op">=</span> (resid <span class="op">**</span> <span class="dv">2</span>).<span class="bu">sum</span>(axis<span class="op">=</span><span class="dv">0</span>) <span class="op">/</span> (n <span class="op">-</span> k)</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    se <span class="op">=</span> np.sqrt(sigma2 <span class="op">*</span> np.linalg.inv(D.T <span class="op">@</span> D)[j, j])</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    t <span class="op">=</span> beta[j] <span class="op">/</span> se</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> t, <span class="dv">2</span> <span class="op">*</span> stats.t.sf(np.<span class="bu">abs</span>(t), n <span class="op">-</span> k)</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> bh_fdr(p):</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>    p <span class="op">=</span> np.asarray(p, <span class="bu">float</span>)</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>    m <span class="op">=</span> <span class="bu">len</span>(p)</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>    order <span class="op">=</span> np.argsort(p)</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>    q <span class="op">=</span> p[order] <span class="op">*</span> m <span class="op">/</span> np.arange(<span class="dv">1</span>, m <span class="op">+</span> <span class="dv">1</span>)</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>    q <span class="op">=</span> np.minimum.accumulate(q[::<span class="op">-</span><span class="dv">1</span>])[::<span class="op">-</span><span class="dv">1</span>]</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>    out <span class="op">=</span> np.empty(m)</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>    out[order] <span class="op">=</span> np.minimum(q, <span class="fl">1.0</span>)</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> out</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>one <span class="op">=</span> np.ones(<span class="bu">len</span>(grp))</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>t_plain, p_plain <span class="op">=</span> glm_t(Zfc, np.column_stack([one, grp]), <span class="dv">1</span>)</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>t_fd, p_fd <span class="op">=</span> glm_t(Zfc, np.column_stack([one, grp, mfd]), <span class="dv">1</span>)</span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>n_sig_plain <span class="op">=</span> <span class="bu">int</span>((bh_fdr(p_plain) <span class="op">&lt;</span> <span class="fl">0.05</span>).<span class="bu">sum</span>())</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>n_sig_fd <span class="op">=</span> <span class="bu">int</span>((bh_fdr(p_fd) <span class="op">&lt;</span> <span class="fl">0.05</span>).<span class="bu">sum</span>())</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;FDR q &lt; 0.05 的边：不控制头动 </span><span class="sc">%d</span><span class="st"> 条，控制平均 FD 后 </span><span class="sc">%d</span><span class="st"> 条&quot;</span> <span class="op">%</span> (n_sig_plain, n_sig_fd))</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;不控制头动时显著的边中，成人连接更强的占 %.0f</span><span class="sc">%%</span><span class="st">&quot;</span> <span class="op">%</span> (<span class="dv">100</span> <span class="op">*</span> np.mean(t_plain[bh_fdr(p_plain) <span class="op">&lt;</span> <span class="fl">0.05</span>] <span class="op">&lt;</span> <span class="dv">0</span>)))</span></code></pre></div>
+<p class="small">参考答案只是一种写法；只要核对通过，其他写法同样正确。</p></details></section><section class="block ex-task" id="task-5"><h2><span class="tag">Task 5</span>分类：普通准确率、平衡准确率与多数类基线</h2><div class="prose"><p>只看功能连接组，能分辨儿童和成人吗？34 人中儿童 26 人，占
+76%：一个永远猜“儿童”的分类器，准确率就有
+0.76。所以要同时报告<strong>平衡准确率</strong>（两类各自召回率的平均，机会水平
+0.5）。</p>
+<p>用最近质心分类器和分层 5 折交叉验证（setup 中 <code>folds</code>
+已固定每人所在的折，<code>y</code> 中 1 = 儿童）：</p>
+<ol type="1">
+<li>写函数 <code>scores(pred, y)</code>，返回
+<code>(准确率, 平衡准确率)</code>；</li>
+<li>写函数
+<code>centroid_cv(F, y, folds)</code>：对每一折，<strong>只用训练折</strong>估计每个特征的均值和标准差并标准化训练折与测试折，算两类质心，测试样本归到欧氏距离更近的一类；返回每人的交叉验证预测；</li>
+<li>得到三组预测：<code>pred_base</code>（全部预测为儿童）、<code>pred_fc</code>（特征为
+<code>Zfc</code> 的 4950 条边）、<code>pred_fd</code>（唯一特征是平均 FD
+<code>mfd</code>），以及对应的
+<code>acc_*</code>、<code>bacc_*</code>。</li>
+</ol>
+<p>期望看到：基线 0.76 / 0.50；连接组约 0.88 / 0.88；只用平均 FD 也有约
+0.70 的平衡准确率。</p>
+<p>想一想：分得这么好，说明了“功能网络的发育”吗？这里的儿童只有 3–4
+岁，脑体积、头形和配准到成人模板的质量都与成人不同；残余头动也携带组别信息（只用
+FD 就有 0.70）。成人只有 8 人，每错分一名成人，成人召回率就变化
+0.125。还要追问：标准化若用全体样本估计，会怎样“泄漏”测试信息？</p></div><details class="ex-hint"><summary>提示</summary><div class="prose"><p>训练折的标准差可能为 0
+时加一个很小的数；<code>np.linalg.norm(B - c, axis=1)</code>
+给出每个测试样本到质心 <code>c</code> 的距离。</p></div></details><details class="ex-setup"><summary>准备代码（运行时自动执行）</summary><div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> child[sub_use].astype(<span class="bu">int</span>)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> strat_folds(y, k<span class="op">=</span><span class="dv">5</span>, seed<span class="op">=</span><span class="dv">0</span>):</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    <span class="co">&quot;&quot;&quot;分层 k 折：每一类分别随机打乱后轮流分配到各折（固定种子）。&quot;&quot;&quot;</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    rng <span class="op">=</span> np.random.default_rng(seed)</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    f <span class="op">=</span> np.empty(<span class="bu">len</span>(y), <span class="bu">int</span>)</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> c <span class="kw">in</span> np.unique(y):</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>        idx <span class="op">=</span> rng.permutation(np.where(y <span class="op">==</span> c)[<span class="dv">0</span>])</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>        f[idx] <span class="op">=</span> np.arange(<span class="bu">len</span>(idx)) <span class="op">%</span> k</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> f</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>folds <span class="op">=</span> strat_folds(y)</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;每折人数：&quot;</span>, np.bincount(folds), <span class="st">&quot;；每折成人：&quot;</span>, np.bincount(folds[y <span class="op">==</span> <span class="dv">0</span>], minlength<span class="op">=</span><span class="dv">5</span>))</span></code></pre></div>
+</details><div class="cell ex-cell" data-task="4"><div class="cell-head"><h3>你的代码</h3><div><button class="btn run" type="button">在浏览器中运行</button> <button class="btn ghost reset" type="button">还原</button> <button class="btn ghost copy" type="button">复制</button></div></div><textarea rows="14" spellcheck="false" aria-label="任务 5 代码">def scores(pred, y):
+    # TODO: (准确率, 平衡准确率)
+    return None, None
+
+
+def centroid_cv(F, y, folds):
+    pred = np.zeros(len(y), int)
+    # TODO: 逐折标准化（只用训练折）→ 两类质心 → 最近质心
+    return pred
+
+
+pred_base = pred_fc = pred_fd = None
+acc_base = bacc_base = acc_fc = bacc_fc = acc_fd = bacc_fd = None</textarea><div class="ex-result" aria-live="polite"></div><div class="out" aria-live="polite"></div></div><p class="small">运行时依次执行准备代码、你的代码和自动核对。</p><details class="ex-sol"><summary>查看参考答案</summary><div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> scores(pred, y):</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    pred, y <span class="op">=</span> np.asarray(pred), np.asarray(y)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    acc <span class="op">=</span> np.mean(pred <span class="op">==</span> y)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    bacc <span class="op">=</span> np.mean([np.mean(pred[y <span class="op">==</span> c] <span class="op">==</span> c) <span class="cf">for</span> c <span class="kw">in</span> np.unique(y)])</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> acc, bacc</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> centroid_cv(F, y, folds):</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    F <span class="op">=</span> np.asarray(F, <span class="bu">float</span>)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    pred <span class="op">=</span> np.zeros(<span class="bu">len</span>(y), <span class="bu">int</span>)</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> f <span class="kw">in</span> np.unique(folds):</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>        tr, te <span class="op">=</span> folds <span class="op">!=</span> f, folds <span class="op">==</span> f</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>        mu, sd <span class="op">=</span> F[tr].mean(<span class="dv">0</span>), F[tr].std(<span class="dv">0</span>) <span class="op">+</span> <span class="fl">1e-12</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>        A, B <span class="op">=</span> (F[tr] <span class="op">-</span> mu) <span class="op">/</span> sd, (F[te] <span class="op">-</span> mu) <span class="op">/</span> sd</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>        c0, c1 <span class="op">=</span> A[y[tr] <span class="op">==</span> <span class="dv">0</span>].mean(<span class="dv">0</span>), A[y[tr] <span class="op">==</span> <span class="dv">1</span>].mean(<span class="dv">0</span>)</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>        pred[te] <span class="op">=</span> (np.linalg.norm(B <span class="op">-</span> c1, axis<span class="op">=</span><span class="dv">1</span>) <span class="op">&lt;</span> np.linalg.norm(B <span class="op">-</span> c0, axis<span class="op">=</span><span class="dv">1</span>)).astype(<span class="bu">int</span>)</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> pred</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>pred_base <span class="op">=</span> np.ones(<span class="bu">len</span>(y), <span class="bu">int</span>)</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>pred_fc <span class="op">=</span> centroid_cv(Zfc, y, folds)</span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>pred_fd <span class="op">=</span> centroid_cv(mfd[:, <span class="va">None</span>], y, folds)</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>acc_base, bacc_base <span class="op">=</span> scores(pred_base, y)</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>acc_fc, bacc_fc <span class="op">=</span> scores(pred_fc, y)</span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>acc_fd, bacc_fd <span class="op">=</span> scores(pred_fd, y)</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> name, a, b <span class="kw">in</span> ((<span class="st">&quot;全猜儿童&quot;</span>, acc_base, bacc_base), (<span class="st">&quot;连接组&quot;</span>, acc_fc, bacc_fc), (<span class="st">&quot;只用平均 FD&quot;</span>, acc_fd, bacc_fd)):</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">&quot;</span><span class="sc">%-8s</span><span class="st"> 准确率 </span><span class="sc">%.2f</span><span class="st">，平衡准确率 </span><span class="sc">%.2f</span><span class="st">&quot;</span> <span class="op">%</span> (name, a, b))</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>plt.figure(figsize<span class="op">=</span>(<span class="dv">5</span>, <span class="fl">3.2</span>))</span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>xb <span class="op">=</span> np.arange(<span class="dv">3</span>)</span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>plt.bar(xb <span class="op">-</span> <span class="fl">0.18</span>, [acc_base, acc_fc, acc_fd], <span class="fl">0.36</span>, label<span class="op">=</span><span class="st">&quot;accuracy&quot;</span>)</span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>plt.bar(xb <span class="op">+</span> <span class="fl">0.18</span>, [bacc_base, bacc_fc, bacc_fd], <span class="fl">0.36</span>, label<span class="op">=</span><span class="st">&quot;balanced accuracy&quot;</span>)</span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>plt.axhline(<span class="fl">0.5</span>, color<span class="op">=</span><span class="st">&quot;gray&quot;</span>, ls<span class="op">=</span><span class="st">&quot;:&quot;</span>)</span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a>plt.xticks(xb, [<span class="st">&quot;always child&quot;</span>, <span class="st">&quot;FC edges&quot;</span>, <span class="st">&quot;mean FD only&quot;</span>])</span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a>plt.ylim(<span class="dv">0</span>, <span class="dv">1</span>)</span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a>plt.legend(loc<span class="op">=</span><span class="st">&quot;lower right&quot;</span>)</span></code></pre></div>
+<p class="small">参考答案只是一种写法；只要核对通过，其他写法同样正确。</p></details></section><section class="block ex-task" id="task-6"><h2><span class="tag">Task 6</span>开放小分析：两种去噪方案下的 QC-FC</h2><div class="prose"><p>去噪做得好不好，常用 <strong>QC-FC</strong> 来评估（Power 等,
+2012；Ciric 等, 2017）：对每条边，计算被试间“平均
+FD”与“该边连接强度”的相关。头动残留越少，QC-FC 越接近
+0；而且头动伪迹通常让<strong>近距离</strong>连接偏高、远距离连接偏低，所以还要看
+QC-FC 与脑区间距离的相关（距离依赖）。</p>
+<p>自己选两种去噪方案 A、B（例如：只回归 6 个头动参数、不剔帧，对比任务
+3 的 24 参数 + 白质 + 脑脊液 + 剔帧；也可以试试加上全局信号
+<code>conf["global_signal"]</code>），在同样的 34 人上：</p>
+<ol type="1">
+<li>计算两种方案下每条边的 QC-FC
+<code>qcfc_a</code>、<code>qcfc_b</code>（长度
+4950）。儿童动得更多，组别会混进来，建议用控制组别的偏相关：先把平均 FD
+和连接强度分别对
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>1</mn><mo>,</mo><mtext mathvariant="normal">child</mtext><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,\text{child}]</annotation></semantics></math>
+回归，再求残差的相关；</li>
+<li>报告
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>&lt;</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">p&lt;0.05</annotation></semantics></math>（未校正）的边所占比例
+<code>frac_a</code>、<code>frac_b</code>，以及 QC-FC 与脑区质心欧氏距离
+<code>dist</code> 的 Spearman 相关
+<code>rho_a</code>、<code>rho_b</code>；</li>
+<li>画 QC-FC 对距离的散点或分箱均值图。</li>
+</ol>
+<p>哪种方案的 QC-FC 更接近“只有 5% 的边
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>&lt;</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">p&lt;0.05</annotation></semantics></math>”？距离依赖去掉了吗？去噪更彻底的方案也去掉了什么（自由度、全局信号中的神经成分）？只有
+34 人时，这些指标本身的抽样波动有多大？</p></div><details class="ex-hint"><summary>提示</summary><div class="prose"><p><code>make_fc(design_fn, scrub)</code>
+已写好：<code>design_fn(s)</code> 返回第 <code>s</code>
+名被试的设计矩阵（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>168</mn><annotation encoding="application/x-tex">168</annotation></semantics></math>
+行），<code>scrub=True</code> 时只用保留帧。偏相关的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+值可用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>r</mi><msqrt><mrow><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>r</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow></msqrt></mrow><annotation encoding="application/x-tex">t=r\sqrt{(n-3)/(1-r^2)}</annotation></semantics></math>、自由度
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">n-3</annotation></semantics></math>。</p></div></details><details class="ex-setup"><summary>准备代码（运行时自动执行）</summary><div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>xyz <span class="op">=</span> nodes[[<span class="st">&quot;x&quot;</span>, <span class="st">&quot;y&quot;</span>, <span class="st">&quot;z&quot;</span>]].to_numpy()</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>dist <span class="op">=</span> np.linalg.norm(xyz[:, <span class="va">None</span>, :] <span class="op">-</span> xyz[<span class="va">None</span>, :, :], axis<span class="op">=</span><span class="dv">2</span>)[iu]</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> make_fc(design_fn, scrub<span class="op">=</span><span class="va">True</span>):</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    <span class="co">&quot;&quot;&quot;对 sub_use 中的每名被试回归 design_fn(s)，返回 Fisher z 连接（34 × 4950）。&quot;&quot;&quot;</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    out <span class="op">=</span> []</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> s <span class="kw">in</span> sub_use:</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>        k <span class="op">=</span> keep_ref[s] <span class="cf">if</span> scrub <span class="cf">else</span> np.ones(T, <span class="bu">bool</span>)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>        D, Y <span class="op">=</span> design_fn(s)[k], BOLD[s][k]</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>        E <span class="op">=</span> Y <span class="op">-</span> D <span class="op">@</span> np.linalg.lstsq(D, Y, rcond<span class="op">=</span><span class="va">None</span>)[<span class="dv">0</span>]</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>        out.append(np.arctanh(np.corrcoef(E.T)[iu]))</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.array(out)</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> expand24(m):</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>    <span class="co">&quot;&quot;&quot;6 个参数 → 24 参数（原值、差分及二者的平方）。&quot;&quot;&quot;</span></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>    dv <span class="op">=</span> np.vstack([np.zeros((<span class="dv">1</span>, m.shape[<span class="dv">1</span>])), np.diff(m, axis<span class="op">=</span><span class="dv">0</span>)])</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>    p12 <span class="op">=</span> np.hstack([m, dv])</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.hstack([p12, p12 <span class="op">**</span> <span class="dv">2</span>])</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>trend <span class="op">=</span> np.column_stack([np.ones(T), np.linspace(<span class="op">-</span><span class="dv">1</span>, <span class="dv">1</span>, T)])</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>gsig <span class="op">=</span> conf[<span class="st">&quot;global_signal&quot;</span>].to_numpy().reshape(n_sub, T)</span></code></pre></div>
+</details><div class="cell ex-cell" data-task="5"><div class="cell-head"><h3>你的代码</h3><div><button class="btn run" type="button">在浏览器中运行</button> <button class="btn ghost reset" type="button">还原</button> <button class="btn ghost copy" type="button">复制</button></div></div><textarea rows="8" spellcheck="false" aria-label="任务 6 代码">qcfc_a = qcfc_b = None
+frac_a = frac_b = None
+rho_a = rho_b = None
+# TODO: 两种方案 → make_fc → 控制组别的 QC-FC → 显著比例与距离依赖 → 作图</textarea><div class="ex-result" aria-live="polite"></div><div class="out" aria-live="polite"></div></div><p class="small">运行时依次执行准备代码、你的代码和自动核对。</p><details class="ex-sol"><summary>查看参考答案</summary><div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> qcfc(Z, fdv, g):</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    D <span class="op">=</span> np.column_stack([np.ones(<span class="bu">len</span>(g)), g])</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    rf <span class="op">=</span> fdv <span class="op">-</span> D <span class="op">@</span> np.linalg.lstsq(D, fdv, rcond<span class="op">=</span><span class="va">None</span>)[<span class="dv">0</span>]</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    RZ <span class="op">=</span> Z <span class="op">-</span> D <span class="op">@</span> np.linalg.lstsq(D, Z, rcond<span class="op">=</span><span class="va">None</span>)[<span class="dv">0</span>]</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    r <span class="op">=</span> (rf <span class="op">@</span> RZ) <span class="op">/</span> np.sqrt((rf <span class="op">**</span> <span class="dv">2</span>).<span class="bu">sum</span>() <span class="op">*</span> (RZ <span class="op">**</span> <span class="dv">2</span>).<span class="bu">sum</span>(axis<span class="op">=</span><span class="dv">0</span>))</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    n <span class="op">=</span> <span class="bu">len</span>(g)</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    p <span class="op">=</span> <span class="dv">2</span> <span class="op">*</span> stats.t.sf(np.<span class="bu">abs</span>(r) <span class="op">*</span> np.sqrt((n <span class="op">-</span> <span class="dv">3</span>) <span class="op">/</span> (<span class="dv">1</span> <span class="op">-</span> r <span class="op">**</span> <span class="dv">2</span>)), n <span class="op">-</span> <span class="dv">3</span>)</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> r, p</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>Z_a <span class="op">=</span> make_fc(<span class="kw">lambda</span> s: np.column_stack([trend, motion[s]]), scrub<span class="op">=</span><span class="va">False</span>)                      <span class="co"># A：6 参数，不剔帧</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>Z_b <span class="op">=</span> make_fc(<span class="kw">lambda</span> s: np.column_stack([trend, expand24(motion[s]), phys[s]]), scrub<span class="op">=</span><span class="va">True</span>)     <span class="co"># B：任务 3 的方案</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>qcfc_a, p_a <span class="op">=</span> qcfc(Z_a, mfd, grp)</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>qcfc_b, p_b <span class="op">=</span> qcfc(Z_b, mfd, grp)</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>frac_a, frac_b <span class="op">=</span> np.mean(p_a <span class="op">&lt;</span> <span class="fl">0.05</span>), np.mean(p_b <span class="op">&lt;</span> <span class="fl">0.05</span>)</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>rho_a <span class="op">=</span> stats.spearmanr(qcfc_a, dist).statistic</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>rho_b <span class="op">=</span> stats.spearmanr(qcfc_b, dist).statistic</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> name, q, fr, rh <span class="kw">in</span> ((<span class="st">&quot;A 6P&quot;</span>, qcfc_a, frac_a, rho_a), (<span class="st">&quot;B 24P+WM+CSF+剔帧&quot;</span>, qcfc_b, frac_b, rho_b)):</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">&quot;</span><span class="sc">%-18s</span><span class="st"> p&lt;0.05 的边 </span><span class="sc">%.1f%%</span><span class="st">，|QC-FC| 中位数 </span><span class="sc">%.3f</span><span class="st">，与距离的 Spearman ρ = </span><span class="sc">%.2f</span><span class="st">&quot;</span> <span class="op">%</span> (name, <span class="dv">100</span> <span class="op">*</span> fr, np.median(np.<span class="bu">abs</span>(q)), rh))</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>bins <span class="op">=</span> np.quantile(dist, np.linspace(<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">11</span>))</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>mid <span class="op">=</span> (bins[:<span class="op">-</span><span class="dv">1</span>] <span class="op">+</span> bins[<span class="dv">1</span>:]) <span class="op">/</span> <span class="dv">2</span></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">10</span>, <span class="fl">3.6</span>))</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> q, lab <span class="kw">in</span> ((qcfc_a, <span class="st">&quot;A: 6P&quot;</span>), (qcfc_b, <span class="st">&quot;B: 24P+WM+CSF, scrubbed&quot;</span>)):</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>    ax[<span class="dv">0</span>].hist(q, bins<span class="op">=</span><span class="dv">40</span>, histtype<span class="op">=</span><span class="st">&quot;step&quot;</span>, label<span class="op">=</span>lab)</span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>    ax[<span class="dv">1</span>].plot(mid, [q[(dist <span class="op">&gt;=</span> lo) <span class="op">&amp;</span> (dist <span class="op">&lt;=</span> hi)].mean() <span class="cf">for</span> lo, hi <span class="kw">in</span> <span class="bu">zip</span>(bins[:<span class="op">-</span><span class="dv">1</span>], bins[<span class="dv">1</span>:])], <span class="st">&quot;o-&quot;</span>, label<span class="op">=</span>lab)</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">0</span>].set_xlabel(<span class="st">&quot;QC-FC (partial r)&quot;</span>)</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">0</span>].legend()</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">1</span>].axhline(<span class="dv">0</span>, color<span class="op">=</span><span class="st">&quot;gray&quot;</span>, lw<span class="op">=</span><span class="fl">0.8</span>)</span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">1</span>].set_xlabel(<span class="st">&quot;distance between parcels (mm)&quot;</span>)</span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">1</span>].set_ylabel(<span class="st">&quot;mean QC-FC&quot;</span>)</span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span></code></pre></div>
+<p class="small">参考答案只是一种写法；只要核对通过，其他写法同样正确。</p></details></section><nav class="pager"><a href="fmri-data-practice.html"><small>专题主页</small>fMRI 数据与脑网络分析实践</a><a href="quiz-fmri-data-practice.html"><small>自测题</small>fMRI 数据与脑网络分析实践</a></nav><script type="application/json" id="ex-data">{"files": ["devfmri_schaefer100_ts.csv", "devfmri_confounds.csv", "devfmri_participants.csv", "devfmri_schaefer100_nodes.csv"], "tasks": [{"setup": "import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nfrom scipy import stats\n\nts = pd.read_csv(\"data/devfmri_schaefer100_ts.csv\")\nconf = pd.read_csv(\"data/devfmri_confounds.csv\")\npart = pd.read_csv(\"data/devfmri_participants.csv\")\nnodes = pd.read_csv(\"data/devfmri_schaefer100_nodes.csv\")\nsubs = part[\"participant_id\"].tolist()\nn_sub, T, N = len(subs), 168, 100\nassert ts[\"participant_id\"].unique().tolist() == subs and conf[\"participant_id\"].unique().tolist() == subs\nBOLD = ts.iloc[:, 2:].to_numpy().reshape(n_sub, T, N)        # 被试 × 时间 × 脑区（百分比信号变化）\nMOTION = [\"trans_x\", \"trans_y\", \"trans_z\", \"rot_x\", \"rot_y\", \"rot_z\"]\nmotion = conf[MOTION].to_numpy().reshape(n_sub, T, 6)        # 平移 mm，旋转 弧度\nfd_given = conf[\"framewise_displacement\"].to_numpy().reshape(n_sub, T)\nchild = (part[\"group\"] == \"child\").to_numpy()\nprint(\"%d 名被试（儿童 %d、成人 %d），每人 %d 个时间点 × %d 个脑区\" % (n_sub, child.sum(), (~child).sum(), T, N))", "check": "_m = np.zeros((3, 6))\n_m[1, 0] = 0.1\n_m[2, 5] = 0.002\n_f = framewise_displacement(_m)\nassert _f is not None and len(_f) == 3, \"framewise_displacement 应返回长度为 T 的数组（第 1 帧也要有值）\"\nassert abs(_f[0]) < 1e-12, \"第 1 帧没有前一帧，FD 记为 0\"\nassert abs(_f[1] - 0.1) < 1e-9, \"x 方向平移 0.1 mm，FD 应为 0.1；检查是否取了绝对值\"\nassert abs(_f[2] - 0.2) < 1e-9, \"第 3 帧：平移回到 0（0.1 mm）加旋转 0.002 弧度 × 50 mm = 0.1 mm，FD 应为 0.2；检查旋转是否乘以 radius\"\nassert fd is not None and np.shape(fd) == (40, 168), \"fd 应为 40 × 168\"\nassert max_diff is not None and max_diff < 0.002, \"与数据中的 FD 列差别应小于 0.002 mm；检查旋转列（后 3 列）是否乘以 50\"\nassert mean_fd is not None and np.shape(mean_fd) == (40,), \"mean_fd 应是长度 40 的数组\"\nassert np.abs(np.asarray(mean_fd) - fd_given.mean(axis=1)).max() < 0.01, \"mean_fd 应是每人全部帧 FD 的平均\"\nprint(\"✓ 任务 1 通过\")"}, {"setup": "", "check": "_f = np.array([0, 0.1, 0.6, 0.1, 0.1, 0.1, 0.7])\n_k = censor_mask(_f)\nassert _k is not None and len(_k) == 7, \"censor_mask 应返回与输入等长的布尔数组\"\nassert np.array_equal(np.asarray(_k, bool), [True, False, False, False, True, False, False]), \\\n    \"例子 FD = [0, 0.1, 0.6, 0.1, 0.1, 0.1, 0.7]：应删去第 2、3、4 帧和第 6、7 帧（从 1 数）；检查前后帧是否都删了\"\n_bad = fd_given > 0.5\n_drop = _bad.copy()\n_drop[:, :-1] |= _bad[:, 1:]\n_drop[:, 1:] |= _bad[:, :-1]\nassert keep is not None and np.array_equal(np.asarray(keep, bool), ~_drop), \"keep 与参考不一致：用 fd_given 逐人调用 censor_mask\"\nassert frac_kept is not None and np.allclose(frac_kept, (~_drop).mean(1)), \"frac_kept 应是每人保留帧的比例\"\nassert use is not None and np.asarray(use).sum() == 34, \"应剩 34 人；排除规则：平均 FD > 0.5 mm 或保留比例 < 0.5\"\nprint(\"✓ 任务 2 通过\")"}, {"setup": "phys = conf[[\"white_matter\", \"csf\"]].to_numpy().reshape(n_sub, T, 2)\niu = np.triu_indices(N, 1)\n# 任务 2 的参考结果，保证后续任务的输入一致\n_b = fd_given > 0.5\n_d = _b.copy()\n_d[:, :-1] |= _b[:, 1:]\n_d[:, 1:] |= _b[:, :-1]\nkeep_ref = ~_d\nuse_ref = (fd_given.mean(axis=1) <= 0.5) & (keep_ref.mean(axis=1) >= 0.5)\nsub_use = np.where(use_ref)[0]\nprint(\"进入分析：%d 人\" % len(sub_use))", "check": "_D = confound_design(motion[0], phys[0])\nassert _D is not None and np.shape(_D) == (168, 28), \"设计矩阵应为 168 × 28：截距 1 + 趋势 1 + 头动 6 + 差分 6 + 平方 12 + 白质/脑脊液 2\"\nassert np.linalg.matrix_rank(_D) == 28, \"设计矩阵有重复列，检查差分与平方\"\nassert fc_z is not None and np.shape(fc_z) == (34, 4950), \"fc_z 应为 34 × 4950（保留的被试 × 上三角边）\"\n\n\ndef _ref_fc(s):\n    m, k = motion[s], keep_ref[s]\n    dv = np.vstack([np.zeros((1, 6)), np.diff(m, axis=0)])\n    p12 = np.hstack([m, dv])\n    D = np.column_stack([np.ones(T), np.linspace(-1, 1, T), p12, p12 ** 2, phys[s]])[k]\n    Y = BOLD[s][k]\n    E = Y - D @ np.linalg.lstsq(D, Y, rcond=None)[0]\n    return np.arctanh(np.corrcoef(E.T)[iu])\n\n\nfor _i in (0, len(sub_use) - 1):\n    assert np.abs(np.asarray(fc_z)[_i] - _ref_fc(sub_use[_i])).max() < 0.02, \\\n        \"第 %d 名被试的连接与参考不一致：只用保留帧拟合；差分在完整序列上计算后再剔帧；记得做 Fisher z\" % (_i + 1)\n_raw = np.mean([np.corrcoef(BOLD[s][keep_ref[s]].T)[iu] for s in sub_use])\n_clean = np.mean([np.tanh(_ref_fc(s)) for s in sub_use])\nassert mean_r_raw is not None and abs(mean_r_raw - _raw) < 0.01, \"不回归（只剔帧）时，全部边、全部被试的平均相关应约为 %.2f\" % _raw\nassert mean_r_clean is not None and abs(mean_r_clean - _clean) < 0.01, \"回归后平均相关应约为 %.2f；先对 fc_z 做 tanh 再平均\" % _clean\nprint(\"✓ 任务 3 通过\")"}, {"setup": "def _fc_ref(s):\n    m, k = motion[s], keep_ref[s]\n    dv = np.vstack([np.zeros((1, 6)), np.diff(m, axis=0)])\n    p12 = np.hstack([m, dv])\n    D = np.column_stack([np.ones(T), np.linspace(-1, 1, T), p12, p12 ** 2, phys[s]])[k]\n    Y = BOLD[s][k]\n    E = Y - D @ np.linalg.lstsq(D, Y, rcond=None)[0]\n    return np.arctanh(np.corrcoef(E.T)[iu])\n\n\nZfc = np.array([_fc_ref(s) for s in sub_use])\ngrp = child[sub_use].astype(float)\nmfd = fd_given[sub_use].mean(axis=1)\nprint(\"儿童 %d、成人 %d；组别与平均 FD 的相关 r = %.2f\" % (grp.sum(), (1 - grp).sum(), np.corrcoef(grp, mfd)[0, 1]))", "check": "_q = bh_fdr(np.array([0.01, 0.04, 0.03, 0.2]))\nassert _q is not None and np.allclose(_q, [0.04, 0.04 * 4 / 3, 0.04 * 4 / 3, 0.2]), \\\n    \"BH 例子 p = [0.01, 0.04, 0.03, 0.2] 的 q 应为 [0.04, 0.0533, 0.0533, 0.2]；别忘了从大到小取累积最小值，并按原顺序返回\"\nassert p_plain is not None and np.allclose(p_plain, stats.ttest_ind(Zfc[grp == 1], Zfc[grp == 0]).pvalue, atol=1e-8), \\\n    \"只有组别一列时，p_plain 应与两样本 t 检验一致；检查自由度 n − p 和 (D'D)^-1 的对角元\"\n_D2 = np.column_stack([np.ones(len(grp)), grp, mfd])\n_b = np.linalg.lstsq(_D2, Zfc, rcond=None)[0]\n_s2 = ((Zfc - _D2 @ _b) ** 2).sum(0) / (len(grp) - 3)\n_p2 = 2 * stats.t.sf(np.abs(_b[1] / np.sqrt(_s2 * np.linalg.inv(_D2.T @ _D2)[1, 1])), len(grp) - 3)\nassert p_fd is not None and np.allclose(p_fd, _p2, atol=1e-8), \"p_fd 与参考不一致：设计矩阵应为 [1, grp, mfd]，检验第 1 列（组别）\"\n\n\ndef _bh(p):\n    o = np.argsort(p)\n    q = np.minimum.accumulate((p[o] * len(p) / np.arange(1, len(p) + 1))[::-1])[::-1]\n    out = np.empty(len(p))\n    out[o] = q\n    return out\n\n\n_p1 = stats.ttest_ind(Zfc[grp == 1], Zfc[grp == 0]).pvalue\nassert n_sig_plain is not None and abs(n_sig_plain - int((_bh(_p1) < 0.05).sum())) <= 2, \"n_sig_plain 应是不控制头动时 BH q < 0.05 的边数（约 210）\"\nassert n_sig_fd is not None and abs(n_sig_fd - int((_bh(_p2) < 0.05).sum())) <= 2, \"n_sig_fd 应是控制平均 FD 后 q < 0.05 的边数（约 55）\"\nprint(\"✓ 任务 4 通过\")"}, {"setup": "y = child[sub_use].astype(int)\n\n\ndef strat_folds(y, k=5, seed=0):\n    \"\"\"分层 k 折：每一类分别随机打乱后轮流分配到各折（固定种子）。\"\"\"\n    rng = np.random.default_rng(seed)\n    f = np.empty(len(y), int)\n    for c in np.unique(y):\n        idx = rng.permutation(np.where(y == c)[0])\n        f[idx] = np.arange(len(idx)) % k\n    return f\n\n\nfolds = strat_folds(y)\nprint(\"每折人数：\", np.bincount(folds), \"；每折成人：\", np.bincount(folds[y == 0], minlength=5))", "check": "_a = scores(np.array([1, 1, 1, 1]), np.array([1, 1, 1, 0]))\nassert _a[0] is not None and abs(_a[0] - 0.75) < 1e-9 and abs(_a[1] - 0.5) < 1e-9, \\\n    \"例子：真值 [1, 1, 1, 0]、全猜 1，准确率 0.75，平衡准确率 (1 + 0)/2 = 0.5\"\nassert pred_base is not None and abs(acc_base - 26 / 34) < 1e-9 and abs(bacc_base - 0.5) < 1e-9, \"全猜儿童：准确率 26/34 ≈ 0.76，平衡准确率 0.5\"\nassert pred_fc is not None and np.shape(pred_fc) == (34,) and set(np.unique(pred_fc)) <= {0, 1}, \"pred_fc 应是 34 个 0/1 预测\"\nassert abs(acc_fc - np.mean(np.asarray(pred_fc) == y)) < 1e-9, \"acc_fc 应由 pred_fc 计算\"\nassert abs(bacc_fd - scores(pred_fd, y)[1]) < 1e-9, \"bacc_fd 应由 pred_fd 计算\"\n_p = np.zeros(34, int)\nfor _f in range(5):\n    _tr, _te = folds != _f, folds == _f\n    _mu, _sd = Zfc[_tr].mean(0), Zfc[_tr].std(0) + 1e-12\n    _A, _B = (Zfc[_tr] - _mu) / _sd, (Zfc[_te] - _mu) / _sd\n    _c0, _c1 = _A[y[_tr] == 0].mean(0), _A[y[_tr] == 1].mean(0)\n    _p[_te] = np.linalg.norm(_B - _c1, axis=1) < np.linalg.norm(_B - _c0, axis=1)\nassert abs(bacc_fc - scores(_p, y)[1]) <= 0.1, \"连接组的平衡准确率与参考相差较大：标准化只用训练折，质心用标准化后的训练数据\"\nprint(\"✓ 任务 5 通过\")"}, {"setup": "xyz = nodes[[\"x\", \"y\", \"z\"]].to_numpy()\ndist = np.linalg.norm(xyz[:, None, :] - xyz[None, :, :], axis=2)[iu]\n\n\ndef make_fc(design_fn, scrub=True):\n    \"\"\"对 sub_use 中的每名被试回归 design_fn(s)，返回 Fisher z 连接（34 × 4950）。\"\"\"\n    out = []\n    for s in sub_use:\n        k = keep_ref[s] if scrub else np.ones(T, bool)\n        D, Y = design_fn(s)[k], BOLD[s][k]\n        E = Y - D @ np.linalg.lstsq(D, Y, rcond=None)[0]\n        out.append(np.arctanh(np.corrcoef(E.T)[iu]))\n    return np.array(out)\n\n\ndef expand24(m):\n    \"\"\"6 个参数 → 24 参数（原值、差分及二者的平方）。\"\"\"\n    dv = np.vstack([np.zeros((1, m.shape[1])), np.diff(m, axis=0)])\n    p12 = np.hstack([m, dv])\n    return np.hstack([p12, p12 ** 2])\n\n\ntrend = np.column_stack([np.ones(T), np.linspace(-1, 1, T)])\ngsig = conf[\"global_signal\"].to_numpy().reshape(n_sub, T)", "check": "for _name, _q in ((\"qcfc_a\", qcfc_a), (\"qcfc_b\", qcfc_b)):\n    assert _q is not None and np.shape(_q) == (4950,), f\"{_name} 应是长度 4950 的数组（每条边一个值）\"\n    assert np.all(np.abs(np.asarray(_q)) <= 1 + 1e-9), f\"{_name} 是相关系数，应在 [-1, 1] 内\"\nfor _name, _v in ((\"frac_a\", frac_a), (\"frac_b\", frac_b)):\n    assert _v is not None and 0 <= _v <= 1, f\"{_name} 是比例，应在 0–1 之间\"\nfor _name, _v in ((\"rho_a\", rho_a), (\"rho_b\", rho_b)):\n    assert _v is not None and -1 <= _v <= 1, f\"{_name} 是相关系数，应在 [-1, 1] 内\"\nprint(\"✓ 任务 6 通过\")"}]}</script></main></div><div class="nav-scrim" hidden></div><footer class="site"><div><b>生物医学网络科学</b><span>Biomedical Network Science</span><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="about.html">关于本站</a></div></footer><script src="assets/js/site.js?v=f9da7610"></script></body></html>

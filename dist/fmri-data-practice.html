@@ -1,0 +1,430 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>fMRI 数据与脑网络分析实践 · 生物医学网络科学</title><meta name="description" content="fMRI 数据与脑网络分析实践：从 BOLD 信号、实验设计与一般线性模型，到预处理、去噪、数据格式与 nilearn 流程，说明 fMRI 脑网络分析每一步怎么做、怎么检查、怎么报告。"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Serif+SC:wght@600;700&display=swap"><link rel="stylesheet" href="assets/css/site.css?v=27b56190"><script>try{var t=localStorage.getItem("bcna:theme");if(t)document.documentElement.setAttribute("data-theme",JSON.parse(t))}catch(e){}</script></head><body class="dom-brain"><header class="topbar"><div class="topbar-inner"><button class="menu-btn" type="button" aria-label="打开知识目录" aria-expanded="false">☰ 目录</button><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" opacity=".55"><line x1="6" y1="7" x2="18" y2="5"/><line x1="6" y1="7" x2="13" y2="19"/><line x1="18" y1="5" x2="13" y2="19"/><line x1="18" y1="5" x2="22" y2="15"/><line x1="13" y1="19" x2="22" y2="15"/></g><circle cx="6" cy="7" r="3" fill="#3047c2"/><circle cx="18" cy="5" r="2.4" fill="#3047c2"/><circle cx="13" cy="19" r="4" fill="#d9661f"/><circle cx="22" cy="15" r="2.2" fill="#3047c2"/></svg><span>生物医学网络科学<small>Biomedical Network Science</small></span></a><nav class="topnav" aria-label="主导航"><a href="index.html">首页</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html" aria-current="page">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a></nav><form class="top-search" action="search.html" role="search"><input type="search" name="q" placeholder="搜索概念、算法、论文…" aria-label="站内搜索"></form><button class="theme-btn" type="button" aria-label="切换深浅色">◐</button></div></header><div class="shell"><nav class="rail tree" aria-label="知识体系"><details class="dom-theory"><summary>网络基础理论</summary><ol><li><a href="d-theory.html">领域概览</a></li><li><a href="network-basics.html" data-lec="L01">复杂系统与网络的数学表示</a></li><li><a href="network-metrics.html" data-lec="L02">网络结构指标与随机图</a></li><li><a href="network-models.html" data-lec="L03">小世界与无标度网络模型</a></li><li><a href="community-structure.html" data-lec="L04">社团结构与社区发现</a></li><li><a href="degree-correlations.html">度相关性与网络结构的高阶统计</a></li><li><a href="network-construction.html">网络构建与统计验证</a></li></ol></details><details class="dom-dynamics"><summary>网络动力学与控制</summary><ol><li><a href="d-dynamics.html">领域概览</a></li><li><a href="spreading.html" data-lec="L05">网络上的传播与免疫</a></li><li><a href="synchronization.html" data-lec="L06">同步与协同动力学</a></li><li><a href="robustness.html">网络鲁棒性、渗流与级联失效</a></li><li><a href="controllability.html" data-lec="L07">网络可控性与稳定性</a></li></ol></details><details class="dom-brain" open><summary>脑网络与连接组</summary><ol><li><a href="d-brain.html">领域概览</a></li><li><a href="brain-connectome.html" data-lec="L09">脑连接组：结构与功能连接</a></li><li><a href="dynamic-brain-networks.html" data-lec="L10">动态功能连接与多层脑网络</a></li><li><a href="fmri-data-practice.html" aria-current="page" data-lec="L17">fMRI 数据与脑网络分析实践</a><ol class="sub"><li><a href="fmri-data-practice.bold-signal.html"><span class="n">01</span>BOLD 信号与神经血管耦合</a></li><li><a href="fmri-data-practice.hrf-design.html"><span class="n">02</span>血流动力学响应与实验设计</a></li><li><a href="fmri-data-practice.glm.html"><span class="n">03</span>一般线性模型与组水平推断</a></li><li><a href="fmri-data-practice.task-rest-naturalistic.html"><span class="n">04</span>任务态、静息态与自然观影</a></li><li><a href="fmri-data-practice.preprocessing-pipeline.html"><span class="n">05</span>预处理流程</a></li><li><a href="fmri-data-practice.motion-denoising.html"><span class="n">06</span>头动与去噪</a></li><li><a href="fmri-data-practice.data-formats.html"><span class="n">07</span>数据格式：DICOM、NIfTI 与 BIDS</a></li><li><a href="fmri-data-practice.tool-ecosystem.html"><span class="n">08</span>分析工具生态</a></li><li><a href="fmri-data-practice.nilearn-pipeline.html"><span class="n">09</span>从 4D 影像到连接矩阵</a></li><li><a href="fmri-data-practice.group-inference-pitfalls.html"><span class="n">10</span>组间比较与预测建模的统计陷阱</a></li><li><a href="fmri-data-practice.open-data.html"><span class="n">11</span>公开数据资源与使用规范</a></li><li><a href="fmri-data-practice.methods-reporting.html"><span class="n">12</span>方法部分怎么写</a></li><li><a href="fmri-data-practice.derivations.html"><span class="n">13</span>数学推导与算法</a></li><li><a href="fmri-data-practice.frontiers.html"><span class="n">14</span>研究前沿与开放问题</a></li><li><a href="fmri-data-practice.biomedical.html"><span class="n">15</span>生物医学应用</a></li><li><a href="fmri-data-practice.limitations.html"><span class="n">16</span>适用范围与常见误用</a></li></ol></li></ol></details><details class="dom-symptom"><summary>症状网络与网络精神病学</summary><ol><li><a href="d-symptom.html">领域概览</a></li><li><a href="symptom-networks.html" data-lec="L11">症状网络与网络精神病学</a></li></ol></details><details class="dom-molecular"><summary>分子网络与基因调控</summary><ol><li><a href="d-molecular.html">领域概览</a></li><li><a href="molecular-networks.html" data-lec="L12">生物分子网络与拓扑特征</a></li><li><a href="gene-network-inference.html" data-lec="L13">基因调控网络推断与共表达分析</a></li></ol></details><details class="dom-medicine"><summary>网络医学与药物网络</summary><ol><li><a href="d-medicine.html">领域概览</a></li><li><a href="network-medicine.html" data-lec="L14">疾病模块、网络邻近度与药物重定位</a></li></ol></details><details class="dom-methods"><summary>计算方法与研究规范</summary><ol><li><a href="d-methods.html">领域概览</a></li><li><a href="analysis-workflow.html" data-lec="L08">网络分析流程与 NetworkX 实践</a></li><li><a href="reproducible-research.html" data-lec="L15">研究问题、可复现分析与敏感性分析</a></li><li><a href="reporting-frontiers.html" data-lec="L16">结果呈现与研究前沿</a></li></ol></details><div class="tree-links"><a href="index.html">首页</a><a href="lab.html">可视化实验室</a><a href="code.html">计算方法与代码库</a><a href="papers.html">文献知识库</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="search.html">站内搜索</a><a href="about.html">关于本站</a></div></nav><main id="main"><div class="lec-grid"><article style="min-width:0"><header class="doc-head"><nav class="crumb"><a href="domains.html">知识领域</a> <span class="sep">/</span> <a href="d-brain.html">脑网络与连接组</a></nav><div class="eyebrow" style="margin-top:14px"><b>Brain Networks &amp; Connectomics</b><span>fMRI data in practice: from scanner to connectivity matrix</span></div><h1>fMRI 数据与脑网络分析实践</h1><p class="dek">从 BOLD 信号、实验设计与一般线性模型，到预处理、去噪、数据格式与 nilearn 流程，说明 fMRI 脑网络分析每一步怎么做、怎么检查、怎么报告。</p><dl class="doc-meta"><div><dt>知识页面</dt><dd>16 页</dd></div><div><dt>阅读</dt><dd>约 69 分钟</dd></div><div><dt>代码示例</dt><dd>8 个</dd></div></dl><div class="chips"><span class="chip">fMRI</span><span class="chip">BOLD</span><span class="chip">血流动力学响应函数</span><span class="chip">实验设计</span><span class="chip">一般线性模型</span><span class="chip">预白化</span><span class="chip">静息态</span><span class="chip">自然观影</span><span class="chip">预处理</span><span class="chip">头动</span><span class="chip">帧位移</span><span class="chip">scrubbing</span><span class="chip">混杂回归</span><span class="chip">QC-FC</span></div></header><section class="block prose" id="overview"><p><a
+href="brain-connectome.html">脑连接组：结构与功能连接</a>讨论的是“脑网络是什么、怎样构建、怎样解读”：节点怎么选、边怎么估计、阈值怎么定、指标怎么比较。本专题往前退一步，讨论<strong>数据本身</strong>：功能磁共振（functional
+MRI,
+fMRI）的信号从哪里来，扫描仪输出的文件长什么样，从原始影像到每人一张连接矩阵的每一步具体怎么做，做完怎么检查，最后在论文里怎么写。前者回答“为什么这样分析”，后者回答“怎样把分析做对”。</p>
+<p>全专题围绕一条从扫描仪到结论的链条展开：</p>
+<ol type="1">
+<li><strong>信号</strong>：<a
+href="fmri-data-practice.bold-signal.html">BOLD
+信号与神经血管耦合</a>说明 fMRI 测的是什么、不是什么；<a
+href="fmri-data-practice.hrf-design.html">血流动力学响应与实验设计</a>和<a
+href="fmri-data-practice.glm.html">一般线性模型与组水平推断</a>给出任务态分析的模型；<a
+href="fmri-data-practice.task-rest-naturalistic.html">任务态、静息态与自然观影</a>比较三种采集范式对功能连接的含义。</li>
+<li><strong>清洗</strong>：<a
+href="fmri-data-practice.preprocessing-pipeline.html">预处理流程</a>逐步说明每一步解决的问题；<a
+href="fmri-data-practice.motion-denoising.html">头动与去噪</a>讨论功能连接最大的混杂因素以及怎样用
+QC-FC 检查去噪效果。</li>
+<li><strong>数据与工具</strong>：<a
+href="fmri-data-practice.data-formats.html">数据格式：DICOM、NIfTI 与
+BIDS</a>和<a
+href="fmri-data-practice.tool-ecosystem.html">分析工具生态</a>。</li>
+<li><strong>动手</strong>：<a
+href="fmri-data-practice.nilearn-pipeline.html">从 4D
+影像到连接矩阵</a>用 nilearn 在真实数据上走完整个流程；<a
+href="fmri-data-practice.group-inference-pitfalls.html">组间比较与预测建模的统计陷阱</a>讨论头动协变量、多重比较、类别不平衡和信息泄漏。</li>
+<li><strong>数据来源与报告</strong>：<a
+href="fmri-data-practice.open-data.html">公开数据资源与使用规范</a>、<a
+href="fmri-data-practice.methods-reporting.html">方法部分怎么写</a>。</li>
+</ol>
+<p>本专题处理影像的代码都在一份真实数据上运行过：nilearn 自带的发育 fMRI
+数据集中 40 名被试（儿童 31 人、成人 9
+人），他们在扫描时<strong>观看一部动画短片</strong>——这是自然观影态，不是静息态，借用它只是为了演示静息态式的连接分析流程。文中给出的输出都来自这份数据，并在
+nilearn 0.13.0 与 0.14.1 上核对过；一级/二级 GLM
+和解码的模板代码用模拟影像核对了参数与输出结构。只依赖 numpy/scipy
+的示例（HRF 卷积、预白化、FD 与
+scrubbing、混杂回归的投影性质、QC-FC、平衡准确率、分组交叉验证、FDR）在本专题的代码示例页中，可在浏览器里直接运行。</p>
+<p>连接矩阵得到以后怎样阈值化、计算哪些图论指标、如何做网络层面的统计，见<a
+href="brain-connectome.thresholding.html">阈值与加权</a>、<a
+href="brain-connectome.weighted-metrics.html">加权脑网络指标与归一化</a>和<a
+href="brain-connectome.group-comparison.html">组间比较与统计验证</a>；流程中每个分叉点对结论的影响汇总在<a
+href="brain-connectome.pipeline.html">从 fMRI
+到结论：分析流程与选择</a>。</p>
+</section><section class="block" id="pages"><h2><span class="tag">Contents</span>知识页面</h2><div class="arts"><a class="art" href="fmri-data-practice.bold-signal.html"><span class="no">01</span><span class="t">BOLD 信号与神经血管耦合</span><span class="d">fMRI 并不直接测量神经元放电。它测的是血氧水平依赖（blood-oxygen-level-dependent, BOLD）信号：局部血液中脱氧血红蛋白含量的变化。Ogawa 等…</span></a><a class="art" href="fmri-data-practice.hrf-design.html"><span class="no">02</span><span class="t">血流动力学响应与实验设计</span><span class="d">血流动力学响应函数 一个极短的神经事件引起的 BOLD 变化称为血流动力学响应函数（hemodynamic response function, HRF）。它缓慢上升，约 5 s …</span></a><a class="art" href="fmri-data-practice.glm.html"><span class="no">03</span><span class="t">一般线性模型与组水平推断</span><span class="d">任务态 fMRI 分析的核心是一般线性模型（general linear model, GLM）。对每个体素，把 T 个时间点的信号写成 设计矩阵 X 的每一列是一个回归量：各实验…</span></a><a class="art" href="fmri-data-practice.task-rest-naturalistic.html"><span class="no">04</span><span class="t">任务态、静息态与自然观影</span><span class="d">同一台扫描仪、同样的序列，采集时被试在做什么，决定了数据能回答什么问题。 范式 被试在做什么 典型问题 主要分析 对功能连接的含义 --- --- --- --- --- 任务态 …</span></a><a class="art" href="fmri-data-practice.preprocessing-pipeline.html"><span class="no">05</span><span class="t">预处理流程</span><span class="d">扫描仪输出的 BOLD 数据不能直接用来算连接。预处理的每一步针对一种特定的干扰；下表按常见顺序列出各步骤（顺序并不唯一，括号内为常用工具或参数）。 步骤 解决的问题 常见做法与检…</span></a><a class="art" href="fmri-data-practice.motion-denoising.html"><span class="no">06</span><span class="t">头动与去噪</span><span class="d">头动是功能连接研究中最难缠的混杂因素。Power 等（2012, NeuroImage）发现，即使做过刚体配准并回归了头动参数，头动仍会在全脑造成系统性的伪相关：许多长距离相关被削…</span></a><a class="art" href="fmri-data-practice.data-formats.html"><span class="no">07</span><span class="t">数据格式：DICOM、NIfTI 与 BIDS</span><span class="d">拿到脑影像数据的第一天，最常见的问题是“这一堆文件是什么”。四种格式各有分工： 格式 文件 性质 现状 --- --- --- --- DICOM .dcm（常无后缀） 医学影像的…</span></a><a class="art" href="fmri-data-practice.tool-ecosystem.html"><span class="no">08</span><span class="t">分析工具生态</span><span class="d">fMRI 分析没有唯一正确的软件。下表列出常用工具及其定位： 工具 平台 主要用途 --- --- --- SPM MATLAB 预处理、GLM、统计推断、DCM；经典的“统计参数…</span></a><a class="art" href="fmri-data-practice.nilearn-pipeline.html"><span class="no">09</span><span class="t">从 4D 影像到连接矩阵</span><span class="d">nilearn（Abraham 等, 2014）的核心思想是把脑影像变成“样本 × 特征”的矩阵，交给统计和机器学习：一名被试的 ROI 时间序列是“时间点 × 脑区”矩阵，一组被…</span></a><a class="art" href="fmri-data-practice.group-inference-pitfalls.html"><span class="no">10</span><span class="t">组间比较与预测建模的统计陷阱</span><span class="d">有了每人一张连接矩阵，最常见的两个问题是：两组的连接有没有差异？能不能用连接组区分个体属于哪一组？两者的陷阱不同。网络水平的统计方法（NBS、置换检验、零模型）见组间比较与统计验证…</span></a><a class="art" href="fmri-data-practice.open-data.html"><span class="no">11</span><span class="t">公开数据资源与使用规范</span><span class="d">没有自己的数据，也可以先用公开数据把整套流程跑通；很多方法学结论本身就建立在公开数据之上。 数据 内容 规模（以出处为准） 获取 nilearn 接口 --- --- --- --…</span></a><a class="art" href="fmri-data-practice.methods-reporting.html"><span class="no">12</span><span class="t">方法部分怎么写</span><span class="d">审稿人和读者需要能从方法部分重做一遍你的分析。OHBM 的 COBIDAS 报告（Nichols 等, 2017, Nat Neurosci）和更早的 fMRI 报告指南（Pold…</span></a><a class="art" href="fmri-data-practice.derivations.html"><span class="no">13</span><span class="t">数学推导与算法</span><span class="d">符号： T 为时间点数， p 为回归量个数， y∈ R^T 为一个体素或脑区的时间序列， X∈ R^T× p 为设计矩阵（列满秩）， C 为混杂变量矩阵， n 为被试数。 A. 双…</span></a><a class="art" href="fmri-data-practice.frontiers.html"><span class="no">14</span><span class="t">研究前沿与开放问题</span><span class="d">1. 去噪方法需要持续评估。 Wang 等（2024, PLoS Comput Biol）建立了基于 fMRIPrep 和 nilearn 的可复现去噪基准，发现剔除坏帧加 GSR…</span></a><a class="art" href="fmri-data-practice.biomedical.html"><span class="no">15</span><span class="t">生物医学应用</span><span class="d">- 术前功能定位：美国神经病学学会的实践指南（Szaflarski 等, 2017, Neurology）评估了 fMRI 在癫痫术前评估中的证据：对内侧颞叶癫痫等，fMRI 可考…</span></a><a class="art" href="fmri-data-practice.limitations.html"><span class="no">16</span><span class="t">适用范围与常见误用</span><span class="d">1. 误区：BOLD 升高就是神经元放电增加。→ 正解：BOLD 反映血流与脱氧血红蛋白的变化，与局部场电位（输入与局部加工）关系更密切；神经血管耦合本身可因疾病、年龄和药物改变。…</span></a></div></section><section class="block" id="code"><h2><span class="tag">CODE</span>计算实现</h2><p class="small">8 个完整可运行的 Python 示例，每个都给出代码、输出图和解读；可在浏览器中直接运行，或下载 <a href="notebooks/fmri-data-practice.ipynb" download>Jupyter Notebook</a> · <a href="notebooks/fmri-data-practice.py" download>Python 脚本</a> · <a class="lite-link" href="lite/notebooks/index.html?path=examples/fmri-data-practice.ipynb" target="_blank" rel="noopener">在 JupyterLite 中打开 ↗</a>。</p><div class="gallery"><a class="gcard" href="ex-fmri-data-practice-0.html"><span class="thumb"><img src="gallery/fmri-data-practice-0-0.png" alt="" loading="lazy"></span><span class="gt">双伽马 HRF 与刺激卷积——组块设计和事件相关设计的预测响应</span></a><a class="gcard" href="ex-fmri-data-practice-1.html"><span class="thumb"><img src="gallery/fmri-data-practice-1-0.png" alt="" loading="lazy"></span><span class="gt">GLM 的最小二乘估计、对比 t 值，以及忽略自相关的代价</span></a><a class="gcard" href="ex-fmri-data-practice-2.html"><span class="thumb"><img src="gallery/fmri-data-practice-2-0.png" alt="" loading="lazy"></span><span class="gt">由头动参数计算帧位移 FD、DVARS 与 scrubbing 时间掩膜</span></a><a class="gcard" href="ex-fmri-data-practice-3.html"><span class="thumb"><img src="gallery/fmri-data-practice-3-0.png" alt="" loading="lazy"></span><span class="gt">混杂回归是投影——滤波与回归的顺序为什么重要</span></a><a class="gcard" href="ex-fmri-data-practice-4.html"><span class="thumb"><img src="gallery/fmri-data-practice-4-0.png" alt="" loading="lazy"></span><span class="gt">头动伪迹的距离依赖与 QC-FC——回归与剔除坏帧前后</span></a><a class="gcard" href="ex-fmri-data-practice-5.html"><span class="thumb"><img src="gallery/fmri-data-practice-5-0.png" alt="" loading="lazy"></span><span class="gt">类别不平衡时，准确率、平衡准确率与多数类基线</span></a><a class="gcard" href="ex-fmri-data-practice-6.html"><span class="thumb"><img src="gallery/fmri-data-practice-6-0.png" alt="" loading="lazy"></span><span class="gt">信息泄漏——按 run 分组的交叉验证与在交叉验证之外做特征选择</span></a><a class="gcard" href="ex-fmri-data-practice-7.html"><span class="thumb"><img src="gallery/fmri-data-practice-7-0.png" alt="" loading="lazy"></span><span class="gt">逐边 GLM（头动作协变量）与 Benjamini–Hochberg FDR</span></a></div></section><section class="block" id="practice"><h2><span class="tag">Practice</span>自测、练习与案例</h2><div class="pgrid practice-grid"><a class="pcard-link" href="quiz-fmri-data-practice.html" data-lec="L17"><b>自测题</b><span>28 题，即时反馈与解析</span></a><a class="pcard-link" href="exercises-fmri-data-practice.html"><b>动手练习</b><span>6 个任务，浏览器中运行并自动核对</span></a><a class="pcard-link" href="case-fmri-data-practice.html"><b>真实数据案例</b><span>公开数据上的一次完整分析</span></a></div></section><section class="block prose" id="related"><h2><span class="tag">Links</span>关联知识</h2><ul>
+<li><a
+href="brain-connectome.html">脑连接组：结构与功能连接</a>：节点、边、阈值与图论指标的理论，本专题的连接矩阵正是它的输入。</li>
+<li><a
+href="dynamic-brain-networks.html">动态功能连接与多层脑网络</a>：把整段扫描的静态矩阵拆成随时间变化的连接，对头动和窗口长度更加敏感。</li>
+<li><a
+href="network-construction.html">网络构建与统计验证</a>：边权估计、零模型和多重比较的一般原则。</li>
+<li><a
+href="reproducible-research.html">研究问题、可复现分析与敏感性分析</a>：预注册、多元宇宙分析和计算环境，对应本专题的去噪方案比较与方法报告。</li>
+<li><a href="analysis-workflow.html">网络分析流程与 NetworkX
+实践</a>：从矩阵到 NetworkX 图之后的计算与可视化。</li>
+<li><a
+href="symptom-networks.html">症状网络与网络精神病学</a>：同样的偏相关与正则化思想用于量表数据。</li>
+<li><a
+href="reporting-frontiers.html">结果呈现与研究前沿</a>：图表与报告结构。</li>
+</ul>
+</section><section class="block" id="papers"><h2><span class="tag">Papers</span>论文精读</h2><div class="pgrid"><article class="pcard" data-own="0" data-dom="brain" data-k="the brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments脑影像数据结构：组织与描述神经影像实验数据的格式bids 数据标准 nifti json 元数据 数据共享 openneuro bids validator"><div class="pmeta"><span class="pbadge">经典</span><span class="pbadge dm">脑网络与连接组</span><span>Scientific Data · 2016</span></div><h3><a href="paper-gorgolewski2016_bids.html">脑影像数据结构：组织与描述神经影像实验数据的格式</a></h3><p class="porig">The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments<br><span>Gorgolewski KJ, Auer T, Calhoun VD, Craddock RC, Das S, Duff EP, et al.</span></p><p class="psum">提出用目录结构、命名规则和 JSON/TSV 元数据组织 MRI 数据的 BIDS 标准，使数据可被人和程序直接理解。</p><div class="plec small">相关专题：<a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a> <a href="brain-connectome.html">脑连接组：结构与功能连接</a></div></article><article class="pcard" data-own="0" data-dom="brain" data-k="fmriprep: a robust preprocessing pipeline for functional mrifmriprep：稳健的功能磁共振预处理流程fmri 预处理 fmriprep bids 可视化报告 混杂回归量 可重复性 空间标准化"><div class="pmeta"><span class="pbadge">经典</span><span class="pbadge dm">脑网络与连接组</span><span>Nature Methods · 2019</span></div><h3><a href="paper-esteban2019_fmriprep.html">fMRIPrep：稳健的功能磁共振预处理流程</a></h3><p class="porig">fMRIPrep: a robust preprocessing pipeline for functional MRI<br><span>Esteban O, Markiewicz CJ, Blair RW, Moodie CA, Isik AI, Erramuzpe A, et al.</span></p><p class="psum">提出能自动适应各种数据集、只做预处理而不规定后续分析的 fMRI 流程，并在 54 个公开数据集上验证其稳健性。</p><div class="plec small">相关专题：<a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a> <a href="brain-connectome.html">脑连接组：结构与功能连接</a></div></article></div></section><section class="block prose" id="references"><h2><span class="tag">References</span>核心文献</h2><h3
+id="power-等-2012spurious-but-systematic-correlations-in-functional-connectivity-mri-networks-arise-from-subject-motion">Power
+等 2012：Spurious but systematic correlations in functional connectivity
+MRI networks arise from subject motion</h3>
+<ul>
+<li><strong>背景</strong>：静息态功能连接被广泛用于研究发育与疾病，但头动的影响被普遍低估。</li>
+<li><strong>核心发现</strong>：该文（<em>NeuroImage</em>，DOI: <a
+href="https://doi.org/10.1016/j.neuroimage.2011.10.018">10.1016/j.neuroimage.2011.10.018</a>）显示，即使经过配准和头动参数回归，头动仍在全脑造成系统性伪相关：削弱长距离相关、增强短距离相关；提出
+FD 与 DVARS
+两个逐帧质量指标和剔除坏帧的做法，并据此修正了作者此前关于脑发育的部分结论。</li>
+<li><strong>阅读提示</strong>：注意 FD 的定义（50 mm
+球面换算）、阈值（FD 0.5 mm、DVARS 0.5%ΔBOLD）和“前 1 帧、后 2
+帧”的扩展规则，以及“随机删除同样多的帧不产生距离效应”这一对照分析。</li>
+<li><strong>思考题</strong>：如果患者组的头动更大，你会如何设计分析，区分“疾病导致的连接改变”与“头动导致的伪连接”？</li>
+</ul>
+<h3
+id="esteban-等-2019fmriprep-a-robust-preprocessing-pipeline-for-functional-mri">Esteban
+等 2019：fMRIPrep: a robust preprocessing pipeline for functional
+MRI</h3>
+<ul>
+<li><strong>要点</strong>：<em>Nature Methods</em>，DOI: <a
+href="https://doi.org/10.1038/s41592-018-0235-4">10.1038/s41592-018-0235-4</a>。一条能根据输入数据自动调整、对后续分析不作预设的预处理流程，输出预处理数据、完整的混杂变量表和可视化质控报告；阅读时重点看它“做什么、不做什么”。</li>
+<li><strong>精读</strong>：<a
+href="paper-esteban2019_fmriprep.html">Esteban 2019</a></li>
+</ul>
+<h3 id="gorgolewski-等-2016the-brain-imaging-data-structure">Gorgolewski
+等 2016：The brain imaging data structure</h3>
+<ul>
+<li><strong>要点</strong>：<em>Scientific Data</em>，DOI: <a
+href="https://doi.org/10.1038/sdata.2016.44">10.1038/sdata.2016.44</a>。用目录结构、文件命名和
+JSON/TSV
+元数据描述一次神经影像实验，使软件能自动识别数据；可对照本专题的目录示例理解实体、后缀、数据类型和继承原则。</li>
+<li><strong>精读</strong>：<a
+href="paper-gorgolewski2016_bids.html">Gorgolewski 2016</a></li>
+</ul>
+<h3
+id="ciric-等-2017benchmarking-of-participant-level-confound-regression-strategies">Ciric
+等 2017：Benchmarking of participant-level confound regression
+strategies</h3>
+<ul>
+<li><strong>背景</strong>：去噪策略层出不穷，却缺少统一标准的比较。</li>
+<li><strong>核心发现</strong>：该文（<em>NeuroImage</em>，DOI: <a
+href="https://doi.org/10.1016/j.neuroimage.2017.03.020">10.1016/j.neuroimage.2017.03.020</a>）在
+393 名被试中按 QC-FC、距离依赖、网络可识别性和自由度损失比较 14
+种策略，揭示两种权衡：含 GSR
+的策略使头动–连接关联最小但暴露距离依赖；剔除坏帧减轻距离依赖但损失更多数据。</li>
+<li><strong>阅读提示</strong>：本专题的 QC-FC
+检查直接沿用其定义（控制年龄与性别的偏相关）。</li>
+<li><strong>思考题</strong>：对一项发育研究，你会把哪个评价标准放在首位？为什么？</li>
+</ul>
+<h3 id="补充文献">补充文献</h3>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>主题</th>
+<th>文献</th>
+<th>DOI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BOLD 对比的发现</td>
+<td>Ogawa 等 1990, <em>PNAS</em></td>
+<td><a
+href="https://doi.org/10.1073/pnas.87.24.9868">10.1073/pnas.87.24.9868</a></td>
+</tr>
+<tr>
+<td>血流与氧代谢的失耦联</td>
+<td>Fox &amp; Raichle 1986, <em>PNAS</em></td>
+<td><a
+href="https://doi.org/10.1073/pnas.83.4.1140">10.1073/pnas.83.4.1140</a></td>
+</tr>
+<tr>
+<td>BOLD 的神经生理基础</td>
+<td>Logothetis 等 2001, <em>Nature</em></td>
+<td><a href="https://doi.org/10.1038/35084005" target="_blank" rel="noopener">10.1038/35084005</a></td>
+</tr>
+<tr>
+<td>线性系统检验</td>
+<td>Boynton 等 1996, <em>J Neurosci</em></td>
+<td><a
+href="https://doi.org/10.1523/JNEUROSCI.16-13-04207.1996">10.1523/JNEUROSCI.16-13-04207.1996</a></td>
+</tr>
+<tr>
+<td>检测力与估计效率</td>
+<td>Liu 等 2001, <em>NeuroImage</em></td>
+<td><a
+href="https://doi.org/10.1006/nimg.2000.0728">10.1006/nimg.2000.0728</a></td>
+</tr>
+<tr>
+<td>一般线性模型</td>
+<td>Friston 等 1994, <em>Hum Brain Mapp</em></td>
+<td><a
+href="https://doi.org/10.1002/hbm.460020402">10.1002/hbm.460020402</a></td>
+</tr>
+<tr>
+<td>时间自相关与预白化</td>
+<td>Woolrich 等 2001, <em>NeuroImage</em></td>
+<td><a
+href="https://doi.org/10.1006/nimg.2001.0931">10.1006/nimg.2001.0931</a></td>
+</tr>
+<tr>
+<td>团块推断的假阳性</td>
+<td>Eklund 等 2016, <em>PNAS</em></td>
+<td><a
+href="https://doi.org/10.1073/pnas.1602413113">10.1073/pnas.1602413113</a></td>
+</tr>
+<tr>
+<td>FDR</td>
+<td>Benjamini &amp; Hochberg 1995, <em>J R Stat Soc B</em></td>
+<td><a
+href="https://doi.org/10.1111/j.2517-6161.1995.tb02031.x">10.1111/j.2517-6161.1995.tb02031.x</a></td>
+</tr>
+<tr>
+<td>静息态功能连接</td>
+<td>Biswal 等 1995, <em>Magn Reson Med</em></td>
+<td><a
+href="https://doi.org/10.1002/mrm.1910340409">10.1002/mrm.1910340409</a></td>
+</tr>
+<tr>
+<td>Inscapes 与头动</td>
+<td>Vanderwal 等 2015, <em>NeuroImage</em></td>
+<td><a
+href="https://doi.org/10.1016/j.neuroimage.2015.07.069">10.1016/j.neuroimage.2015.07.069</a></td>
+</tr>
+<tr>
+<td>示例数据</td>
+<td>Richardson 等 2018, <em>Nat Commun</em></td>
+<td><a
+href="https://doi.org/10.1038/s41467-018-03399-2">10.1038/s41467-018-03399-2</a></td>
+</tr>
+<tr>
+<td>头动与发育研究</td>
+<td>Satterthwaite 等 2012, <em>NeuroImage</em></td>
+<td><a
+href="https://doi.org/10.1016/j.neuroimage.2011.12.063">10.1016/j.neuroimage.2011.12.063</a></td>
+</tr>
+<tr>
+<td>24 参数模型</td>
+<td>Friston 等 1996, <em>Magn Reson Med</em></td>
+<td><a
+href="https://doi.org/10.1002/mrm.1910350312">10.1002/mrm.1910350312</a></td>
+</tr>
+<tr>
+<td>36 参数模型</td>
+<td>Satterthwaite 等 2013, <em>NeuroImage</em></td>
+<td><a
+href="https://doi.org/10.1016/j.neuroimage.2012.08.052">10.1016/j.neuroimage.2012.08.052</a></td>
+</tr>
+<tr>
+<td>CompCor</td>
+<td>Behzadi 等 2007, <em>NeuroImage</em></td>
+<td><a
+href="https://doi.org/10.1016/j.neuroimage.2007.04.042">10.1016/j.neuroimage.2007.04.042</a></td>
+</tr>
+<tr>
+<td>ICA-AROMA</td>
+<td>Pruim 等 2015, <em>NeuroImage</em></td>
+<td><a
+href="https://doi.org/10.1016/j.neuroimage.2015.02.064">10.1016/j.neuroimage.2015.02.064</a></td>
+</tr>
+<tr>
+<td>去噪流程比较</td>
+<td>Parkes 等 2018, <em>NeuroImage</em></td>
+<td><a
+href="https://doi.org/10.1016/j.neuroimage.2017.12.073">10.1016/j.neuroimage.2017.12.073</a></td>
+</tr>
+<tr>
+<td>去噪的持续评估</td>
+<td>Wang 等 2024, <em>PLoS Comput Biol</em></td>
+<td><a
+href="https://doi.org/10.1371/journal.pcbi.1011942">10.1371/journal.pcbi.1011942</a></td>
+</tr>
+<tr>
+<td>滤波与回归的频谱错配</td>
+<td>Hallquist 等 2013, <em>NeuroImage</em></td>
+<td><a
+href="https://doi.org/10.1016/j.neuroimage.2013.05.116">10.1016/j.neuroimage.2013.05.116</a></td>
+</tr>
+<tr>
+<td>模块化流程重新引入伪迹</td>
+<td>Lindquist 等 2019, <em>Hum Brain Mapp</em></td>
+<td><a
+href="https://doi.org/10.1002/hbm.24528">10.1002/hbm.24528</a></td>
+</tr>
+<tr>
+<td>MRI 面部识别</td>
+<td>Schwarz 等 2019, <em>N Engl J Med</em></td>
+<td><a
+href="https://doi.org/10.1056/NEJMc1908881">10.1056/NEJMc1908881</a></td>
+</tr>
+<tr>
+<td>nilearn 的设计</td>
+<td>Abraham 等 2014, <em>Front Neuroinform</em></td>
+<td><a
+href="https://doi.org/10.3389/fninf.2014.00014">10.3389/fninf.2014.00014</a></td>
+</tr>
+<tr>
+<td>DPABI</td>
+<td>Yan 等 2016, <em>Neuroinformatics</em></td>
+<td><a
+href="https://doi.org/10.1007/s12021-016-9299-4">10.1007/s12021-016-9299-4</a></td>
+</tr>
+<tr>
+<td>多站点自闭症分类</td>
+<td>Abraham 等 2017, <em>NeuroImage</em></td>
+<td><a
+href="https://doi.org/10.1016/j.neuroimage.2016.10.045">10.1016/j.neuroimage.2016.10.045</a></td>
+</tr>
+<tr>
+<td>交叉验证的误差棒</td>
+<td>Varoquaux 2018, <em>NeuroImage</em></td>
+<td><a
+href="https://doi.org/10.1016/j.neuroimage.2017.06.061">10.1016/j.neuroimage.2017.06.061</a></td>
+</tr>
+<tr>
+<td>双重使用</td>
+<td>Kriegeskorte 等 2009, <em>Nat Neurosci</em></td>
+<td><a href="https://doi.org/10.1038/nn.2303" target="_blank" rel="noopener">10.1038/nn.2303</a></td>
+</tr>
+<tr>
+<td>解码中的混杂</td>
+<td>Snoek 等 2019, <em>NeuroImage</em></td>
+<td><a
+href="https://doi.org/10.1016/j.neuroimage.2018.09.074">10.1016/j.neuroimage.2018.09.074</a></td>
+</tr>
+<tr>
+<td>协方差分析的误用</td>
+<td>Miller &amp; Chapman 2001, <em>J Abnorm Psychol</em></td>
+<td><a
+href="https://doi.org/10.1037/0021-843X.110.1.40">10.1037/0021-843X.110.1.40</a></td>
+</tr>
+<tr>
+<td>报告规范</td>
+<td>Nichols 等 2017, <em>Nat Neurosci</em></td>
+<td><a href="https://doi.org/10.1038/nn.4500" target="_blank" rel="noopener">10.1038/nn.4500</a></td>
+</tr>
+<tr>
+<td>OpenNeuro</td>
+<td>Markiewicz 等 2021, <em>eLife</em></td>
+<td><a
+href="https://doi.org/10.7554/eLife.71774">10.7554/eLife.71774</a></td>
+</tr>
+<tr>
+<td>REST-meta-MDD</td>
+<td>Yan 等 2019, <em>PNAS</em></td>
+<td><a
+href="https://doi.org/10.1073/pnas.1900390116">10.1073/pnas.1900390116</a></td>
+</tr>
+<tr>
+<td>术前 fMRI 指南</td>
+<td>Szaflarski 等 2017, <em>Neurology</em></td>
+<td><a
+href="https://doi.org/10.1212/WNL.0000000000003532">10.1212/WNL.0000000000003532</a></td>
+</tr>
+<tr>
+<td>生物型的复现</td>
+<td>Dinga 等 2019, <em>NeuroImage Clin</em></td>
+<td><a
+href="https://doi.org/10.1016/j.nicl.2019.101796">10.1016/j.nicl.2019.101796</a></td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="block" id="data"><h2><span class="tag">Data &amp; tools</span>相关数据与软件</h2><div class="rgrid"><a class="rcard" href="r-dcm2niix.html" data-dom="brain methods" data-k="dcm2niix 把 mri 的 dicom 文件转换为 nifti，并生成 bids 格式 json 元数据的命令行工具。"><span class="kind">软件/工具包</span><b>dcm2niix</b><span class="d">把 MRI 的 DICOM 文件转换为 NIfTI，并生成 BIDS 格式 JSON 元数据的命令行工具。</span></a><a class="rcard" href="r-bids-validator.html" data-dom="brain methods" data-k="bids validator（bids 数据验证器） 检查神经影像数据集是否符合 bids 规范的验证工具，提供网页版和命令行版。"><span class="kind">软件/工具包</span><b>BIDS Validator（BIDS 数据验证器）</b><span class="d">检查神经影像数据集是否符合 BIDS 规范的验证工具，提供网页版和命令行版。</span></a><a class="rcard" href="r-fmriprep.html" data-dom="brain methods" data-k="fmriprep 根据 bids 输入自动配置的 fmri 预处理流程，输出预处理数据、混杂回归量和质控报告。"><span class="kind">软件/工具包</span><b>fMRIPrep</b><span class="d">根据 BIDS 输入自动配置的 fMRI 预处理流程，输出预处理数据、混杂回归量和质控报告。</span></a><a class="rcard" href="r-mriqc.html" data-dom="brain methods" data-k="mriqc 为结构像和功能像计算无参考图像质量指标并生成可视化报告的质控工具。"><span class="kind">软件/工具包</span><b>MRIQC</b><span class="d">为结构像和功能像计算无参考图像质量指标并生成可视化报告的质控工具。</span></a><a class="rcard" href="r-dpabi.html" data-dom="brain" data-k="dpabi（脑影像数据处理与分析工具箱） 基于 matlab 的图形界面脑影像（尤其是静息态 fmri）处理与分析工具箱，由 dparsf 发展而来。"><span class="kind">软件/工具包</span><b>DPABI（脑影像数据处理与分析工具箱）</b><span class="d">基于 MATLAB 的图形界面脑影像（尤其是静息态 fMRI）处理与分析工具箱，由 DPARSF 发展而来。</span></a><a class="rcard" href="r-hcp-mmp-atlas.html" data-dom="brain" data-k="hcp-mmp1.0 多模态皮层分区（glasser 图谱） 基于 hcp 多模态 mri 划分的人类大脑皮层图谱，每半球 180 个区。"><span class="kind">脑图谱</span><b>HCP-MMP1.0 多模态皮层分区（Glasser 图谱）</b><span class="d">基于 HCP 多模态 MRI 划分的人类大脑皮层图谱，每半球 180 个区。</span></a><a class="rcard" href="r-harvard-oxford-atlas.html" data-dom="brain" data-k="harvard–oxford 皮层与皮层下图谱 随 fsl 发布的概率解剖图谱，含 48 个皮层区和 21 个皮层下结构。"><span class="kind">脑图谱</span><b>Harvard–Oxford 皮层与皮层下图谱</b><span class="d">随 FSL 发布的概率解剖图谱，含 48 个皮层区和 21 个皮层下结构。</span></a></div></section><section class="block prose" id="resources"><h2><span class="tag">Further</span>延伸资源</h2><div class="table-wrap"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>类型</th>
+<th>资源</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>软件</td>
+<td><a href="r-nilearn.html">nilearn</a>：<a
+href="https://nilearn.github.io/stable/connectivity/functional_connectomes.html">功能连接组教程</a>、<a
+href="https://nilearn.github.io/stable/modules/generated/nilearn.interfaces.fmriprep.load_confounds_strategy.html"><code>load_confounds_strategy</code>
+文档</a></td>
+<td>本专题流程的官方说明；参数以所用版本的文档为准</td>
+</tr>
+<tr>
+<td>软件</td>
+<td><a href="https://fmriprep.org/en/stable/" target="_blank" rel="noopener">fMRIPrep 文档</a></td>
+<td>输出目录与混杂变量表的完整说明</td>
+</tr>
+<tr>
+<td>软件</td>
+<td><a href="https://mriqc.readthedocs.io/en/latest/" target="_blank" rel="noopener">MRIQC
+文档</a></td>
+<td>图像质量指标与报告</td>
+</tr>
+<tr>
+<td>规范</td>
+<td><a href="https://bids-specification.readthedocs.io/en/stable/" target="_blank" rel="noopener">BIDS
+规范</a>、<a href="https://bids-standard.github.io/bids-validator/" target="_blank" rel="noopener">BIDS
+Validator</a></td>
+<td>命名、元数据字段与合规检查</td>
+</tr>
+<tr>
+<td>工具</td>
+<td><a href="https://github.com/rordenlab/dcm2niix" target="_blank" rel="noopener">dcm2niix</a>、<a
+href="https://heudiconv.readthedocs.io/">HeuDiConv</a></td>
+<td>DICOM 转换与自动整理成 BIDS</td>
+</tr>
+<tr>
+<td>工具</td>
+<td><a href="https://nipy.org/nibabel/" target="_blank" rel="noopener">NiBabel</a></td>
+<td>Python 读写 NIfTI 等格式</td>
+</tr>
+<tr>
+<td>工具</td>
+<td><a href="https://rfmri.org/DPABI" target="_blank" rel="noopener">DPABI</a>、<a
+href="r-gretna.html">GRETNA</a>、<a
+href="r-brainnet-viewer.html">BrainNet Viewer</a></td>
+<td>图形界面的静息态处理、图论分析与绘图</td>
+</tr>
+<tr>
+<td>工具</td>
+<td><a href="https://www.fil.ion.ucl.ac.uk/spm/" target="_blank" rel="noopener">SPM</a>、<a
+href="https://fsl.fmrib.ox.ac.uk/fsl/">FSL</a>、<a
+href="https://afni.nimh.nih.gov/">AFNI</a>、<a
+href="https://web.conn-toolbox.org/">CONN</a></td>
+<td>经典分析软件包</td>
+</tr>
+<tr>
+<td>工具</td>
+<td><a href="https://www.datalad.org/" target="_blank" rel="noopener">DataLad</a></td>
+<td>数据集的版本管理与下载</td>
+</tr>
+<tr>
+<td>数据</td>
+<td><a href="r-openneuro.html">OpenNeuro</a>：<a
+href="https://openneuro.org/datasets/ds000228">ds000228</a></td>
+<td>本专题示例数据的原始版本</td>
+</tr>
+<tr>
+<td>数据</td>
+<td><a href="r-hcp.html">HCP</a>、<a href="r-abide.html">ABIDE</a>、<a
+href="r-uk-biobank.html">UK Biobank</a>、<a
+href="https://fcon_1000.projects.nitrc.org/indi/adhd200/">ADHD-200</a></td>
+<td>常用的大样本与疾病数据</td>
+</tr>
+<tr>
+<td>图谱</td>
+<td><a href="r-schaefer-atlas.html">Schaefer 图谱</a>、<a
+href="r-aal-atlas.html">AAL</a>、<a
+href="r-brainnetome-atlas.html">Brainnetome</a></td>
+<td>节点定义</td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="block prose" id="questions"><h2><span class="tag">Open questions</span>开放问题</h2><ol type="1">
+<li>你的研究中两组被试的头动很可能不同（如患者与对照、儿童与成人）。在看结果之前，写下你的去噪方案、坏帧剔除规则、被试排除标准和
+QC-FC
+检查方法，并说明如果排除标准导致两组人数严重失衡，你会怎样处理。</li>
+<li>观影范式提高了依从性，但引入了刺激驱动的共同成分。设想一个比较患者与对照的研究，讨论用静息态还是观影态更合适，以及怎样用被试间相关或被试间功能相关把刺激驱动成分与内在连接分开。</li>
+<li>一篇论文报告“基于静息态连接组的分类器区分患者与对照，准确率
+85%”。列出你需要从方法部分核对的至少五项信息，并说明其中每一项缺失时，85%
+可能高估了多少、为什么。</li>
+<li>5.6 分钟的扫描经带通滤波后只剩约 46
+个自由度。如果你只能采集这么长的数据，你会在去噪方案、带通频段和连接估计方法上作出哪些调整？如果可以延长扫描，你会优先延长到多长，依据是什么？</li>
+</ol>
+</section></article><aside class="toc" data-auto aria-label="本页目录"><b>本页目录</b></aside></div></main></div><div class="nav-scrim" hidden></div><footer class="site"><div><b>生物医学网络科学</b><span>Biomedical Network Science</span><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="about.html">关于本站</a></div></footer><script src="assets/js/site.js?v=f9da7610"></script></body></html>

@@ -1,0 +1,111 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>fMRIPrep：稳健的功能磁共振预处理流程 · 生物医学网络科学</title><meta name="description" content="论文精读：fMRIPrep: a robust preprocessing pipeline for functional MRI"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Serif+SC:wght@600;700&display=swap"><link rel="stylesheet" href="assets/css/site.css?v=27b56190"><script>try{var t=localStorage.getItem("bcna:theme");if(t)document.documentElement.setAttribute("data-theme",JSON.parse(t))}catch(e){}</script></head><body class="dom-brain"><header class="topbar"><div class="topbar-inner"><button class="menu-btn" type="button" aria-label="打开知识目录" aria-expanded="false">☰ 目录</button><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" opacity=".55"><line x1="6" y1="7" x2="18" y2="5"/><line x1="6" y1="7" x2="13" y2="19"/><line x1="18" y1="5" x2="13" y2="19"/><line x1="18" y1="5" x2="22" y2="15"/><line x1="13" y1="19" x2="22" y2="15"/></g><circle cx="6" cy="7" r="3" fill="#3047c2"/><circle cx="18" cy="5" r="2.4" fill="#3047c2"/><circle cx="13" cy="19" r="4" fill="#d9661f"/><circle cx="22" cy="15" r="2.2" fill="#3047c2"/></svg><span>生物医学网络科学<small>Biomedical Network Science</small></span></a><nav class="topnav" aria-label="主导航"><a href="index.html">首页</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html" aria-current="page">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a></nav><form class="top-search" action="search.html" role="search"><input type="search" name="q" placeholder="搜索概念、算法、论文…" aria-label="站内搜索"></form><button class="theme-btn" type="button" aria-label="切换深浅色">◐</button></div></header><div class="shell"><nav class="rail tree" aria-label="知识体系"><details class="dom-theory"><summary>网络基础理论</summary><ol><li><a href="d-theory.html">领域概览</a></li><li><a href="network-basics.html" data-lec="L01">复杂系统与网络的数学表示</a></li><li><a href="network-metrics.html" data-lec="L02">网络结构指标与随机图</a></li><li><a href="network-models.html" data-lec="L03">小世界与无标度网络模型</a></li><li><a href="community-structure.html" data-lec="L04">社团结构与社区发现</a></li><li><a href="degree-correlations.html">度相关性与网络结构的高阶统计</a></li><li><a href="network-construction.html">网络构建与统计验证</a></li></ol></details><details class="dom-dynamics"><summary>网络动力学与控制</summary><ol><li><a href="d-dynamics.html">领域概览</a></li><li><a href="spreading.html" data-lec="L05">网络上的传播与免疫</a></li><li><a href="synchronization.html" data-lec="L06">同步与协同动力学</a></li><li><a href="robustness.html">网络鲁棒性、渗流与级联失效</a></li><li><a href="controllability.html" data-lec="L07">网络可控性与稳定性</a></li></ol></details><details class="dom-brain" open><summary>脑网络与连接组</summary><ol><li><a href="d-brain.html">领域概览</a></li><li><a href="brain-connectome.html" data-lec="L09">脑连接组：结构与功能连接</a></li><li><a href="dynamic-brain-networks.html" data-lec="L10">动态功能连接与多层脑网络</a></li><li><a href="fmri-data-practice.html" aria-current="page" data-lec="L17">fMRI 数据与脑网络分析实践</a><ol class="sub"><li><a href="fmri-data-practice.bold-signal.html"><span class="n">01</span>BOLD 信号与神经血管耦合</a></li><li><a href="fmri-data-practice.hrf-design.html"><span class="n">02</span>血流动力学响应与实验设计</a></li><li><a href="fmri-data-practice.glm.html"><span class="n">03</span>一般线性模型与组水平推断</a></li><li><a href="fmri-data-practice.task-rest-naturalistic.html"><span class="n">04</span>任务态、静息态与自然观影</a></li><li><a href="fmri-data-practice.preprocessing-pipeline.html"><span class="n">05</span>预处理流程</a></li><li><a href="fmri-data-practice.motion-denoising.html"><span class="n">06</span>头动与去噪</a></li><li><a href="fmri-data-practice.data-formats.html"><span class="n">07</span>数据格式：DICOM、NIfTI 与 BIDS</a></li><li><a href="fmri-data-practice.tool-ecosystem.html"><span class="n">08</span>分析工具生态</a></li><li><a href="fmri-data-practice.nilearn-pipeline.html"><span class="n">09</span>从 4D 影像到连接矩阵</a></li><li><a href="fmri-data-practice.group-inference-pitfalls.html"><span class="n">10</span>组间比较与预测建模的统计陷阱</a></li><li><a href="fmri-data-practice.open-data.html"><span class="n">11</span>公开数据资源与使用规范</a></li><li><a href="fmri-data-practice.methods-reporting.html"><span class="n">12</span>方法部分怎么写</a></li><li><a href="fmri-data-practice.derivations.html"><span class="n">13</span>数学推导与算法</a></li><li><a href="fmri-data-practice.frontiers.html"><span class="n">14</span>研究前沿与开放问题</a></li><li><a href="fmri-data-practice.biomedical.html"><span class="n">15</span>生物医学应用</a></li><li><a href="fmri-data-practice.limitations.html"><span class="n">16</span>适用范围与常见误用</a></li></ol></li></ol></details><details class="dom-symptom"><summary>症状网络与网络精神病学</summary><ol><li><a href="d-symptom.html">领域概览</a></li><li><a href="symptom-networks.html" data-lec="L11">症状网络与网络精神病学</a></li></ol></details><details class="dom-molecular"><summary>分子网络与基因调控</summary><ol><li><a href="d-molecular.html">领域概览</a></li><li><a href="molecular-networks.html" data-lec="L12">生物分子网络与拓扑特征</a></li><li><a href="gene-network-inference.html" data-lec="L13">基因调控网络推断与共表达分析</a></li></ol></details><details class="dom-medicine"><summary>网络医学与药物网络</summary><ol><li><a href="d-medicine.html">领域概览</a></li><li><a href="network-medicine.html" data-lec="L14">疾病模块、网络邻近度与药物重定位</a></li></ol></details><details class="dom-methods"><summary>计算方法与研究规范</summary><ol><li><a href="d-methods.html">领域概览</a></li><li><a href="analysis-workflow.html" data-lec="L08">网络分析流程与 NetworkX 实践</a></li><li><a href="reproducible-research.html" data-lec="L15">研究问题、可复现分析与敏感性分析</a></li><li><a href="reporting-frontiers.html" data-lec="L16">结果呈现与研究前沿</a></li></ol></details><div class="tree-links"><a href="index.html">首页</a><a href="lab.html">可视化实验室</a><a href="code.html">计算方法与代码库</a><a href="papers.html">文献知识库</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="search.html">站内搜索</a><a href="about.html">关于本站</a></div></nav><main id="main"><div class="lec-grid"><div style="min-width:0"><div class="lec-head"><nav class="crumb"><a href="papers.html">文献知识库</a> › 脑网络与连接组</nav><div class="eyebrow"><b>经典论文</b><span>难度：入门</span></div><h1>fMRIPrep：稳健的功能磁共振预处理流程</h1><p class="porig big">fMRIPrep: a robust preprocessing pipeline for functional MRI</p><p class="small">Esteban O, Markiewicz CJ, Blair RW, Moodie CA, Isik AI, Erramuzpe A, et al. · <i>Nature Methods</i> 2019 · <a href="https://doi.org/10.1038/s41592-018-0235-4" target="_blank" rel="noopener">DOI: 10.1038/s41592-018-0235-4</a></p><div class="chips"><span class="chip">fMRI 预处理</span><span class="chip">fMRIPrep</span><span class="chip">BIDS</span><span class="chip">可视化报告</span><span class="chip">混杂回归量</span><span class="chip">可重复性</span><span class="chip">空间标准化</span></div><div class="objectives"><h2>一句话</h2><p style="margin:0">提出能自动适应各种数据集、只做预处理而不规定后续分析的 fMRI 流程，并在 54 个公开数据集上验证其稳健性。</p><p class="small" style="margin:8px 0 0">相关专题：<a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a>、<a href="brain-connectome.html">脑连接组：结构与功能连接</a></p></div></div><section class="block prose" id="notes"><h2 id="一句话看懂">一句话看懂</h2>
+<p>fMRI 预处理过去几乎每项研究都自己拼一条流程。fMRIPrep
+把各软件包中公认较好的工具组合成一条能<strong>根据输入数据自动调整</strong>的流程：读取
+BIDS
+格式的数据和元数据，自己决定该做哪些步骤，输出预处理后的数据、一整套可选的混杂回归量和逐被试的可视化质控报告，但<strong>不替用户做去噪和平滑</strong>。作者在
+54 个公开数据集上用人工目视评分反复测试，并与 FSL feat
+比较，显示它引入的不受控空间平滑更少。</p>
+<h2 id="研究背景与问题">研究背景与问题</h2>
+<p>预处理决定了后续统计的有效性：配准失败会在脑外“找到”激活，未处理的头动会制造出看似真实的功能连接。各个步骤都有成熟工具（AFNI、ANTs、FreeSurfer、FSL、Nilearn、SPM），但采集协议千差万别，研究者往往为每项研究定制流程。作者把这种做法的代价称为“流程债务”：每次重写都可能引入错误，也加剧了分析灵活性带来的可重复性问题。</p>
+<p>已有的整体流程（afni_proc.py、FSL feat、C-PAC、HCP Pipelines、SPM
+批处理）各自预设了特定的后续分析方法；例如 C-PAC 和 feat
+只支持体积分析，而直接采用 HCP
+等大型联盟的流程，又要以其采集方案和实验设计为前提。作者要解决的问题是：能否有一条<strong>对后续分析不作预设</strong>、又能稳健处理几乎任意数据集的预处理流程？</p>
+<h2 id="核心思想与方法">核心思想与方法</h2>
+<div class="callout-def">
+<p><strong>分析无关</strong>（analysis-agnostic）：预处理只做空间与伪迹校正，并提供多种输出空间（个体空间、MNI
+模板、FreeSurfer
+表面等）和混杂信号估计，但不做空间平滑、时间滤波或去噪回归，让后续分析自行选择。</p>
+<p><strong>玻璃盒</strong>（glass
+box）：与“黑盒”相对，用可视化报告、自动生成的方法描述（引用样板）、完整文档和开源开发，让用户看清每一步对数据做了什么。</p>
+</div>
+<p><strong>流程</strong>分解剖和功能两部分，由 Nipype 调度：</p>
+<ul>
+<li><strong>解剖像</strong>：N4 偏场校正与去头骨（ANTs）；FreeSurfer
+重建皮层表面（可选）；用 ANTs 非线性配准到 ICBM 152 2009c
+非对称模板；FSL FAST 组织分割。</li>
+<li><strong>功能像</strong>：生成参考体积；mcflirt
+估计头动；有层采集时间时可选用 AFNI
+做层间时间校正；有场图时做磁敏感畸变校正，没有场图时可选“无场图”校正；用基于边界的配准（9
+个自由度）对齐到 T1
+像；所有变换合并后<strong>一次插值</strong>重采样到目标空间。</li>
+<li><strong>混杂信号</strong>：默认不做时间去噪，只计算可供回归的信号：头动参数、帧位移（FD）、DVARS、aCompCor
+与 tCompCor 各 6 个成分、脑脊液/白质/全脑平均信号，以及可选的 ICA-AROMA
+回归量。</li>
+</ul>
+<p>BIDS 让 fMRIPrep 无需人工指定就能找到 T1 像、BOLD 序列、场图和
+TR、层采集时间等参数（见<a
+href="paper-gorgolewski2016_bids.html">Gorgolewski 2016</a>）。软件以
+Docker 和 Singularity 容器发布，每个版本固定全部依赖。</p>
+<p><strong>验证</strong>分两个阶段。第一阶段“找错”：用 MRIQC 从 OpenfMRI
+的 30 个数据集中挑出 120
+名图像质量较差的被试，处理后修复发现的问题，发布 1.0.0
+版。第二阶段“质量保证”：覆盖 54 个数据集，每个随机取 4
+名被试（有一个数据集只有 1 人），共 325 名被试；专家按 7
+个检查点（总体、表面重建、脑掩模与分割、空间标准化、CompCor 区域、BOLD
+与 T1 配准、畸变校正）打 0（不可用）到
+3（优秀）分，发现问题即修复，直至发布 1.0.8 版。</p>
+<h2 id="主要发现">主要发现</h2>
+<ol type="1">
+<li><strong>覆盖面广</strong>：54 个数据集占当时 OpenfMRI 中同时含 T1
+像和 BOLD 的 58 个研究的 93%，扫描仪厂商约 70% 为 Siemens、各约 14% 为
+Philips 和 GE，场强有 1.5 T 和 3 T。</li>
+<li><strong>迭代测试提升质量</strong>：1.0.0 版有 2
+个数据集总体评分低于“差”、4 个低于“可接受”；第二阶段结束时，50
+个数据集平均评分高于“可接受”，其余 4 个也都高于“差”。</li>
+<li><strong>更少的不受控平滑</strong>：在 UCLA
+神经精神表型联盟数据（ds000030，257 名被试的停止信号任务）上与 FSL feat
+5.0.10 比较（两者都关闭平滑和滤波），fMRIPrep 输出的估计平滑度低于 4.0
+mm，接近原始 3×3×4 mm 分辨率；feat 的输出本身更平滑。</li>
+<li><strong>更好的解剖对齐</strong>：MNI 空间中平均 BOLD
+图的被试间标准差图显示，feat
+在脑轮廓附近变异更大，提示空间标准化较差；fMRIPrep
+在眶额等易受磁敏感畸变影响的区域对齐更好。</li>
+<li><strong>统计结果相当</strong>：个体水平激活计数图在两条流程间非常相似，fMRIPrep
+的结果更局限于皮层；组水平分析（每个样本量 10–120 人重复抽样 200
+次）两者表现相当，差别主要在平滑程度。</li>
+</ol>
+<h2 id="怎样读这篇论文">怎样读这篇论文</h2>
+<p>先读引言和“与其他流程的比较”一节，理解“分析无关”的定位；再看图 1
+的流程图和表 1（每个步骤用了哪个软件）。验证部分重点看图 2
+的评分变化和补充材料中的评分规程，理解如何把目视质控纳入软件测试；与
+feat 比较的图 3、图 4 看结论即可。</p>
+<h2 id="局限与后续工作">局限与后续工作</h2>
+<ul>
+<li><strong>评价以目视为主</strong>：作者承认质量评估依赖目视和半目视方法，缺少通用的定量基准。</li>
+<li><strong>适用范围</strong>：极窄视野的 BOLD
+数据被排除在验证之外；婴儿、肿瘤、切除或病灶脑可能表现欠佳；动物数据当时尚未支持。</li>
+<li><strong>预处理不等于去噪</strong>：fMRIPrep
+只提供混杂回归量，选择哪些回归量、是否做全局信号回归和剔除坏帧，仍由研究者决定，而这些选择会显著改变功能连接（见<a
+href="fmri-data-practice.motion-denoising.html">头动与去噪</a>和<a
+href="brain-connectome.preprocessing.html">预处理对功能连接的影响</a>）。</li>
+<li><strong>版本即方法</strong>：软件持续更新（截至 2026 年 10
+月的版本号已到
+25.2.x），不同版本的结果可能不同。应在论文中报告版本，并按官方建议逐字使用报告中的方法描述样板。作者团队后来在
+<em>Nature Protocols</em>（Esteban 等, 2020）中给出了基于 fMRIPrep
+输出做任务态分析的完整流程。</li>
+</ul>
+<h2 id="关联知识">关联知识</h2>
+<ul>
+<li><a
+href="fmri-data-practice.preprocessing-pipeline.html">预处理流程</a>逐步解释了本文流程中的每个环节；<a
+href="fmri-data-practice.tool-ecosystem.html">分析工具生态</a>比较了
+fMRIPrep 与其他软件包的定位。</li>
+<li>本文的输入依赖 BIDS 标准，见<a
+href="fmri-data-practice.data-formats.html">数据格式：DICOM、NIfTI 与
+BIDS</a>；方法部分如何引用样板与版本，见<a
+href="fmri-data-practice.methods-reporting.html">方法部分怎么写</a>。</li>
+<li>容器化与固定版本的思路，对应<a
+href="reproducible-research.computational-environment.html">计算环境与工作流</a>；分析灵活性问题见<a
+href="brain-connectome.pipeline.html">从 fMRI
+到结论：分析流程与选择</a>。</li>
+</ul>
+<h2 id="延伸思考">延伸思考</h2>
+<ol type="1">
+<li>fMRIPrep
+刻意不做空间平滑和去噪。对静息态功能连接研究，这一设计带来了什么好处？又把哪些决定和风险留给了研究者？</li>
+<li>本文的质量评估依靠专家目视评分。如果要把这一质控思路用于你自己的数据，你会怎样设计评分规程，并评估评分者之间的一致性？</li>
+<li>同一数据用 fMRIPrep
+相隔数年的两个版本处理，组间功能连接差异略有不同。你会如何定位差异来自哪一步，又如何报告？</li>
+</ol>
+</section><nav class="pager"><a href="paper-broido2019_rare.html">← 无标度网络是罕见的</a><a href="paper-robinaugh2020_decade.html">心理病理学的网络方法：2008–2018 年文献综述与未来研究议程 →</a></nav></div><aside class="toc" data-auto aria-label="本页目录"><b>本页目录</b></aside></div></main></div><div class="nav-scrim" hidden></div><footer class="site"><div><b>生物医学网络科学</b><span>Biomedical Network Science</span><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="about.html">关于本站</a></div></footer><script src="assets/js/site.js?v=f9da7610"></script></body></html>

@@ -1,0 +1,10 @@
+{
+ "topic": "fmri-data-practice",
+ "index": 2,
+ "title": "由头动参数计算帧位移 FD、DVARS 与 scrubbing 时间掩膜",
+ "hash": "5af79f5ac1fcd23cec8e4f95b527f60c191ff7a7",
+ "ok": true,
+ "figures": 1,
+ "stdout": "0.01 rad 的转动相当于 0.5 mm 的位移\n超过阈值的帧： [60, 61, 62, 110, 111, 140, 141, 142, 143]\n规则一保留 159 帧，规则二保留 150 帧（共 168 帧）\n平均 FD = 0.110 mm，FD > 0.2 mm 的帧占 4%",
+ "stderr": ""
+}

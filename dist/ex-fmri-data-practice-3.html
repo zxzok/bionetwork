@@ -1,0 +1,117 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>混杂回归是投影——滤波与回归的顺序为什么重要 · 生物医学网络科学</title><meta name="description" content="fMRI 数据与脑网络分析实践 · 代码示例：混杂回归是投影——滤波与回归的顺序为什么重要"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Serif+SC:wght@600;700&display=swap"><link rel="stylesheet" href="assets/css/site.css?v=27b56190"><script>try{var t=localStorage.getItem("bcna:theme");if(t)document.documentElement.setAttribute("data-theme",JSON.parse(t))}catch(e){}</script></head><body class="dom-brain"><header class="topbar"><div class="topbar-inner"><button class="menu-btn" type="button" aria-label="打开知识目录" aria-expanded="false">☰ 目录</button><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" opacity=".55"><line x1="6" y1="7" x2="18" y2="5"/><line x1="6" y1="7" x2="13" y2="19"/><line x1="18" y1="5" x2="13" y2="19"/><line x1="18" y1="5" x2="22" y2="15"/><line x1="13" y1="19" x2="22" y2="15"/></g><circle cx="6" cy="7" r="3" fill="#3047c2"/><circle cx="18" cy="5" r="2.4" fill="#3047c2"/><circle cx="13" cy="19" r="4" fill="#d9661f"/><circle cx="22" cy="15" r="2.2" fill="#3047c2"/></svg><span>生物医学网络科学<small>Biomedical Network Science</small></span></a><nav class="topnav" aria-label="主导航"><a href="index.html">首页</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html" aria-current="page">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a></nav><form class="top-search" action="search.html" role="search"><input type="search" name="q" placeholder="搜索概念、算法、论文…" aria-label="站内搜索"></form><button class="theme-btn" type="button" aria-label="切换深浅色">◐</button></div></header><div class="shell"><nav class="rail tree" aria-label="知识体系"><details class="dom-theory"><summary>网络基础理论</summary><ol><li><a href="d-theory.html">领域概览</a></li><li><a href="network-basics.html" data-lec="L01">复杂系统与网络的数学表示</a></li><li><a href="network-metrics.html" data-lec="L02">网络结构指标与随机图</a></li><li><a href="network-models.html" data-lec="L03">小世界与无标度网络模型</a></li><li><a href="community-structure.html" data-lec="L04">社团结构与社区发现</a></li><li><a href="degree-correlations.html">度相关性与网络结构的高阶统计</a></li><li><a href="network-construction.html">网络构建与统计验证</a></li></ol></details><details class="dom-dynamics"><summary>网络动力学与控制</summary><ol><li><a href="d-dynamics.html">领域概览</a></li><li><a href="spreading.html" data-lec="L05">网络上的传播与免疫</a></li><li><a href="synchronization.html" data-lec="L06">同步与协同动力学</a></li><li><a href="robustness.html">网络鲁棒性、渗流与级联失效</a></li><li><a href="controllability.html" data-lec="L07">网络可控性与稳定性</a></li></ol></details><details class="dom-brain" open><summary>脑网络与连接组</summary><ol><li><a href="d-brain.html">领域概览</a></li><li><a href="brain-connectome.html" data-lec="L09">脑连接组：结构与功能连接</a></li><li><a href="dynamic-brain-networks.html" data-lec="L10">动态功能连接与多层脑网络</a></li><li><a href="fmri-data-practice.html" data-lec="L17">fMRI 数据与脑网络分析实践</a><ol class="sub"><li><a href="fmri-data-practice.bold-signal.html"><span class="n">01</span>BOLD 信号与神经血管耦合</a></li><li><a href="fmri-data-practice.hrf-design.html"><span class="n">02</span>血流动力学响应与实验设计</a></li><li><a href="fmri-data-practice.glm.html"><span class="n">03</span>一般线性模型与组水平推断</a></li><li><a href="fmri-data-practice.task-rest-naturalistic.html"><span class="n">04</span>任务态、静息态与自然观影</a></li><li><a href="fmri-data-practice.preprocessing-pipeline.html"><span class="n">05</span>预处理流程</a></li><li><a href="fmri-data-practice.motion-denoising.html"><span class="n">06</span>头动与去噪</a></li><li><a href="fmri-data-practice.data-formats.html"><span class="n">07</span>数据格式：DICOM、NIfTI 与 BIDS</a></li><li><a href="fmri-data-practice.tool-ecosystem.html"><span class="n">08</span>分析工具生态</a></li><li><a href="fmri-data-practice.nilearn-pipeline.html"><span class="n">09</span>从 4D 影像到连接矩阵</a></li><li><a href="fmri-data-practice.group-inference-pitfalls.html"><span class="n">10</span>组间比较与预测建模的统计陷阱</a></li><li><a href="fmri-data-practice.open-data.html"><span class="n">11</span>公开数据资源与使用规范</a></li><li><a href="fmri-data-practice.methods-reporting.html"><span class="n">12</span>方法部分怎么写</a></li><li><a href="fmri-data-practice.derivations.html"><span class="n">13</span>数学推导与算法</a></li><li><a href="fmri-data-practice.frontiers.html"><span class="n">14</span>研究前沿与开放问题</a></li><li><a href="fmri-data-practice.biomedical.html"><span class="n">15</span>生物医学应用</a></li><li><a href="fmri-data-practice.limitations.html"><span class="n">16</span>适用范围与常见误用</a></li></ol></li></ol></details><details class="dom-symptom"><summary>症状网络与网络精神病学</summary><ol><li><a href="d-symptom.html">领域概览</a></li><li><a href="symptom-networks.html" data-lec="L11">症状网络与网络精神病学</a></li></ol></details><details class="dom-molecular"><summary>分子网络与基因调控</summary><ol><li><a href="d-molecular.html">领域概览</a></li><li><a href="molecular-networks.html" data-lec="L12">生物分子网络与拓扑特征</a></li><li><a href="gene-network-inference.html" data-lec="L13">基因调控网络推断与共表达分析</a></li></ol></details><details class="dom-medicine"><summary>网络医学与药物网络</summary><ol><li><a href="d-medicine.html">领域概览</a></li><li><a href="network-medicine.html" data-lec="L14">疾病模块、网络邻近度与药物重定位</a></li></ol></details><details class="dom-methods"><summary>计算方法与研究规范</summary><ol><li><a href="d-methods.html">领域概览</a></li><li><a href="analysis-workflow.html" data-lec="L08">网络分析流程与 NetworkX 实践</a></li><li><a href="reproducible-research.html" data-lec="L15">研究问题、可复现分析与敏感性分析</a></li><li><a href="reporting-frontiers.html" data-lec="L16">结果呈现与研究前沿</a></li></ol></details><div class="tree-links"><a href="index.html">首页</a><a href="lab.html">可视化实验室</a><a href="code.html">计算方法与代码库</a><a href="papers.html">文献知识库</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="search.html">站内搜索</a><a href="about.html">关于本站</a></div></nav><main id="main"><header class="doc-head"><nav class="crumb"><a href="code.html">代码库</a> <span class="sep">/</span> <a href="code.html#brain">脑网络与连接组</a> <span class="sep">/</span> <a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a></nav><div class="eyebrow" style="margin-top:14px"><b>Example</b><span>04 / 08</span></div><h1>混杂回归是投影——滤波与回归的顺序为什么重要</h1><dl class="doc-meta"><div><dt>所属专题</dt><dd><a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a></dd></div><div><dt>下载</dt><dd><a href="notebooks/fmri-data-practice.ipynb" download>Notebook</a> · <a href="notebooks/fmri-data-practice.py" download>.py</a></dd></div><div><dt>浏览器</dt><dd><a class="lite-link" href="lite/notebooks/index.html?path=examples/fmri-data-practice.ipynb" target="_blank" rel="noopener">在 JupyterLite 中打开 ↗</a></dd></div></dl></header><section class="block prose"><p>混杂回归：e = (I - C(C’C)^{-1}C’) y = P y，P
+是到混杂子空间正交补上的投影（P = P’，P P = P）。
+把理想带通滤波（0.01–0.08 Hz）也写成一个投影矩阵
+F（傅里叶正弦/余弦基张成的子空间）。 比较三种做法：A 先回归后滤波 F P
+y；B 先滤波、再对未滤波的混杂变量回归 P F y（Hallquist 等 2013
+批评的做法）； C 对数据和混杂变量做同样的滤波后再回归（nilearn
+signal.clean 的做法）。 输出解读：B
+把混杂变量的高频成分重新带回已经滤掉的频段；A
+的结果又与滤波后的混杂变量相关； 只有 C
+同时满足“在通带内”和“与滤波后的混杂变量正交”。</p>
+</section><section class="block"><h2><span class="tag">Output</span>输出图</h2><div class="ex-figs"><img src="gallery/fmri-data-practice-3-0.png" alt="混杂回归是投影——滤波与回归的顺序为什么重要：输出图 1" loading="lazy"></div></section><section class="block"><h2><span class="tag">Output</span>文字输出</h2><pre class="ex-out">通带内的正弦/余弦基共 46 个：带通后只剩约 46 个自由度（原有 168 个时间点）
+P 是投影：||PP - P|| = 4.3e-15 ；F 与 P 不可交换：||FP - PF|| = 0.69
+A 先回归后滤波     通带外能量占比   0.0%  与滤波后混杂变量的最大 |r| 0.173  与真实信号的 r 0.970
+B 只滤数据       通带外能量占比  15.9%  与滤波后混杂变量的最大 |r| 0.667  与真实信号的 r 0.606
+C 同时滤波（正交）   通带外能量占比   0.0%  与滤波后混杂变量的最大 |r| 0.000  与真实信号的 r 0.931</pre></section><section class="block prose"><h2><span class="tag">Code</span>代码</h2><div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># 混杂回归：e = (I - C(C&#39;C)^{-1}C&#39;) y = P y，P 是到混杂子空间正交补上的投影（P = P&#39;，P P = P）。</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co"># 把理想带通滤波（0.01–0.08 Hz）也写成一个投影矩阵 F（傅里叶正弦/余弦基张成的子空间）。</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co"># 比较三种做法：A 先回归后滤波 F P y；B 先滤波、再对未滤波的混杂变量回归 P F y（Hallquist 等 2013 批评的做法）；</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co"># C 对数据和混杂变量做同样的滤波后再回归（nilearn signal.clean 的做法）。</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co"># 输出解读：B 把混杂变量的高频成分重新带回已经滤掉的频段；A 的结果又与滤波后的混杂变量相关；</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co"># 只有 C 同时满足“在通带内”和“与滤波后的混杂变量正交”。</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>rng <span class="op">=</span> np.random.default_rng(<span class="dv">7</span>)</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>T, TR <span class="op">=</span> <span class="dv">168</span>, <span class="fl">2.0</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>tt <span class="op">=</span> np.arange(T) <span class="op">*</span> TR</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>freqs <span class="op">=</span> np.arange(<span class="dv">1</span>, T <span class="op">//</span> <span class="dv">2</span>) <span class="op">/</span> (T <span class="op">*</span> TR)</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>band <span class="op">=</span> freqs[(freqs <span class="op">&gt;=</span> <span class="fl">0.01</span>) <span class="op">&amp;</span> (freqs <span class="op">&lt;=</span> <span class="fl">0.08</span>)]</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>B <span class="op">=</span> np.column_stack([f(<span class="dv">2</span> <span class="op">*</span> np.pi <span class="op">*</span> fr <span class="op">*</span> tt) <span class="cf">for</span> fr <span class="kw">in</span> band <span class="cf">for</span> f <span class="kw">in</span> (np.cos, np.sin)])</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>F <span class="op">=</span> B <span class="op">@</span> np.linalg.pinv(B)                                       <span class="co"># 通带投影（理想滤波）</span></span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f&quot;通带内的正弦/余弦基共 </span><span class="sc">{</span>B<span class="sc">.</span>shape[<span class="dv">1</span>]<span class="sc">}</span><span class="ss"> 个：带通后只剩约 </span><span class="sc">{</span>B<span class="sc">.</span>shape[<span class="dv">1</span>]<span class="sc">}</span><span class="ss"> 个自由度（原有 </span><span class="sc">{</span>T<span class="sc">}</span><span class="ss"> 个时间点）&quot;</span>)</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> proj_out(C):</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.eye(T) <span class="op">-</span> C <span class="op">@</span> np.linalg.pinv(C)</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>neural <span class="op">=</span> F <span class="op">@</span> rng.standard_normal(T)                             <span class="co"># 只含通带成分的“神经”信号</span></span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>C <span class="op">=</span> np.column_stack([np.cumsum(rng.standard_normal(T)) <span class="op">*</span> <span class="fl">0.3</span>,   <span class="co"># 慢漂移样的头动参数</span></span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>                     rng.standard_normal(T)])                   <span class="co"># 宽频的头动导数</span></span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> neural <span class="op">+</span> C <span class="op">@</span> np.array([<span class="fl">1.0</span>, <span class="fl">1.5</span>]) <span class="op">+</span> <span class="fl">0.2</span> <span class="op">*</span> rng.standard_normal(T)</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>P <span class="op">=</span> proj_out(C)</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;P 是投影：||PP - P|| =&quot;</span>, <span class="ss">f&quot;</span><span class="sc">{</span>np<span class="sc">.</span>linalg<span class="sc">.</span>norm(P <span class="op">@</span> P <span class="op">-</span> P)<span class="sc">:.1e}</span><span class="ss">&quot;</span>,</span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>      <span class="st">&quot;；F 与 P 不可交换：||FP - PF|| =&quot;</span>, <span class="ss">f&quot;</span><span class="sc">{</span>np<span class="sc">.</span>linalg<span class="sc">.</span>norm(F <span class="op">@</span> P <span class="op">-</span> P <span class="op">@</span> F)<span class="sc">:.2f}</span><span class="ss">&quot;</span>)</span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> F <span class="op">@</span> P <span class="op">@</span> y                      <span class="co"># 先回归，后滤波</span></span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>Bv <span class="op">=</span> P <span class="op">@</span> F <span class="op">@</span> y                     <span class="co"># 先滤波，再用未滤波的混杂变量回归</span></span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a>Cv <span class="op">=</span> proj_out(F <span class="op">@</span> C) <span class="op">@</span> F <span class="op">@</span> y       <span class="co"># 数据与混杂变量同样滤波后再回归</span></span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a>FC <span class="op">=</span> F <span class="op">@</span> C</span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> name, e <span class="kw">in</span> [(<span class="st">&quot;A 先回归后滤波&quot;</span>, A), (<span class="st">&quot;B 只滤数据&quot;</span>, Bv), (<span class="st">&quot;C 同时滤波（正交）&quot;</span>, Cv)]:</span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a>    out_band <span class="op">=</span> np.linalg.norm(e <span class="op">-</span> F <span class="op">@</span> e) <span class="op">**</span> <span class="dv">2</span> <span class="op">/</span> np.linalg.norm(e) <span class="op">**</span> <span class="dv">2</span></span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a>    corr_c <span class="op">=</span> np.<span class="bu">abs</span>(np.corrcoef(np.column_stack([e, FC]).T)[<span class="dv">0</span>, <span class="dv">1</span>:]).<span class="bu">max</span>()</span>
+<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a>    r_true <span class="op">=</span> np.corrcoef(e, neural)[<span class="dv">0</span>, <span class="dv">1</span>]</span>
+<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f&quot;</span><span class="sc">{</span>name<span class="sc">:12s}</span><span class="ss"> 通带外能量占比 </span><span class="sc">{</span>out_band<span class="sc">:6.1%}</span><span class="ss">  与滤波后混杂变量的最大 |r| </span><span class="sc">{</span>corr_c<span class="sc">:.3f}</span><span class="ss">  &quot;</span></span>
+<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a>          <span class="ss">f&quot;与真实信号的 r </span><span class="sc">{</span>r_true<span class="sc">:.3f}</span><span class="ss">&quot;</span>)</span>
+<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a>spec <span class="op">=</span> <span class="kw">lambda</span> v: np.<span class="bu">abs</span>(np.fft.rfft(v <span class="op">-</span> v.mean())) <span class="op">**</span> <span class="dv">2</span></span>
+<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a>fr <span class="op">=</span> np.fft.rfftfreq(T, TR)</span>
+<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a>plt.semilogy(fr, spec(Bv) <span class="op">+</span> <span class="fl">1e-6</span>, label<span class="op">=</span><span class="st">&quot;B: filter data only&quot;</span>, color<span class="op">=</span><span class="st">&quot;C3&quot;</span>)</span>
+<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a>plt.semilogy(fr, spec(Cv) <span class="op">+</span> <span class="fl">1e-6</span>, label<span class="op">=</span><span class="st">&quot;C: filter data and confounds&quot;</span>, color<span class="op">=</span><span class="st">&quot;C0&quot;</span>)</span>
+<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a>plt.axvspan(<span class="fl">0.01</span>, <span class="fl">0.08</span>, color<span class="op">=</span><span class="st">&quot;0.9&quot;</span>, label<span class="op">=</span><span class="st">&quot;pass band&quot;</span>)</span>
+<span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">&quot;frequency (Hz)&quot;</span>)</span>
+<span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">&quot;power&quot;</span>)</span>
+<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">&quot;Unfiltered regressors put noise back outside the pass band&quot;</span>)</span>
+<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a>plt.legend(fontsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div>
+</section><section class="block"><h2><span class="tag">Run</span>在浏览器中运行</h2><p class="small">首次加载 Python 环境约需 20–40 秒；可以修改参数后重新运行。</p><div class="cell"><div class="cell-head"><h3>混杂回归是投影——滤波与回归的顺序为什么重要</h3><div><button class="btn run" type="button">运行</button> <button class="btn ghost reset" type="button">还原</button> <button class="btn ghost copy" type="button">复制</button></div></div><textarea id="fmri-data-practice-cell3" rows="30" spellcheck="false" aria-label="混杂回归是投影——滤波与回归的顺序为什么重要 代码"># 混杂回归：e = (I - C(C&#x27;C)^{-1}C&#x27;) y = P y，P 是到混杂子空间正交补上的投影（P = P&#x27;，P P = P）。
+# 把理想带通滤波（0.01–0.08 Hz）也写成一个投影矩阵 F（傅里叶正弦/余弦基张成的子空间）。
+# 比较三种做法：A 先回归后滤波 F P y；B 先滤波、再对未滤波的混杂变量回归 P F y（Hallquist 等 2013 批评的做法）；
+# C 对数据和混杂变量做同样的滤波后再回归（nilearn signal.clean 的做法）。
+# 输出解读：B 把混杂变量的高频成分重新带回已经滤掉的频段；A 的结果又与滤波后的混杂变量相关；
+# 只有 C 同时满足“在通带内”和“与滤波后的混杂变量正交”。
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(7)
+T, TR = 168, 2.0
+tt = np.arange(T) * TR
+freqs = np.arange(1, T // 2) / (T * TR)
+band = freqs[(freqs &gt;= 0.01) &amp; (freqs &lt;= 0.08)]
+B = np.column_stack([f(2 * np.pi * fr * tt) for fr in band for f in (np.cos, np.sin)])
+F = B @ np.linalg.pinv(B)                                       # 通带投影（理想滤波）
+print(f&quot;通带内的正弦/余弦基共 {B.shape[1]} 个：带通后只剩约 {B.shape[1]} 个自由度（原有 {T} 个时间点）&quot;)
+
+def proj_out(C):
+    return np.eye(T) - C @ np.linalg.pinv(C)
+
+neural = F @ rng.standard_normal(T)                             # 只含通带成分的“神经”信号
+C = np.column_stack([np.cumsum(rng.standard_normal(T)) * 0.3,   # 慢漂移样的头动参数
+                     rng.standard_normal(T)])                   # 宽频的头动导数
+y = neural + C @ np.array([1.0, 1.5]) + 0.2 * rng.standard_normal(T)
+
+P = proj_out(C)
+print(&quot;P 是投影：||PP - P|| =&quot;, f&quot;{np.linalg.norm(P @ P - P):.1e}&quot;,
+      &quot;；F 与 P 不可交换：||FP - PF|| =&quot;, f&quot;{np.linalg.norm(F @ P - P @ F):.2f}&quot;)
+
+A = F @ P @ y                      # 先回归，后滤波
+Bv = P @ F @ y                     # 先滤波，再用未滤波的混杂变量回归
+Cv = proj_out(F @ C) @ F @ y       # 数据与混杂变量同样滤波后再回归
+FC = F @ C
+for name, e in [(&quot;A 先回归后滤波&quot;, A), (&quot;B 只滤数据&quot;, Bv), (&quot;C 同时滤波（正交）&quot;, Cv)]:
+    out_band = np.linalg.norm(e - F @ e) ** 2 / np.linalg.norm(e) ** 2
+    corr_c = np.abs(np.corrcoef(np.column_stack([e, FC]).T)[0, 1:]).max()
+    r_true = np.corrcoef(e, neural)[0, 1]
+    print(f&quot;{name:12s} 通带外能量占比 {out_band:6.1%}  与滤波后混杂变量的最大 |r| {corr_c:.3f}  &quot;
+          f&quot;与真实信号的 r {r_true:.3f}&quot;)
+
+spec = lambda v: np.abs(np.fft.rfft(v - v.mean())) ** 2
+fr = np.fft.rfftfreq(T, TR)
+plt.semilogy(fr, spec(Bv) + 1e-6, label=&quot;B: filter data only&quot;, color=&quot;C3&quot;)
+plt.semilogy(fr, spec(Cv) + 1e-6, label=&quot;C: filter data and confounds&quot;, color=&quot;C0&quot;)
+plt.axvspan(0.01, 0.08, color=&quot;0.9&quot;, label=&quot;pass band&quot;)
+plt.xlabel(&quot;frequency (Hz)&quot;)
+plt.ylabel(&quot;power&quot;)
+plt.title(&quot;Unfiltered regressors put noise back outside the pass band&quot;)
+plt.legend(fontsize=8)
+plt.show()</textarea><div class="out" aria-live="polite"></div></div></section><nav class="pager"><a href="ex-fmri-data-practice-2.html"><small>上一个示例</small>由头动参数计算帧位移 FD、DVARS 与 scrubbing 时间掩膜</a><a href="ex-fmri-data-practice-4.html"><small>下一个示例</small>头动伪迹的距离依赖与 QC-FC——回归与剔除坏帧前后</a></nav></main></div><div class="nav-scrim" hidden></div><footer class="site"><div><b>生物医学网络科学</b><span>Biomedical Network Science</span><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="about.html">关于本站</a></div></footer><script src="assets/js/site.js?v=f9da7610"></script></body></html>

@@ -5,10 +5,10 @@ en: "The connectome: structural and functional connectivity"
 domain: brain
 legacy: L09
 summary: 从 dMRI 与 fMRI 构建结构、功能与有效连接网络，解读模块、枢纽、梯度与布线代价，并检验组间与个体差异。
-keywords: [连接组, 结构连接, 功能连接, 有效连接, 脑图谱, 纤维追踪, 阈值, 加权网络, 小世界, 模块, 功能系统, 枢纽, 富人俱乐部, 连接组梯度, 布线代价, 指纹识别, 病变网络映射, 分析流程]
-synonyms: [connectome, 人脑连接组, 结构连接, structural connectivity, SC, 功能连接, functional connectivity, FC, 有效连接, effective connectivity, EC, 动态因果模型, dynamic causal modelling, DCM, 格兰杰因果, Granger causality, GC, 向量自回归, VAR, 血流动力学响应函数, HRF, 脑图谱, atlas, parcellation, ROI, Schaefer, Glasser, HCP-MMP, Yeo 7 网络, Yeo networks, Power 264, 纤维追踪, tractography, 流线, streamline, DTI, CSD, SIFT2, 假阳性连接, false positive connections, 弥散磁共振, dMRI, 静息态, resting-state fMRI, 偏相关, partial correlation, 切空间, tangent space, 全局信号回归, GSR, 头动, scrubbing, framewise displacement, FD, 比例阈值, proportional threshold, 网络密度, 加权聚集系数, weighted clustering, 强度, node strength, 全局效率, global efficiency, 小世界指数, small-worldness, 参与系数, participation coefficient, 模块内度 z 分数, within-module degree z-score, 功能制图, functional cartography, 负权模块度, signed modularity, 富人俱乐部, rich club, 连接组梯度, connectivity gradient, 主梯度, principal gradient, 扩散映射, diffusion map embedding, 空间嵌入, spatial embedding, 布线代价, wiring cost, 网络经济性, network economy, 生成模型, generative network model, spin test, 指纹识别, connectome fingerprinting, 可识别性, identifiability, 基于连接组的预测建模, CPM, 重测信度, ICC, 病变网络映射, lesion network mapping, LNM, 规范连接组, normative connectome, NBS, network-based statistic, 人类连接组计划, Human Connectome Project, HCP, 默认模式网络, DMN, 多元宇宙分析, multiverse analysis]
+keywords: [连接组, 结构连接, 功能连接, 有效连接, 信息连接, 脑图谱, 节点尺度, 超图, 纤维追踪, 阈值, 加权网络, 小世界, 模块, 功能系统, 枢纽, 富人俱乐部, 连接组梯度, 布线代价, 指纹识别, 病变网络映射, 分析流程]
+synonyms: [connectome, 人脑连接组, 结构连接, structural connectivity, SC, 功能连接, functional connectivity, FC, 有效连接, effective connectivity, EC, 信息连接, informational connectivity, IC, 多体素模式分析, MVPA, 模式可辨别性, pattern discriminability, 多变量模式依赖, MVPD, 超图, hypergraph, 超边, hyperedge, 超网络, hyper-network, 稀疏回归, sparse regression, 动态因果模型, dynamic causal modelling, DCM, 格兰杰因果, Granger causality, GC, 向量自回归, VAR, 血流动力学响应函数, HRF, 脑图谱, atlas, parcellation, ROI, 节点尺度, parcellation scale, AAL, Harvard-Oxford, Desikan-Killiany, DK 图谱, Brainnetome, 脑网络组图谱, BNA, Gordon 333, Schaefer, Glasser, HCP-MMP, Yeo 7 网络, Yeo networks, Power 264, 组独立成分分析, group ICA, 功能网络连接, FNC, 体素级网络, voxel-wise network, 数据驱动分区, data-driven parcellation, 纤维追踪, tractography, 流线, streamline, DTI, CSD, SIFT2, 假阳性连接, false positive connections, 弥散磁共振, dMRI, 静息态, resting-state fMRI, 偏相关, partial correlation, 切空间, tangent space, 全局信号回归, GSR, 头动, scrubbing, framewise displacement, FD, 比例阈值, proportional threshold, 网络密度, 加权聚集系数, weighted clustering, 强度, node strength, 全局效率, global efficiency, 小世界指数, small-worldness, 参与系数, participation coefficient, 模块内度 z 分数, within-module degree z-score, 功能制图, functional cartography, 负权模块度, signed modularity, 富人俱乐部, rich club, 连接组梯度, connectivity gradient, 主梯度, principal gradient, 扩散映射, diffusion map embedding, 空间嵌入, spatial embedding, 布线代价, wiring cost, 网络经济性, network economy, 生成模型, generative network model, spin test, 指纹识别, connectome fingerprinting, 可识别性, identifiability, 基于连接组的预测建模, CPM, 重测信度, ICC, 病变网络映射, lesion network mapping, LNM, 规范连接组, normative connectome, NBS, network-based statistic, 人类连接组计划, Human Connectome Project, HCP, 默认模式网络, DMN, 多元宇宙分析, multiverse analysis]
 demos: [brain_threshold]
-reviewed: 2026-11-15
+reviewed: 2026-11-30
 ---
 
 ## 概述 {#overview}
@@ -20,29 +20,30 @@ Bassett & Sporns（2017, *Nature Neuroscience*）把这一领域概括为“网�
 **构建**——怎样从弥散磁共振（dMRI）和功能磁共振（fMRI）得到结构网络、功能网络和有效连接模型，以及每一步引入了哪些偏倚：
 
 1. [连接组的概念](brain-connectome.connectome-concepts.html)：结构连接、功能连接与有效连接的区别；
-2. [脑图谱与节点定义](brain-connectome.parcellation.html)；
+2. [脑图谱与节点定义](brain-connectome.parcellation.html)，以及[常用脑图谱对比与节点尺度](brain-connectome.atlas-comparison.html)：各图谱的划分依据、分区数如何改变图指标、数据驱动节点的利弊；
 3. [结构连接：弥散 MRI、纤维追踪及其偏倚](brain-connectome.structural-connectivity.html)；
-4. [功能连接估计：相关与偏相关](brain-connectome.functional-connectivity.html)；
+4. [功能连接估计：相关与偏相关](brain-connectome.functional-connectivity.html)，页末介绍超越成对连接的超图脑网络；
 5. [预处理对功能连接的影响](brain-connectome.preprocessing.html)；
 6. [有效连接：动态因果模型与格兰杰因果](brain-connectome.effective-connectivity.html)；
-7. [阈值与加权](brain-connectome.thresholding.html)；
-8. [加权脑网络指标与归一化](brain-connectome.weighted-metrics.html)。
+7. [信息连接](brain-connectome.informational-connectivity.html)：用多体素模式可辨别性的同步波动定义的无向连接；
+8. [阈值与加权](brain-connectome.thresholding.html)；
+9. [加权脑网络指标与归一化](brain-connectome.weighted-metrics.html)。
 
 **解读**——人脑网络有哪些反复出现的组织特征，它们各意味着什么：
 
-9. [拓扑指标：小世界、模块、枢纽与富人俱乐部](brain-connectome.topology.html)；
-10. [模块与功能系统](brain-connectome.functional-systems.html)；
-11. [空间嵌入与布线代价](brain-connectome.spatial-embedding.html)；
-12. [连接组梯度](brain-connectome.gradients.html)。
+10. [拓扑指标：小世界、模块、枢纽与富人俱乐部](brain-connectome.topology.html)；
+11. [模块与功能系统](brain-connectome.functional-systems.html)；
+12. [空间嵌入与布线代价](brain-connectome.spatial-embedding.html)；
+13. [连接组梯度](brain-connectome.gradients.html)。
 
 **推断**——怎样从网络得到关于人群、个体和疾病的结论：
 
-13. [组间比较与统计验证](brain-connectome.group-comparison.html)；
-14. [个体指纹与个体差异](brain-connectome.individual-differences.html)；
-15. [病变网络映射](brain-connectome.lesion-network-mapping.html)；
-16. [从 fMRI 到结论：分析流程与选择](brain-connectome.pipeline.html)，用一张表汇总每一步的选择及其对结果的影响。
+14. [组间比较与统计验证](brain-connectome.group-comparison.html)；
+15. [个体指纹与个体差异](brain-connectome.individual-differences.html)；
+16. [病变网络映射](brain-connectome.lesion-network-mapping.html)；
+17. [从 fMRI 到结论：分析流程与选择](brain-connectome.pipeline.html)，用一张表汇总每一步的选择及其对结果的影响。
 
-在此基础上加入时间维度、讨论动态功能连接、多层网络与结构–功能耦合的内容见[动态功能连接与多层脑网络](dynamic-brain-networks.html)；不依赖特定模态的网络构建与统计验证原则见[网络构建与统计验证](network-construction.html)。系统性的教科书参照是 Fornito、Zalesky & Bullmore 的《Fundamentals of Brain Network Analysis》（2016），其各章（节点与边、连接矩阵、度与强度、中心性与枢纽、成分/核与俱乐部、路径与导航、基序/小世界与网络经济、模块性、零模型、统计连接组学）与本专题的页面大体一一对应。
+在此基础上加入时间维度、讨论动态功能连接、多层网络与结构–功能耦合的内容见[动态功能连接与多层脑网络](dynamic-brain-networks.html)；不依赖特定模态的网络构建与统计验证原则见[网络构建与统计验证](network-construction.html)；从扫描仪原始数据到连接矩阵的数据格式、预处理软件与报告规范见[fMRI 数据与脑网络分析实践](fmri-data-practice.html)。系统性的教科书参照是 Fornito、Zalesky & Bullmore 的《Fundamentals of Brain Network Analysis》（2016），其各章（节点与边、连接矩阵、度与强度、中心性与枢纽、成分/核与俱乐部、路径与导航、基序/小世界与网络经济、模块性、零模型、统计连接组学）与本专题的页面大体一一对应。
 
 ## 连接组：结构连接与功能连接 {#connectome-concepts}
 
@@ -88,7 +89,102 @@ Bassett & Sporns（2017, *Nature Neuroscience*）把这一领域概括为“网�
 
 另一个隐含假设是：节点内部是同质的——用一个 ROI 内体素的平均时间序列代表整个脑区。如果图谱边界与个体真实功能边界不吻合，平均信号会混合不同功能单元。Smith 等（2011, *NeuroImage*）在模拟 fMRI 数据中比较多种网络估计方法时发现，**功能上不准确的 ROI 对网络估计的破坏最为严重**，并据此提醒对基于纯解剖图谱的结果保持谨慎。节点应按群体图谱还是按个体定义，是一个仍在讨论的问题（见[研究前沿与开放问题](brain-connectome.frontiers.html)）。
 
-选择图谱时可以问三个问题：（1）节点边界依据的模态与研究问题一致吗——研究功能网络时，基于 FC 或多模态的图谱通常优于纯解剖图谱；（2）是否覆盖皮层下与小脑——许多皮层图谱不含这些结构，需要另行拼接，例如 Tian 等（2020, *Nature Neuroscience*）用 FC 梯度划分的皮层下图谱；（3）节点大小是否大致均匀——体积差异大的节点会让流线数、平均信号的信噪比都随体积变化，需要在边权中校正。
+选择图谱时可以问三个问题：（1）节点边界依据的模态与研究问题一致吗——研究功能网络时，基于 FC 或多模态的图谱通常优于纯解剖图谱；（2）是否覆盖皮层下与小脑——许多皮层图谱不含这些结构，需要另行拼接，例如 Tian 等（2020, *Nature Neuroscience*）用 FC 梯度划分的皮层下图谱；（3）节点大小是否大致均匀——体积差异大的节点会让流线数、平均信号的信噪比都随体积变化，需要在边权中校正。各图谱的生成数据、空间格式与适用场景的对比，节点尺度对图指标的定量影响，以及数据驱动节点的利弊，见[常用脑图谱对比与节点尺度](brain-connectome.atlas-comparison.html)。
+
+## 常用脑图谱对比与节点尺度 {#atlas-comparison}
+
+[脑图谱与节点定义](brain-connectome.parcellation.html)讨论了节点定义的基本问题。本页补充三件事：各图谱用什么数据、按什么原则划分，分别适合什么研究；分区数（节点尺度）怎样系统地改变图指标；以及不用现成图谱、直接从数据定义节点的得失。Eickhoff、Yeo & Genon（2018, *Nature Reviews Neuroscience*）对基于影像的脑分区方法作了系统综述，可作为本页的总参考。
+
+### 四类划分依据
+
+1. **宏观解剖**：以沟回为界，如 AAL、Harvard–Oxford、Desikan–Killiany。边界有明确的解剖学含义，跨研究最容易对照；但沟回边界与功能边界并不重合，一个解剖区内部常包含功能不同的亚区。
+2. **连接模式**（connectivity-based parcellation）：假设功能同质的区域具有相似的“连接指纹”，于是把与全脑连接模式相似的体素聚为一区。Brainnetome 图谱用弥散纤维追踪得到的解剖连接模式做这件事。
+3. **静息态功能连接**：一种做法是把 FC 模式发生突变的位置当作边界（局部梯度法，如 Gordon 等, 2016），另一种是把 FC 模式相似的体素聚类（全局相似性法，如 Craddock 等, 2012；Yeo 等, 2011 的网络划分）；Schaefer 等（2018）用梯度加权马尔可夫随机场把两者结合起来。
+4. **多模态**：以皮层结构（髓鞘含量、皮层厚度）、任务激活、静息连接和拓扑映射中一项或多项的急剧变化为边界，如 HCP-MMP1.0（Glasser 等, 2016）。
+
+以 Brainnetome 为例看连接模式分区的具体做法（Fan 等, 2016；详见[精读](paper-fan2016_brainnetome.html)）：以 Desikan–Killiany 图谱的脑回区域作为初始区域；对区域内每个体素做概率纤维追踪（每个体素 5000 条流线），得到它与全脑的连接模式；计算区域内体素两两之间连接模式的相关，用谱聚类把区域分成 2–12 个亚区；再用随机二分样本之间的可重复性（Cramér's V，随机二分 100 次）和左右半球拓扑的一致性确定亚区数。最终得到 210 个皮层亚区和 36 个皮层下亚区，并借助静息态 FC 和 BrainMap 元分析数据库刻画每个亚区的功能特征。
+
+### 对比表
+
+| 图谱 | 划分依据 | 分区数 | 生成数据 | 空间与格式 | 适用场景 | 主要注意事项 |
+|---|---|---|---|---|---|---|
+| AAL（Tzourio-Mazoyer 等, 2002） | 宏观解剖：在 MNI 单被试高分辨率 T1 像上以主要沟为标志手工勾画 | 大脑 90（每半球 45），含小脑共 116；后续有 AAL2、AAL3 | 1 名被试 | MNI 体积 | 激活与节点的解剖定位；与大量早期研究对照 | 单被试模板；区的体积差异大，区内功能不同质 |
+| Harvard–Oxford（随 FSL 发布） | 宏观解剖，概率图谱 | 皮层 48 + 皮层下 21 | 37 名 18–50 岁健康成人 T1 像的半自动分割，仿射配准到 MNI152 后合成概率图 | MNI 体积：概率图，或按概率阈值取最大概率标签 | 体积流程中的解剖 ROI；需要标签概率的分析 | 不同概率阈值得到的标签图不同，须写明所用版本；以 CC BY-SA 4.0 发布 |
+| Desikan–Killiany（Desikan 等, 2006） | 以脑回为单位，在每个人自己的皮层表面上自动标注 | 每半球 34 个皮层区 | 40 例手工标注构成训练图谱 | FreeSurfer 个体表面 | 皮层厚度、面积等形态学；多中心形态学研究；结构网络 | 区较大，不适合精细功能分析；只含皮层 |
+| Brainnetome（Fan 等, 2016） | 弥散追踪的解剖连接模式聚类 | 246（皮层 210 + 皮层下 36） | 40 名 HCP 健康成人；另 40 人的独立数据检验可重复性 | MNI 体积为主；官网另提供 FreeSurfer 格式文件 | 需同时覆盖皮层与皮层下、比解剖图谱更细的体积分析；附带的功能刻画便于解释结果 | 群体水平图谱，依赖纤维追踪的质量；官网注明非商业用途免费 |
+| Schaefer（Schaefer 等, 2018） | 静息态 FC：局部梯度与全局相似性结合 | 100–1000（步长 100）；每区标注所属 Yeo 7 或 17 网络 | 1489 名被试 | fsaverage、fs_LR 表面与 MNI 体积 | 功能网络研究；在多个分辨率上做敏感性分析 | 只含皮层，常与皮层下图谱（如 Tian 等, 2020）拼接使用 |
+| Gordon（Gordon 等, 2016） | 静息态 FC 边界映射：FC 模式突变处为边界 | 公开版本 333 | 120 名健康青年 | 表面与 MNI 体积 | 追求区内 FC 同质的皮层分析；原文用 Infomap 给分区标注了网络归属 | 只含皮层；眶额、颞叶前下部等低信噪比区的边界不可靠，原文分析排除了这些区域的分区 |
+| HCP-MMP1.0（Glasser 等, 2016） | 多模态：结构、功能、连接与拓扑映射的突变处 | 每半球 180 个区（其中 97 个为首次描述），共 360 | 210 名 HCP 青年 | fs_LR 32k 表面（CIFTI） | 表面分析流程中的精细皮层定位 | 只含皮层；投到体积空间会显著损失定位精度；下载需同意 HCP 开放数据使用条款 |
+
+读这张表时要注意三点。
+
+**体积还是表面。** DK、Schaefer 的表面版本和 HCP-MMP 要求预处理时重建皮层表面。把表面图谱投到体积空间并不是无损操作：Coalson、Van Essen & Glasser（2018, *PNAS*）从个体自动分区出发比较不同处理方式，发现最常见的传统体积流程（体积平滑加体积配准）对皮层区域的定位精度只有最佳表面方法的 35%。图谱所在的空间应与预处理流程的输出空间一致（预处理流程的输出空间见[预处理流程](fmri-data-practice.preprocessing-pipeline.html)）。
+
+**覆盖范围。** Schaefer、Gordon、HCP-MMP 只含大脑皮层。研究涉及丘脑、纹状体、杏仁核或小脑时，需要拼接皮层下或小脑图谱；拼接后节点之间的体积和信噪比差异更大，边权的体积校正更重要（见[脑图谱与节点定义](brain-connectome.parcellation.html)）。
+
+**获取与许可。** 多数图谱可免费用于研究，但条款不同：Harvard–Oxford 以 CC BY-SA 4.0 发布；HCP-MMP 需登录并同意 HCP 开放数据使用条款；Brainnetome 官网注明在署名和相同方式共享的条件下免费用于非商业用途。资源页：[Schaefer 2018 皮层分区](r-schaefer-atlas.html)、[AAL 图谱](r-aal-atlas.html)、[Brainnetome Atlas](r-brainnetome-atlas.html)。
+
+没有一种图谱在所有标准下都最好。Arslan 等（2018, *NeuroImage*）用 HCP 静息态数据评估了 10 种个体水平和 24 种群体水平的分区方法（解剖、连接驱动与随机分区，多种分辨率），从跨采集与跨样本的可重复性、对连接数据的拟合、与任务激活/髓鞘图/细胞构筑区的吻合、网络分析结果四个方面比较，结论是没有一种方法能同时应对所有挑战，应按研究任务选择方法和分辨率。
+
+### 节点尺度怎样改变图指标
+
+::: {.callout-def}
+**节点尺度**（parcellation scale）：图谱的分区数 $N$，或等价地，单个节点的平均体积。它与“图谱类型”是两个不同的因素：同一种方法可以生成不同尺度的分区（如 Schaefer 的 100–1000 区），不同方法也可以在同一尺度上比较。
+:::
+
+几项系统比较的结果：
+
+- Zalesky 等（2010, *NeuroImage*）在结构网络中比较了从约 100 到 4000 个节点的多种分区。“是不是小世界”“是不是无标度”这类定性判断不随尺度改变；节点数相同时，不同分区方式得到的指标也相近；但指标的数值随尺度大幅变化——小世界指数在 AAL（约 100 个节点）上为 1.9，在 4000 个节点的随机分区上为 53.6±2.2。
+- Fornito、Zalesky & Bullmore（2010, *Frontiers in Systems Neuroscience*）在 30 名健康被试的静息态功能网络中比较了 7 种分辨率（84 至 4320 个区）：定性的拓扑判断稳健，但路径长度、聚集系数、小世界指数和度分布参数的**绝对值与个体差异**都随分辨率显著变化。
+- Wang 等（2009, *Human Brain Mapping*）用分别含 90 和 70 个区的两种解剖图谱构建同一批静息态数据的功能网络，两者都呈小世界和截断幂律的度分布，但小世界性、度分布等多个参数存在显著差异。
+- Hayasaka & Laurienti（2010, *NeuroImage*）把同一数据从脑区级一直构建到体素级：分辨率越高，小世界特征越突出，度分布也越接近幂律（但仍是指数截断的幂律）。
+
+数值为什么会系统地变化？至少有三个来源。
+
+**第一，密度与平均度。** 结构网络中，节点越小，两节点之间能追踪到流线的比例越低，网络越稀疏；功能网络中，小 ROI 平均的体素少、信噪比低，相关整体偏弱，在同一绝对阈值下保留的边更少。
+
+**第二，零模型本身随 $N$ 变化。** 小世界指数 $\sigma=\gamma/\lambda$（$\gamma=C/C_{\text{rand}}$，$\lambda=L/L_{\text{rand}}$）的分母来自随机网络。对节点数为 $N$、平均度为 $\langle k\rangle$ 的 ER 随机图，
+
+$$
+C_{\text{rand}}\approx\frac{\langle k\rangle}{N},\qquad L_{\text{rand}}\approx\frac{\ln N}{\ln\langle k\rangle}.
+$$
+
+脑网络的高聚集很大程度上来自空间邻接（见[空间嵌入与布线代价](brain-connectome.spatial-embedding.html)），分区变细时 $C$ 变化不大；如果平均度的增长慢于 $N$（即密度下降），$C_{\text{rand}}$ 近似与 $N$ 成反比地下降，$\gamma$ 随之上升，而 $L_{\text{rand}}$ 只随 $N$ 对数增长，于是 $\sigma$ 主要被 $\gamma$ 推高。粗略算例：$N=90$、$\langle k\rangle=10$ 时 $C_{\text{rand}}\approx0.11$；$N=1000$、$\langle k\rangle=20$ 时 $C_{\text{rand}}\approx0.02$。若两种分区下 $C$ 都约为 0.5，$\gamma$ 就从约 4.5 变成约 25。
+
+**第三，固定密度也消除不了尺度效应。** 用比例阈值把密度固定为 $D$ 时，$\langle k\rangle\approx D(N-1)$，$C_{\text{rand}}\approx D$ 不再随 $N$ 变化；但 $L_{\text{rand}}\approx\ln N/\ln\big(D(N-1)\big)$ 仍随 $N$ 增大而减小（$D=0.1$ 时，$N=100$ 约为 2.0，$N=1000$ 约为 1.5），而空间嵌入网络的路径长度并不随之同比例缩短，$\lambda$ 和 $\sigma$ 仍依赖尺度。密度相同不等于网络可比。
+
+在节点层面，尺度同样重要：一个粗分区中的枢纽在细分区里可能被拆成若干亚区，度和介数随之分散；结构网络中节点的度还与其体积正相关。
+
+::: {.callout-warn}
+**跨研究比较的注意事项**
+
+1. 不同图谱、不同分辨率下的 $C$、$L$、$\sigma$、效率、度分布参数等**绝对值不能直接比较**。跨研究只比较效应的方向和相对大小，并说明各研究的节点数。
+2. 报告节点数 $N$、网络密度或平均度和零模型类型，同时给出原始指标与归一化指标。
+3. 关键结论至少在两个分辨率（如 Schaefer 200 区与 400 区）或两种依据不同的图谱上复核；只在其中之一成立时，如实报告。
+4. 做元分析时把图谱和分辨率作为调节变量，而不是直接合并不同研究的绝对数值。
+5. 节点层面的结论（“某区是枢纽”“某条边改变”）换图谱后，要通过空间重叠或坐标对应检查是否仍然成立。
+:::
+
+### 数据驱动的节点：ICA、聚类与体素
+
+前面的图谱都是“先做好、再套用”。另一条路线是直接在本研究的数据上定义节点。
+
+**组独立成分分析**（group independent component analysis, group ICA；Calhoun 等, 2001, *Human Brain Mapping*）把所有被试的数据在时间维上串联，分解为若干空间上相互独立的成分，每个成分对应一张全脑空间图和一条时间序列。把成分当作节点、计算成分时间序列之间的相关，称为**功能网络连接**（functional network connectivity, FNC）；Jafri 等（2008, *NeuroImage*）用这种方法比较了 7 个静息态网络，发现精神分裂症患者多数网络之间的相关高于对照。个体的成分图和时间序列可以用反向重建或双重回归（dual regression；Nickerson 等, 2017, *Frontiers in Neuroscience*）得到。成分数（模型阶数）需要人为选定：Abou-Elseoud 等（2010, *Human Brain Mapping*）在 55 名被试中把阶数从 10 变到 200，发现阶数不超过 20 时得到的是大尺度网络的概貌，约 70±10 时网络被细分得更具体，超过 100 后成分的可重复性下降。
+
+**聚类分区**：按 FC 的相似性把体素聚成空间上连续的区域。Craddock 等（2012, *Human Brain Mapping*）用空间约束谱聚类生成全脑功能分区，并与 AAL、Harvard–Oxford 等解剖图谱比较：解剖图谱的区内同质性差，不能很好地再现体素尺度的 FC 模式；功能分区与随机分区在多数指标上表现相近；对结果影响最大的是**分区数**本身——200 个及以下的分区与解剖结构有较好对应、便于解释，600 或 1000 个分区最能再现体素尺度的 FC。
+
+**体素级网络**：每个体素都是节点（数万个），完全不需要分区（van den Heuvel 等, 2008, *NeuroImage*；Hayasaka & Laurienti, 2010）。代价是计算量大、单个体素信噪比低，而且空间平滑与血管结构使相邻体素天然高度相关，会抬高聚集系数；实际研究多只计算度、效率等较简单的指标。
+
+| | 优点 | 局限 |
+|---|---|---|
+| 预定义图谱 | 节点在研究之间一致，便于比较与元分析；有解剖或功能标签，结果易解释；节点定义独立于本研究数据 | 群体图谱与个体边界错位；区内可能功能不同质；分辨率只能在发布的几档中选择 |
+| 数据驱动节点（ICA、聚类、体素） | 贴合本数据，区内同质性高；ICA 能把头动、血管等噪声成分分离出去；可按需要的尺度生成 | 节点随样本、扫描参数和模型阶数变化，不同研究难以对照；ICA 成分可能空间上不连续、相互重叠、带正负权重，已不是传统意义上的“脑区”，度、路径长度等指标的解释要更小心；成分的功能标签需要事后判读；若只用一组被试（如对照组）定义节点再去比较另一组，会引入偏倚，应在合并样本或独立样本上定义 |
+
+在预测任务中，节点定义方式的影响已有系统评估：Dadi 等（2019, *NeuroImage*）在 6 个队列约 2000 人中比较了 8 种定义脑区的方式（包括预定义图谱和从静息态数据生成的分区）、3 种连接估计量和 10 种分类模型，共 240 多种流程，结论是：由功能数据定义的区域效果最好；用切空间参数化表示脑区间的相互作用有益；逻辑回归等简单线性模型给出的预测最好。
+
+::: {.callout-warn}
+**节点位置的个体差异会伪装成连接差异。** Bijsterbosch 等（2018, *eLife*）发现，功能区域的形状和确切位置在个体之间变化很大，并与连接的估计强烈相互作用；区域的空间布局本身就能预测行为和生活方式等非影像变量。作者认为，许多研究中被解释为“功能连接改变”的个体差异，实际上可能来自功能区空间布局的差异。无论用群体图谱还是数据驱动节点，都要意识到这一混淆；个体化分区是应对思路之一（见[研究前沿与开放问题](brain-connectome.frontiers.html)）。
+:::
 
 ## 结构连接：弥散 MRI 与纤维追踪 {#structural-connectivity}
 
@@ -153,6 +249,33 @@ Smith 等（2011, *NeuroImage*）用逼真的模拟 fMRI 数据（已知真实�
 
 Nilearn 的 `ConnectivityMeasure` 直接提供了 `correlation`、`partial correlation`、`tangent`、`covariance`、`precision` 几种类型，便于在同一数据上比较（见延伸资源）。
 
+### 超越成对连接：超图脑网络
+
+上面所有估计量得到的都是 $N\times N$ 矩阵：每条边只涉及两个脑区。完成一项任务常常需要多个脑区协同，而“三个以上脑区共同参与的关系”在成对矩阵里没有直接的表示。**超图**（hypergraph）允许一条**超边**（hyperedge）包含任意多个节点，用 $N\times M$ 的关联矩阵 $H$ 表示：$H_{ve}=1$ 当且仅当节点 $v$ 属于超边 $e$。超图的一般定义、超度、两两投影与零模型见[高阶相互作用：超图与单纯复形](reporting-frontiers.higher-order.html)；这里只讨论怎样从 fMRI 构造超边，以及它与成对网络的关系。
+
+**基于稀疏回归的超边。** Jie、Wee、Shen & Zhang（2016, *Medical Image Analysis*）对每个脑区 $m$，用其余脑区的时间序列做 LASSO 回归：
+
+$$
+\hat{\boldsymbol\alpha}_m=\arg\min_{\boldsymbol\alpha}\ \big\|\mathbf x_m-A_m\boldsymbol\alpha\big\|_2^2+\lambda\|\boldsymbol\alpha\|_1 ,
+$$
+
+其中 $\mathbf x_m$ 是脑区 $m$ 的平均时间序列，$A_m$ 是把第 $m$ 列置零后的全部脑区时间序列。中心脑区 $m$ 与所有系数非零的脑区一起构成一条超边。$\lambda$ 越大解越稀疏、超边越小；作者对每个脑区取 $\lambda=0.1,0.2,\dots,0.9$ 九个值，得到一组大小不同的超边，用 AAL 的 116 个脑区时，每名被试最多有 $116\times9=1044$ 条超边。随后在超图上计算三种超图聚集系数作为特征，经多任务特征选择后用多核支持向量机分类。在 12 名遗忘型轻度认知障碍患者与 25 名对照中，留一交叉验证的准确率为 94.6%，而基于皮尔逊相关网络加权聚集系数的对照方法为 62.2%；在 ADHD-200 数据库纽约大学站点的 118 名 ADHD 儿童与 98 名对照中，两者分别为 82.9% 和 61.1%。
+
+**基于边共变的超边。** 另一条思路不从脑区出发，而是把“强度一起变化的连接”归为一组：先得到一系列连接矩阵（例如滑动窗口的时间序列），再把强度显著共变的边的集合定义为一条超边（Bassett 等, 2014, *Chaos*；Davison 等, 2015, *PLoS Computational Biology*）。Gu 等（2017, *Human Brain Mapping*）在费城神经发育队列 780 名青少年的静息态数据上用这种表示识别出团簇、桥和星形三类超边，其中团簇型超边与躯体运动、视觉、默认模式、突显等已知功能系统高度相似。这类方法以边为分析单位，与[边时间序列](dynamic-brain-networks.edge-time-series.html)的思路相通。此外，Santoro 等（2023, *Nature Physics*）提出直接从多变量时间序列追踪三元及更高阶共波动的框架，并在脑功能数据中寻找相应特征。
+
+**与成对网络的关系。**
+
+1. 任何超图都有两两投影 $W=HH^{\top}-D_v$（$D_v$ 是超度构成的对角阵），$W_{ij}$ 等于同时包含 $i$、$j$ 的超边数。投影丢失了“哪些节点同时出现在一条超边里”的信息。
+2. 稀疏回归得到的超边本质上是以中心脑区为圆心的**星形邻域**。在多元高斯假设下，回归系数 $\alpha_{mj}=-\Theta_{mj}/\Theta_{mm}$（$\Theta$ 为精度矩阵），所以对节点 $m$ 做 LASSO 选出的非零系数，正是 Meinshausen & Bühlmann（2006, *Annals of Statistics*）“邻域选择”方法对 $m$ 的条件依赖邻居的估计，也就是精度矩阵第 $m$ 行的非零位置。换言之，这种超图是[偏相关](brain-connectome.functional-connectivity.html)网络（同见[高斯图模型](symptom-networks.gaussian-graphical-model.html)）在多个稀疏度上的重新组织，而不是“不可分解的多区协同”的独立证据。
+3. 更根本地，若数据近似服从多元高斯分布，联合分布完全由均值和协方差矩阵决定，不存在超出两两协方差的统计相互作用；要检测真正的高阶统计依赖，必须借助非线性或非高斯的统计量（如信息论中的协同信息）。Rosas 等（2022, *Nature Physics*）强调要区分“高阶机制”（系统如何构成）与“高阶行为”（数据统计中表现出的多变量特征）：高阶行为并不一定需要高阶机制，仅由相关矩阵构造的高阶对象原则上也不足以识别高阶行为。
+
+**局限。**
+
+1. **超边不稳定**：LASSO 在相互高度相关的预测变量中往往只挑其中一个，换一个 $\lambda$ 或换一段数据，入选脑区就可能改变。原作者也把构建稳定的超边列为主要局限之一。应报告超边在 bootstrap 或分半数据中的重现率。
+2. **小样本分类的乐观偏倚**：37 名被试、数百个特征、多个需要调节的参数（$\lambda$ 的范围、特征选择的正则化系数、核权重），即使使用嵌套交叉验证，准确率估计的方差也很大，需要在独立样本中验证（见[组间比较与统计验证](brain-connectome.group-comparison.html)、[个体指纹与个体差异](brain-connectome.individual-differences.html)）。
+3. **基线是否公平**：上例的对照是皮尔逊相关网络，而不是同样基于稀疏回归的偏相关网络，特征选择和分类器也不同。要判断提升是否来自“超图表示”本身，应以信息量相当的成对方法、配合同一套特征工程作为基线。
+4. **零模型与计算量**：超边数随节点数和参数组合增长，多重比较负担加重；声称存在某种超图结构，需要与保持超度和超边大小分布的随机超图等零模型比较。
+
 ## 预处理对功能连接的影响 {#preprocessing}
 
 功能连接对噪声极其敏感，几个必须知道的问题：
@@ -211,6 +334,81 @@ DCM 的核心推断是**模型比较**：研究者提出若干个在连接结构
 ::: {.callout-warn}
 **“有向”不等于“因果”。** 无论 GC 还是 DCM，得到的都是在某种模型假设下的有向依赖。对观测数据而言，未测量的共同输入、HRF 差异、采样与噪声都可能产生虚假的方向。更强的因果证据需要干预：经颅磁刺激、电刺激、病变研究或药理操纵（另见[网络构建与统计验证](network-construction.html)中关于方向推断的讨论）。
 :::
+
+还有一种常与有效连接混淆的“连接”：两区多体素模式的可辨别性是否随时间同步起落。它是无向的统计关联，不属于有效连接，见[信息连接](brain-connectome.informational-connectivity.html)。
+
+## 信息连接 {#informational-connectivity}
+
+[功能连接](brain-connectome.functional-connectivity.html)用一个脑区内所有体素的**平均**信号代表该区，再计算两区平均信号的相关。多体素模式分析（multi-voxel pattern analysis, MVPA）的研究表明，很多信息并不体现在平均激活的高低上，而是编码在区内体素的**空间模式**里：许多实验条件可以由多体素模式区分，却不能由平均反应区分（经典例子是 Haxby 等, 2001, *Science* 对腹侧颞叶物体表征的研究）。平均信号把这部分信息丢掉了。
+
+**信息连接**（informational connectivity, IC）由 Coutanche & Thompson-Schill（2013, *Frontiers in Human Neuroscience*）提出，它把“连接”的对象从平均激活换成多体素模式所携带的信息：不问两区的活动是否一起升降，而问两区对当前条件的“表征清晰度”是否一起起落。
+
+::: {.callout-def}
+**多体素模式可辨别性**（multi-voxel pattern discriminability）：在某一时间点，一个脑区的体素激活模式与当前真实条件的原型模式有多相似，减去它与最相似的错误条件原型的相似度。值为正，表示按模式相似度分类会判对；值越大，表示该时刻的表征越清晰。
+
+**信息连接**：两个脑区的可辨别性时间序列之间的相关。它是**无向**的统计关联，不表示信息从一个区流向另一个区。
+:::
+
+### 计算步骤
+
+以原文的分析为例。数据来自 Haxby 等（2001）的公开数据集（5 名被试，组块设计，TR = 2.5 s），只分析瓶子、椅子、鞋、剪刀四类人造物体，每类条件 108 个时间点，共 432 个时间点。
+
+1. **预处理与标签对齐**：常规预处理后回归掉 6 个头动参数和白质平均信号；在每个 run 内把每个体素的时间序列标准化为 $z$ 分数；把条件标签整体后移 2 个 TR，以补偿血流动力学延迟。
+2. **交叉验证得到原型**：采用留一 run 交叉验证。在训练 run 中，对每个条件 $c$ 求区域内 $m$ 个体素的平均激活模式 $\bar{\mathbf y}_c$，作为该条件的原型。
+3. **逐时间点计算可辨别性**：对测试 run 中的时间点 $n$，记其体素模式为 $\mathbf x_n$、真实条件为 $c(n)$，
+
+   $$
+   d[n]=\operatorname{artanh} r\big(\mathbf x_n,\bar{\mathbf y}_{c(n)}\big)-\max_{i\neq c(n)}\operatorname{artanh} r\big(\mathbf x_n,\bar{\mathbf y}_{i}\big),
+   $$
+
+   其中 $r$ 是皮尔逊相关，$\operatorname{artanh}$ 是 Fisher 变换。$d[n]>0$ 恰好对应基于相关的分类器在该时间点判对。所有 run 轮流作为测试集，得到整个实验的可辨别性时间序列。
+
+4. **相关两条序列**：对种子区 A 和目标区 B 分别得到 $d_A$ 与 $d_B$，信息连接定义为二者的 Spearman 秩相关
+
+   $$
+   \mathrm{IC}_{AB}=\rho_{s}\big(d_A,\ d_B\big).
+   $$
+
+   原文以半径 3 个体素（123 个体素）的球形区域为种子，并用同样大小的“探照灯”（searchlight）遍历全脑，得到每个种子的全脑 IC 图。
+
+5. **组水平推断**：个体 IC 图经 Fisher 变换和空间平滑后做组水平单样本 $t$ 检验；显著团块的最小体积由置换检验确定，置换时以整个组块为单位打乱种子序列，以保留组块内部的时间结构。
+
+作者指出，这一框架不限于基于相关的分类器：支持向量机等分类器对每个时间点给出的连续决策值同样可以构成“可辨别性序列”；种子区也可以用解剖模板或独立定位实验来定义。
+
+### 与功能连接的区别
+
+| | 功能连接 | 信息连接 |
+|---|---|---|
+| 每个脑区在每个时间点的量 | 区内平均信号 | 多体素模式对当前条件的可辨别性 |
+| 连接的含义 | 两区的平均活动一起升降 | 两区携带的条件信息一起变清晰或变模糊 |
+| 需要什么 | 时间序列即可 | 每个时间点（或试次）的条件标签，以及交叉验证的原型或分类器 |
+| 适用数据 | 静息态与任务态 | 任务态，或其他有已知条件标签的数据 |
+| 方向 | 无向 | 无向 |
+
+原文用同样的显著性检验比较了两种方法，二者找到的网络或者基本不重合，或者只有少量重叠；在这批物体数据中，IC 找到的网络比 FC 更大。两点对照尤其说明问题：平均激活很低、但模式可以解码的区域，FC 检测不到与种子的连接，IC 可以；反过来，左右梭状回之间存在功能连接，却没有信息连接——作者认为，这与“两侧梭状回对不同物体的平均反应相似、但内部表征不同”的既往发现一致。
+
+两者为什么会分离？平均信号的共同起伏常来自整体的唤醒、组块开始与结束、生理噪声等；可辨别性的共同起伏则反映两区“这一刻对当前物体表征得好不好”是否同步，例如注意力集中时两区的模式都更清晰，走神时都变模糊，即使平均激活没有变化。
+
+### 它不是有向连接
+
+IC 是两条序列在同一时刻上的秩相关，$\mathrm{IC}_{AB}=\mathrm{IC}_{BA}$。它既不利用时间先后，也不建立生成模型，因此与[有效连接](brain-connectome.effective-connectivity.html)中的格兰杰因果和 DCM 属于不同类别。两区信息同步起落，可能来自直接的信息传递，也可能来自共同的上游输入，或共同受注意、觉醒状态调制。把 IC 画成箭头，或写成“A 把信息传给 B”，都超出了方法所能支持的结论。
+
+若关心两区模式之间的映射关系，可以考虑其他多变量连接方法。例如 Anzellotti、Caramazza & Saxe（2017, *PLoS Computational Biology*）提出的**多变量模式依赖**（multivariate pattern dependence, MVPD），用一个区的多维反应轨迹去预测另一个区的多维反应，在两个实验中发现了标准功能连接检测不到的依赖关系；它刻画的仍是统计依赖，而非因果方向。Anzellotti & Coutanche（2018, *Trends in Cognitive Sciences*）综述了这一类多变量与非线性连接方法。
+
+### 适用的数据
+
+- **任务态 fMRI**，至少两个可区分的条件，并且知道每个时间点（或试次）属于哪个条件。静息态数据没有条件标签，不能直接计算 IC。
+- **足够多的 run 或组块**：原型需要交叉验证来估计，可辨别性序列也需要足够长。原文用随机抽取部分 run 重新计算的方式估计，所报告的连接要达到显著，每类条件大约需要 7–11 个组块（因种子区而异）。
+- **设计类型**：组块设计可以逐 TR 计算；快速事件相关设计中相邻试次的反应相互重叠，通常先用单试次 GLM 估计每个试次的激活模式（Mumford 等, 2012, *NeuroImage* 比较了这类估计方法），再按试次计算可辨别性。单试次估计与 GLM 的原理见[一般线性模型与组水平推断](fmri-data-practice.glm.html)。
+
+### 局限与常见误用
+
+1. **共同的全局波动**：头动、觉醒水平和注意的整体变化会同时影响许多脑区的信号质量，使各区可辨别性一起起落，产生遍布全脑的“信息连接”。原文回归了头动和白质信号；解释时仍应与对照区域或零模型比较。
+2. **条件结构造成的相关**：如果某类条件在两个区都更容易解码，两条可辨别性序列会仅仅因为条件差异而相关，即使同一条件内部并没有逐时间点的共变。可以在条件内分别计算相关，或先减去各条件的平均可辨别性，再检验剩余的共波动。
+3. **时间自相关**：BOLD 信号的平滑和组块设计使可辨别性序列高度自相关，有效样本远少于时间点数，参数检验会偏宽松；需要保留组块结构的置换检验。
+4. **依赖分类器和区域定义**：IC 只追踪分类器所针对的那一种信息（如物体类别），换一套条件就可能得到另一张网络；探照灯大小、分类器类型和特征选择都会改变结果。
+5. **信息“同步”不等于信息“相同”**：两个区可以编码完全不同的特征（如一个编码形状，另一个编码用途），只要可辨别性同时起落就会相连。要比较两区是否携带同一种表征，需要表征相似性分析（Kriegeskorte、Mur & Bandettini, 2008, *Frontiers in Systems Neuroscience*）这类方法。
+6. **证据基础有限**：原始演示只用了 5 名被试的一套公开数据；IC 的重测信度、所需样本量和在疾病研究中的价值，远不如功能连接那样得到系统评估。用 IC 做组间比较时，还要先确认两组的平均解码准确率是否相同，否则 IC 的差异可能只是可辨别性整体水平不同的副产品。
 
 ## 阈值与加权 {#thresholding}
 
@@ -525,7 +723,7 @@ LNM 的核心操作是从**同一个规范 FC 矩阵**中反复取出若干行�
 | 步骤 | 常见选择 | 对结果的影响 | 推荐做法 |
 |---|---|---|---|
 | 1. 数据与采集 | 扫描时长、TR、多回波、睁眼/闭眼；公开数据（HCP、UK Biobank、ABIDE 等） | 扫描越长，个体 FC 越可靠；状态（睁眼/闭眼、困倦）改变 FC | 尽量 ≥10 分钟或多次扫描；记录状态与觉醒 |
-| 2. 最小预处理 | 层间时间校正、头动校正、畸变校正、配准到标准空间或表面 | 配准质量决定节点信号的纯度；体积与表面流程结果不同 | 使用成熟流程（如 HCP 最小预处理、fMRIPrep）并报告版本 |
+| 2. 最小预处理 | 层间时间校正、头动校正、畸变校正、配准到标准空间或表面 | 配准质量决定节点信号的纯度；体积与表面流程结果不同 | 使用成熟流程（如 HCP 最小预处理、[fMRIPrep](paper-esteban2019_fmriprep.html)）并报告版本 |
 | 3. 去噪 | 24 参数头动回归、aCompCor、ICA 去噪、scrubbing、带通滤波、是否 GSR | 头动产生距离依赖的伪相关；GSR 改变负相关和组间差异（Power 等, 2012；Ciric 等, 2017） | 预先确定策略；报告残余的 FD–FC 关联；GSR 与否都报告 |
 | 4. 节点定义 | 解剖图谱、功能图谱（Schaefer、Power）、多模态图谱（Glasser）、个体化分区 | 节点数和边界改变所有指标；功能不准确的 ROI 严重损害估计（Smith 等, 2011；Zalesky 等, 2010） | 主分析用与问题匹配的图谱，至少用一个其他图谱复核 |
 | 5. 边的估计 | 相关、偏相关、正则化逆协方差、切空间；有效连接模型 | 相关混合直接与间接关联；偏相关噪声大；滞后方法在 fMRI 上不可靠 | 根据问题选择；Fisher $z$ 变换后做统计 |
@@ -715,15 +913,18 @@ $P$ 是图上随机游走的转移矩阵。其特征分解 $P\psi_\ell=\lambda_\
 7. **误区**：用加权网络就不需要考虑阈值和整体连接强度。→ **正解**：加权效率随权重整体缩放成比例变化，弱边与负边的处理仍是需要说明的选择。
 8. **误区**：病变网络映射找到的重叠峰就是症状的网络定位。→ **正解**：需与对照/随机病灶比较，并排除结果只是规范连接组主成分的再现。
 9. **误区**：个体识别率高说明找到了生物标志物。→ **正解**：识别率衡量稳定的个体差异，伪迹也可以稳定可识别；与临床或行为的关系需单独、在独立样本中检验。
+10. **误区**：一篇用 AAL 90 区报告 $\sigma=2$ 的研究与一篇用 Schaefer 400 区报告 $\sigma=8$ 的研究，说明后一组人群的小世界性更强。→ **正解**：$\sigma$、$C$、$L$ 等绝对值随节点尺度系统变化（Zalesky 等, 2010 中 AAL 约 100 节点为 1.9，4000 节点为 53.6），不同图谱和分辨率之间只能比较效应方向（见[常用脑图谱对比与节点尺度](brain-connectome.atlas-comparison.html)）。
+11. **误区**：信息连接是一种有向连接，可以说明信息从 A 流向 B。→ **正解**：信息连接是两区可辨别性序列的同时刻相关，$\mathrm{IC}_{AB}=\mathrm{IC}_{BA}$，共同输入或共同的注意波动同样能产生它（见[信息连接](brain-connectome.informational-connectivity.html)）。
+12. **误区**：用稀疏回归构建的超图捕捉到了成对网络无法表示的“高阶相互作用”。→ **正解**：在高斯假设下，这种超边等价于偏相关网络中以某脑区为中心的邻域；它可能提供有用的特征组织方式，但不能单独作为多区不可分解协同的证据（见[超越成对连接：超图脑网络](brain-connectome.functional-connectivity.html)）。
 
 ## 关联知识 {#related}
 
-- [网络结构指标与随机图](network-metrics.html)：度、聚集系数、路径长度、效率与 ER 随机图，是脑网络拓扑指标和零模型的基础。
-- [小世界与无标度网络模型](network-models.html)：小世界与无标度模型的定义，是小世界指数 $\sigma$ 与零模型比较的来源。
+- [网络结构指标与随机图](network-metrics.html)与[小世界与无标度网络模型](network-models.html)：度、聚集系数、路径长度、效率、ER 随机图与小世界指数 $\sigma$，是脑网络拓扑指标、零模型以及节点尺度效应分析的基础。
 - [社团结构与社区发现](community-structure.html)：模块度、Louvain 算法、谱方法与共识划分，用于识别功能系统、计算参与系数，也与梯度分析的谱嵌入相通。
 - [网络构建与统计验证](network-construction.html)：从原始测量到网络的一般原则，阈值、零模型、方向推断与置换检验在其他数据类型中同样适用。
 - [动态功能连接与多层脑网络](dynamic-brain-networks.html)：在静态连接矩阵上加入时间维度和多模态层，并讨论结构–功能耦合与 EEG/MEG 网络。
-- [症状网络与网络精神病学](symptom-networks.html)：偏相关、精度矩阵与图形 LASSO 在量表数据上的应用。
+- [fMRI 数据与脑网络分析实践](fmri-data-practice.html)：从 DICOM、BIDS 数据组织到 fMRIPrep 预处理、去噪和提取连接矩阵的实际操作，是本专题构建步骤的落地版本。
+- [症状网络与网络精神病学](symptom-networks.html)：偏相关、精度矩阵与图形 LASSO 在量表数据上的应用；同样的邻域选择思想也是稀疏回归超图的基础，超图的一般理论见[高阶相互作用：超图与单纯复形](reporting-frontiers.higher-order.html)。
 - [网络可控性与稳定性](controllability.html)：鲁棒性与控制理论在结构脑网络上的延伸。
 - [研究问题、可复现分析与敏感性分析](reproducible-research.html)：多元宇宙分析、预注册与可复算流程，对应本专题的分析流程表。
 
@@ -768,6 +969,14 @@ $P$ 是图上随机游走的转移矩阵。其特征分解 $P\psi_\ell=\lambda_\
 - **阅读提示**：可作为本专题与[动态功能连接与多层脑网络](dynamic-brain-networks.html)、[网络可控性](controllability.html)之间的“地图”来读。
 - **思考题**：文中讨论的哪些方向（如多层网络、网络控制、生成模型）最依赖于结构连接的准确性？纤维追踪的假阳性会如何影响这些方向的结论？
 
+### Fan 等 2016：The Human Brainnetome Atlas: a new brain atlas based on connectional architecture
+
+- **背景**：常用人脑图谱多按沟回划分，或只覆盖部分结构、分区较粗，也缺少连接信息。
+- **核心发现**：该文（*Cerebral Cortex*，DOI: [10.1093/cercor/bhw157](https://doi.org/10.1093/cercor/bhw157)）用 40 名 HCP 被试弥散追踪得到的解剖连接模式对全脑做连接分区，得到 210 个皮层和 36 个皮层下亚区，以分半可重复性和左右半球拓扑一致性确定各区的亚区数，并为每个亚区附上解剖连接、功能连接和基于 BrainMap 的行为域刻画。
+- **阅读提示**：重点看分区流程图和亚区数的选择准则；功能刻画部分可挑与自己研究相关的脑区查阅。注意它是群体水平图谱，作者在讨论中也指出个体水平分区仍有待发展。
+- **思考题**：Brainnetome 按解剖连接模式划分，Schaefer 按静息态 FC 划分。如果研究问题是抑郁症的静息态功能网络改变，两种图谱各有什么利弊？
+- **精读**：[Fan 2016](paper-fan2016_brainnetome.html)
+
 ### 补充方法文献（本专题新增页面的主要依据）
 
 | 主题 | 文献 | DOI |
@@ -780,12 +989,46 @@ $P$ 是图上随机游走的转移矩阵。其特征分解 $P\psi_\ell=\lambda_\
 | 一致性阈值 | Roberts 等 2017, *NeuroImage* | [10.1016/j.neuroimage.2016.09.053](https://doi.org/10.1016/j.neuroimage.2016.09.053) |
 | SIFT2 | Smith 等 2015, *NeuroImage* | [10.1016/j.neuroimage.2015.06.092](https://doi.org/10.1016/j.neuroimage.2015.06.092) |
 | 节点选择的影响 | Zalesky 等 2010, *NeuroImage* | [10.1016/j.neuroimage.2009.12.027](https://doi.org/10.1016/j.neuroimage.2009.12.027) |
+| AAL 图谱 | Tzourio-Mazoyer 等 2002, *NeuroImage* | [10.1006/nimg.2001.0978](https://doi.org/10.1006/nimg.2001.0978) |
+| Desikan–Killiany 图谱 | Desikan 等 2006, *NeuroImage* | [10.1016/j.neuroimage.2006.01.021](https://doi.org/10.1016/j.neuroimage.2006.01.021) |
+| Harvard–Oxford 图谱（FSL 列出的参考文献之一） | Makris 等 2006, *Schizophr Res* | [10.1016/j.schres.2005.11.020](https://doi.org/10.1016/j.schres.2005.11.020) |
+| 脑网络组图谱 | Fan 等 2016, *Cereb Cortex* | [10.1093/cercor/bhw157](https://doi.org/10.1093/cercor/bhw157) |
+| 局部–全局功能分区 | Schaefer 等 2018, *Cereb Cortex* | [10.1093/cercor/bhx179](https://doi.org/10.1093/cercor/bhx179) |
+| FC 边界映射分区 | Gordon 等 2016, *Cereb Cortex* | [10.1093/cercor/bhu239](https://doi.org/10.1093/cercor/bhu239) |
+| 多模态皮层分区 | Glasser 等 2016, *Nature* | [10.1038/nature18933](https://doi.org/10.1038/nature18933) |
+| 体积处理对皮层定位的影响 | Coalson, Van Essen & Glasser 2018, *PNAS* | [10.1073/pnas.1801582115](https://doi.org/10.1073/pnas.1801582115) |
+| 影像分区方法综述 | Eickhoff, Yeo & Genon 2018, *Nat Rev Neurosci* | [10.1038/s41583-018-0071-7](https://doi.org/10.1038/s41583-018-0071-7) |
+| 分区方法的系统比较 | Arslan 等 2018, *NeuroImage* | [10.1016/j.neuroimage.2017.04.014](https://doi.org/10.1016/j.neuroimage.2017.04.014) |
+| 功能网络的尺度效应 | Fornito, Zalesky & Bullmore 2010, *Front Syst Neurosci* | [10.3389/fnsys.2010.00022](https://doi.org/10.3389/fnsys.2010.00022) |
+| 图谱依赖的小世界性 | Wang 等 2009, *Hum Brain Mapp* | [10.1002/hbm.20623](https://doi.org/10.1002/hbm.20623) |
+| 脑区级与体素级网络 | Hayasaka & Laurienti 2010, *NeuroImage* | [10.1016/j.neuroimage.2009.12.051](https://doi.org/10.1016/j.neuroimage.2009.12.051) |
+| 体素级功能网络 | van den Heuvel 等 2008, *NeuroImage* | [10.1016/j.neuroimage.2008.08.010](https://doi.org/10.1016/j.neuroimage.2008.08.010) |
+| 组独立成分分析 | Calhoun 等 2001, *Hum Brain Mapp* | [10.1002/hbm.1048](https://doi.org/10.1002/hbm.1048) |
+| 功能网络连接（FNC） | Jafri 等 2008, *NeuroImage* | [10.1016/j.neuroimage.2007.11.001](https://doi.org/10.1016/j.neuroimage.2007.11.001) |
+| ICA 模型阶数 | Abou-Elseoud 等 2010, *Hum Brain Mapp* | [10.1002/hbm.20929](https://doi.org/10.1002/hbm.20929) |
+| 双重回归 | Nickerson 等 2017, *Front Neurosci* | [10.3389/fnins.2017.00115](https://doi.org/10.3389/fnins.2017.00115) |
+| 空间约束谱聚类分区 | Craddock 等 2012, *Hum Brain Mapp* | [10.1002/hbm.21333](https://doi.org/10.1002/hbm.21333) |
+| 连接组预测流程基准 | Dadi 等 2019, *NeuroImage* | [10.1016/j.neuroimage.2019.02.062](https://doi.org/10.1016/j.neuroimage.2019.02.062) |
+| 空间布局与连接的混淆 | Bijsterbosch 等 2018, *eLife* | [10.7554/eLife.32992](https://doi.org/10.7554/eLife.32992) |
 | 网络估计方法比较 | Smith 等 2011, *NeuroImage* | [10.1016/j.neuroimage.2010.08.063](https://doi.org/10.1016/j.neuroimage.2010.08.063) |
+| 稀疏回归超图 | Jie 等 2016, *Med Image Anal* | [10.1016/j.media.2016.03.003](https://doi.org/10.1016/j.media.2016.03.003) |
+| 邻域选择 | Meinshausen & Bühlmann 2006, *Ann Stat* | [10.1214/009053606000000281](https://doi.org/10.1214/009053606000000281) |
+| 边共变超图 | Bassett 等 2014, *Chaos* | [10.1063/1.4858457](https://doi.org/10.1063/1.4858457) |
+| 跨任务状态的超图 | Davison 等 2015, *PLoS Comput Biol* | [10.1371/journal.pcbi.1004029](https://doi.org/10.1371/journal.pcbi.1004029) |
+| 发育中的功能超图 | Gu 等 2017, *Hum Brain Mapp* | [10.1002/hbm.23631](https://doi.org/10.1002/hbm.23631) |
+| 时间序列的高阶共波动 | Santoro 等 2023, *Nat Phys* | [10.1038/s41567-022-01852-0](https://doi.org/10.1038/s41567-022-01852-0) |
+| 高阶机制与高阶行为 | Rosas 等 2022, *Nat Phys* | [10.1038/s41567-022-01548-5](https://doi.org/10.1038/s41567-022-01548-5) |
 | 头动伪相关 | Power 等 2012, *NeuroImage* | [10.1016/j.neuroimage.2011.10.018](https://doi.org/10.1016/j.neuroimage.2011.10.018) |
 | 去噪策略比较 | Ciric 等 2017, *NeuroImage* | [10.1016/j.neuroimage.2017.03.020](https://doi.org/10.1016/j.neuroimage.2017.03.020) |
 | 有效连接综述 | Friston 2011, *Brain Connectivity* | [10.1089/brain.2011.0008](https://doi.org/10.1089/brain.2011.0008) |
 | 动态因果模型 | Friston, Harrison & Penny 2003, *NeuroImage* | [10.1016/S1053-8119(03)00202-7](https://doi.org/10.1016/S1053-8119(03)00202-7) |
 | DCM 使用原则 | Stephan 等 2010, *NeuroImage* | [10.1016/j.neuroimage.2009.11.015](https://doi.org/10.1016/j.neuroimage.2009.11.015) |
+| 信息连接 | Coutanche & Thompson-Schill 2013, *Front Hum Neurosci* | [10.3389/fnhum.2013.00015](https://doi.org/10.3389/fnhum.2013.00015) |
+| 多体素物体表征 | Haxby 等 2001, *Science* | [10.1126/science.1063736](https://doi.org/10.1126/science.1063736) |
+| 多变量模式依赖（MVPD） | Anzellotti, Caramazza & Saxe 2017, *PLoS Comput Biol* | [10.1371/journal.pcbi.1005799](https://doi.org/10.1371/journal.pcbi.1005799) |
+| 多变量连接方法综述 | Anzellotti & Coutanche 2018, *Trends Cogn Sci* | [10.1016/j.tics.2017.12.002](https://doi.org/10.1016/j.tics.2017.12.002) |
+| 单试次模式估计 | Mumford 等 2012, *NeuroImage* | [10.1016/j.neuroimage.2011.08.076](https://doi.org/10.1016/j.neuroimage.2011.08.076) |
+| 表征相似性分析 | Kriegeskorte, Mur & Bandettini 2008, *Front Syst Neurosci* | [10.3389/neuro.06.004.2008](https://doi.org/10.3389/neuro.06.004.2008) |
 | 格兰杰因果 | Granger 1969, *Econometrica* | [10.2307/1912791](https://doi.org/10.2307/1912791) |
 | GC 在神经影像中的应用 | Seth, Barrett & Barnett 2015, *J Neurosci* | [10.1523/JNEUROSCI.4399-14.2015](https://doi.org/10.1523/JNEUROSCI.4399-14.2015) |
 | fMRI 有向连接的电生理验证 | David 等 2008, *PLoS Biol* | [10.1371/journal.pbio.0060315](https://doi.org/10.1371/journal.pbio.0060315) |
@@ -825,6 +1068,8 @@ $P$ 是图上随机游走的转移矩阵。其特征分解 $P\psi_\ell=\lambda_\
 | HCP 概述 | Van Essen 等 2013, *NeuroImage* | [10.1016/j.neuroimage.2013.05.041](https://doi.org/10.1016/j.neuroimage.2013.05.041) |
 | HCP 静息态 | Smith 等 2013, *NeuroImage* | [10.1016/j.neuroimage.2013.05.039](https://doi.org/10.1016/j.neuroimage.2013.05.039) |
 | HCP 最小预处理 | Glasser 等 2013, *NeuroImage* | [10.1016/j.neuroimage.2013.04.127](https://doi.org/10.1016/j.neuroimage.2013.04.127) |
+| 预处理流程 fMRIPrep | Esteban 等 2019, *Nat Methods*（[精读](paper-esteban2019_fmriprep.html)） | [10.1038/s41592-018-0235-4](https://doi.org/10.1038/s41592-018-0235-4) |
+| 数据组织标准 BIDS | Gorgolewski 等 2016, *Sci Data*（[精读](paper-gorgolewski2016_bids.html)） | [10.1038/sdata.2016.44](https://doi.org/10.1038/sdata.2016.44) |
 | 疾病连接组学综述 | Fornito, Zalesky & Breakspear 2015, *Nat Rev Neurosci* | [10.1038/nrn3901](https://doi.org/10.1038/nrn3901) |
 
 ## 延伸资源 {#resources}

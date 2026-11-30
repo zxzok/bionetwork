@@ -170,7 +170,7 @@
   questions: 以连接模式一致的亚区作为网络节点；查询各亚区的解剖、功能与连接特征。
   data: 两半球共 246 个亚区，提供最大概率图、概率图及解剖与功能连接模式，附在线查看器。
   access: 官网下载页面获取；也在 NITRC 等平台发布。
-  limits: 许可以官网说明为准。
+  limits: 官网条款为署名、相同方式共享，非商业用途免费使用；商业用途须联系作者（以官网最新说明为准）。
   tools: SPM、FSL、Nilearn、Brainnetome Atlas Viewer
   cite: 'Fan L, et al. The Human Brainnetome Atlas: a new brain atlas based on connectional architecture. Cereb Cortex 2016. DOI: 10.1093/cercor/bhw157。'
   topics: [brain-connectome, network-construction]
@@ -720,3 +720,198 @@
   tools: NetworkX、igraph、NeuroML
   cite: 'Cook SJ, et al. Whole-animal connectomes of both Caenorhabditis elegans sexes. Nature 2019. DOI: 10.1038/s41586-019-1352-7；早期数据：Varshney LR, et al. PLoS Comput Biol 2011. DOI: 10.1371/journal.pcbi.1001066。'
   topics: [brain-connectome, controllability, network-metrics]
+- id: dcm2niix
+  name: dcm2niix
+  url: https://github.com/rordenlab/dcm2niix
+  domain: [brain, methods]
+  kind: 软件/工具包
+  summary: 把 MRI 的 DICOM 文件转换为 NIfTI，并生成 BIDS 格式 JSON 元数据的命令行工具。
+  questions: 把扫描仪导出的 DICOM 数据整理成可分析、可共享的 NIfTI/BIDS 数据集，这是从原始影像构建脑网络的第一步。
+  data: 命令行程序；输出 NIfTI 影像和记录重复时间、层采集时间、相位编码方向等采集参数的 BIDS 边车 JSON 文件，弥散数据同时输出 b 值与梯度方向文件；仓库针对 Siemens、GE、Philips、Canon、联影（UIH）等厂商分别提供说明。
+  access: GitHub 发布预编译版本；也可通过 conda-forge（conda install -c conda-forge dcm2niix）、pip（python -m pip install dcm2niix）、Homebrew 或 Debian apt 安装；MRIcroGL 内置 dcm2niix。
+  limits: 主体代码为 BSD 许可，少数组件为公有领域或 MIT 许可（见仓库 license.txt）。转换后应检查图像方向和关键元数据，并手工补充 BIDS 要求但 DICOM 中没有的字段（如任务名）。
+  tools: BIDS Validator、HeuDiConv、dcm2bids、MRIcroGL、fMRIPrep
+  cite: 'Li X, Morgan PS, Ashburner J, Smith J, Rorden C. The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods 2016. DOI: 10.1016/j.jneumeth.2016.03.001。'
+  topics: [fmri-data-practice, brain-connectome]
+- id: bids-validator
+  name: BIDS Validator（BIDS 数据验证器）
+  url: https://bids-standard.github.io/bids-validator/
+  domain: [brain, methods]
+  kind: 软件/工具包
+  summary: 检查神经影像数据集是否符合 BIDS 规范的验证工具，提供网页版和命令行版。
+  questions: 在预处理或公开数据之前，确认目录结构、文件命名和必需元数据是否齐全，避免 fMRIPrep 等以 BIDS 为输入的流程因格式问题中断或读错参数。
+  data: 依据 BIDS 规范（https://bids-specification.readthedocs.io/ ，2026 年 11 月时的稳定版为 1.11.2）的机器可读模式检查数据集，分别报告错误（如缺少必需字段）和警告（如缺少推荐字段）。
+  access: 网页版在浏览器本地运行，不向远程服务器传输数据；命令行版基于 Deno（deno run -ERWN jsr:@bids/validator），也可用 pip install bids-validator-deno 安装预编译程序。
+  limits: MIT 许可。通过验证说明格式合规，但不能保证每个参数的取值都与真实采集一致，关键参数仍需对照扫描协议核对。
+  tools: dcm2niix、OpenNeuro、fMRIPrep、MRIQC、BIDS 规范文档
+  cite: 'BIDS 规范：Gorgolewski KJ, et al. The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments. Sci Data 2016. DOI: 10.1038/sdata.2016.44；验证器本身可按仓库 CITATION.cff 引用所用版本。'
+  topics: [fmri-data-practice, reproducible-research]
+- id: fmriprep
+  name: fMRIPrep
+  url: https://fmriprep.org/
+  domain: [brain, methods]
+  kind: 软件/工具包
+  summary: 根据 BIDS 输入自动配置的 fMRI 预处理流程，输出预处理数据、混杂回归量和质控报告。
+  questions: 以可重复、可报告的方式完成头动校正、畸变校正、配准与空间标准化，为功能连接和脑网络分析提供预处理后的时间序列与混杂信号。
+  data: 输入为 BIDS 数据集；输出个体空间、MNI 模板、FreeSurfer 表面等多种空间的预处理数据，包含头动参数、帧位移（FD）、DVARS、aCompCor/tCompCor 成分和全局信号的混杂信号表，以及逐被试的 HTML 可视化报告和方法描述样板。
+  access: 推荐以 Docker 或 Singularity 容器运行（官方提供 Docker 包装器）；运行时需提供 FreeSurfer 许可文件，详见官方文档。
+  limits: 自 21.0.x 系列起采用 Apache 2.0 许可。默认不做时间去噪和空间平滑，混杂回归策略需由研究者在后续分析中选择；版本更新较快（2026 年 10 月已发布 25.2.x），论文应报告版本并引用报告中的方法描述样板。
+  tools: BIDS Validator、MRIQC、Nilearn、FreeSurfer、ANTs、FSL、AFNI
+  cite: 'Esteban O, et al. fMRIPrep: a robust preprocessing pipeline for functional MRI. Nat Methods 2019. DOI: 10.1038/s41592-018-0235-4；任务态分析另可引用 Esteban O, et al. Analysis of task-based functional MRI data preprocessed with fMRIPrep. Nat Protoc 2020. DOI: 10.1038/s41596-020-0327-3。'
+  topics: [fmri-data-practice, brain-connectome, reproducible-research]
+- id: mriqc
+  name: MRIQC
+  url: https://mriqc.readthedocs.io/
+  domain: [brain, methods]
+  kind: 软件/工具包
+  summary: 为结构像和功能像计算无参考图像质量指标并生成可视化报告的质控工具。
+  questions: 在构建脑网络之前筛查头动大、伪影重的扫描，比较不同站点或批次的数据质量，为排除标准提供客观依据。
+  data: 输入为 BIDS 数据集；对 T1w、T2w 等结构像和 BOLD 功能像计算无参考图像质量指标（IQM），输出逐被试与组水平的 HTML 报告。
+  access: 以 Docker 或 Singularity/Apptainer 容器运行，也可在本地安装。
+  limits: 自 21.0.x 系列起采用 Apache 2.0 许可。质量指标需结合目视检查和本研究的标准使用，其他站点或研究的阈值不能直接照搬。
+  tools: BIDS Validator、fMRIPrep、Nilearn
+  cite: 'Esteban O, et al. MRIQC: Advancing the automatic prediction of image quality in MRI from unseen sites. PLoS One 2017. DOI: 10.1371/journal.pone.0184661。'
+  topics: [fmri-data-practice, reproducible-research]
+- id: dpabi
+  name: DPABI（脑影像数据处理与分析工具箱）
+  url: https://rfmri.org/DPABI
+  domain: [brain]
+  kind: 软件/工具包
+  summary: 基于 MATLAB 的图形界面脑影像（尤其是静息态 fMRI）处理与分析工具箱，由 DPARSF 发展而来。
+  questions: 不编程地完成静息态 fMRI 预处理、常用静息态指标与功能连接计算、统计分析和结果查看；用其网络模块构建与分析脑网络。
+  data: MATLAB 工具箱，包含 DPARSF、DPABISurf、DPABINet、DPABIFiber、BrainImageNet 等模块，以及统计分析、多中心校正（Harmonization）、梯度分析和结果查看等功能。
+  access: 官网下载后把文件夹（含子文件夹）加入 MATLAB 路径，在命令窗口输入 dpabi 启动；另有不需要 MATLAB 许可的独立版；DPABISurf 等基于 Docker 的模块需先安装 Docker（docker pull cgyan/dpabi）。
+  limits: 官网称其为 GNU/LGPL 许可的工具箱。当前版本依赖指定版本的 SPM，安装前请阅读官网说明；论文中应报告 DPABI 与 SPM 的版本及关键参数。
+  tools: MATLAB、SPM、Docker、GRETNA、BrainNet Viewer
+  cite: 'Yan CG, Wang XD, Zuo XN, Zang YF. DPABI: Data Processing & Analysis for (Resting-State) Brain Imaging. Neuroinformatics 2016. DOI: 10.1007/s12021-016-9299-4；其前身：Yan CG, Zang YF. DPARSF: a MATLAB toolbox for "pipeline" data analysis of resting-state fMRI. Front Syst Neurosci 2010. DOI: 10.3389/fnsys.2010.00013。'
+  topics: [fmri-data-practice, brain-connectome]
+- id: hcp-mmp-atlas
+  name: HCP-MMP1.0 多模态皮层分区（Glasser 图谱）
+  url: https://balsa.wustl.edu/study/RVVG
+  domain: [brain]
+  kind: 脑图谱
+  summary: 基于 HCP 多模态 MRI 划分的人类大脑皮层图谱，每半球 180 个区。
+  questions: 以精细且有多模态依据的皮层区作为脑网络节点；在表面分析流程中定位功能与连接结果。
+  data: 由 210 名 HCP 健康青年的多模态数据（皮层结构、任务功能、静息连接与拓扑映射）半自动划分，每半球 180 个区（其中 97 个为首次描述），共 360 个；在 BALSA 以 fs_LR 32k 表面 CIFTI 标签文件（dlabel）等格式发布，附 Connectome Workbench 场景文件。
+  access: 在 BALSA 登录并同意数据使用条款后下载。
+  limits: 须同意 WU-Minn HCP 开放数据使用条款（含致谢与引用要求）。只含大脑皮层；图谱为表面格式，投影到体积空间会显著损失皮层区的定位精度（Coalson, Van Essen & Glasser, PNAS 2018, doi.org/10.1073/pnas.1801582115）。
+  tools: Connectome Workbench、HCP Pipelines、ENIGMA Toolbox
+  cite: 'Glasser MF, et al. A multi-modal parcellation of human cerebral cortex. Nature 2016. DOI: 10.1038/nature18933。'
+  topics: [brain-connectome, fmri-data-practice]
+- id: harvard-oxford-atlas
+  name: Harvard–Oxford 皮层与皮层下图谱
+  url: https://fsl.fmrib.ox.ac.uk/fsl/docs/other/datasets.html
+  domain: [brain]
+  kind: 脑图谱
+  summary: 随 FSL 发布的概率解剖图谱，含 48 个皮层区和 21 个皮层下结构。
+  questions: 在体积分析中定义解剖 ROI 或网络节点；需要区域标签概率信息时作为参照。
+  data: 由 37 名 18–50 岁健康成人（男 21、女 16）T1 像的半自动分割仿射配准到 MNI152 后合成群体概率图；提供概率图，以及按 0%、25%、50% 概率阈值得到的最大概率标签图（1 mm 与 2 mm）。
+  access: 随 FSL 安装；也可用 nilearn.datasets.fetch_atlas_harvard_oxford 下载（atlas_name 如 cort-maxprob-thr25-2mm）。
+  limits: FSL 许可页面注明 Harvard–Oxford 图谱以 CC BY-SA 4.0 发布（FSL 主体为非商业许可）。仿射配准使边界较模糊；不同阈值版本的标签范围不同，须写明所用版本。
+  tools: FSL、FSLeyes、Nilearn
+  cite: 'FSL 列出的参考文献：Makris N, et al. Schizophr Res 2006. DOI: 10.1016/j.schres.2005.11.020；Frazier JA, et al. Am J Psychiatry 2005. DOI: 10.1176/appi.ajp.162.7.1256；Desikan RS, et al. NeuroImage 2006. DOI: 10.1016/j.neuroimage.2006.01.021；Goldstein JM, et al. Biol Psychiatry 2007. DOI: 10.1016/j.biopsych.2006.06.027。'
+  topics: [brain-connectome, fmri-data-practice]
+- id: bnlearn
+  name: bnlearn
+  url: https://www.bnlearn.com/
+  domain: [symptom, molecular, methods]
+  kind: 软件/工具包
+  summary: 贝叶斯网络结构学习、参数学习与推断的 R 包。
+  questions: 从横断面症状或表达数据学习有向无环图（爬山等打分法、PC 等约束法与混合法），用 bootstrap 计算边强度与方向概率并构建平均网络。
+  data: R 包（CRAN，2026-11 时为 5.2.1 版）；离散、高斯与条件高斯贝叶斯网络均可处理，boot.strength() 与 averaged.network() 实现 bootstrap 平均网络。
+  access: install.packages("bnlearn")；文档与示例见 https://www.bnlearn.com/
+  limits: GPL（≥2）。注意 bnlearn 把 AIC、BIC 等分数除以 −2，与对数似然同向，因此 BIC 越大越好；只用观测数据时方向只能识别到马尔可夫等价类。
+  tools: R、Rgraphviz、gRain、qgraph
+  cite: 'Scutari M. Learning Bayesian networks with the bnlearn R package. J Stat Softw 2010. DOI: 10.18637/jss.v035.i03；平均网络阈值：Scutari M, Nagarajan R. Artif Intell Med 2013. DOI: 10.1016/j.artmed.2012.12.006。'
+  topics: [symptom-networks, gene-network-inference]
+- id: isingfit
+  name: IsingFit
+  url: https://cran.r-project.org/package=IsingFit
+  domain: [symptom]
+  kind: 软件/工具包
+  summary: 用 eLasso 方法估计二值数据 Ising 网络的 R 包。
+  questions: 对二值症状数据（有/无）逐节点做 L1 正则化逻辑回归，以 EBIC 选择模型，估计症状之间的 Ising 网络。
+  data: R 包（CRAN，2026-11 时为 0.4 版）。
+  access: install.packages("IsingFit")
+  limits: GPL-2。
+  tools: R、qgraph、bootnet、IsingSampler
+  cite: 'van Borkulo CD, et al. A new method for constructing networks from binary data. Sci Rep 2014. DOI: 10.1038/srep05918。'
+  topics: [symptom-networks]
+- id: networktools
+  name: networktools
+  url: https://cran.r-project.org/package=networktools
+  domain: [symptom]
+  kind: 软件/工具包
+  summary: 计算桥中心性、检查条目内容重叠等症状网络辅助分析的 R 包。
+  questions: 计算桥强度、桥预期影响等桥中心性以研究共病；用 goldbricker 找出可能测量同一内容的冗余条目。
+  data: R 包（CRAN，2026-11 时为 1.6.0 版）。
+  access: install.packages("networktools")
+  limits: GPL-3。
+  tools: R、qgraph、bootnet
+  cite: '桥中心性：Jones PJ, Ma R, McNally RJ. Bridge centrality: a network approach to understanding comorbidity. Multivariate Behav Res 2021. DOI: 10.1080/00273171.2019.1614898。'
+  topics: [symptom-networks]
+- id: mlvar
+  name: mlVAR
+  url: https://cran.r-project.org/package=mlVAR
+  domain: [symptom]
+  kind: 软件/工具包
+  summary: 从多被试密集时间序列估计时间、同期与个体间三种网络的 R 包。
+  questions: 用经验取样（ESM/EMA）数据估计多层向量自回归，区分个体内的时间网络与同期网络、以及个体间网络。
+  data: R 包（CRAN，2026-11 时为 0.7.3 版）。
+  access: install.packages("mlVAR")
+  limits: GPL-2。
+  tools: R、lme4、graphicalVAR、qgraph
+  cite: 'Epskamp S, Waldorp LJ, Mõttus R, Borsboom D. The Gaussian graphical model in cross-sectional and time-series data. Multivariate Behav Res 2018. DOI: 10.1080/00273171.2018.1454823。'
+  topics: [symptom-networks]
+- id: graphicalvar
+  name: graphicalVAR
+  url: https://cran.r-project.org/package=graphicalVAR
+  domain: [symptom]
+  kind: 软件/工具包
+  summary: 用正则化图形向量自回归估计单个人时间网络与同期网络的 R 包。
+  questions: 从一个人的经验取样时间序列估计个体化的时间网络与同期网络，用于个体化网络研究。
+  data: R 包（CRAN，2026-11 时为 0.4.1 版）。
+  access: install.packages("graphicalVAR")
+  limits: GPL（≥2）。单被试估计需要足够多的时间点，条目宜少。
+  tools: R、glasso、glmnet、qgraph、mlVAR
+  cite: 'Epskamp S, et al. Personalized network modeling in psychopathology: the importance of contemporaneous and temporal connections. Clin Psychol Sci 2018. DOI: 10.1177/2167702617744325；方法框架见 Epskamp S, et al. Multivariate Behav Res 2018. DOI: 10.1080/00273171.2018.1454823。'
+  topics: [symptom-networks]
+- id: celloracle
+  name: CellOracle
+  url: https://github.com/morris-lab/CellOracle
+  domain: [molecular]
+  kind: 软件/工具包
+  summary: 用单细胞多组学构建细胞状态特异的调控网络并模拟转录因子扰动的 Python 包。
+  questions: 由 scATAC-seq 与基序构建基础 GRN，在 scRNA-seq 各细胞簇中推断调控系数，模拟转录因子敲除或过表达后细胞在发育轨迹上的移动，并用扰动得分筛选候选调控因子。
+  data: Python 包（PyPI 名 celloracle，2026-11 时为 0.20.0 版）；官方支持人、小鼠、斑马鱼、果蝇、线虫、拟南芥等多个物种的参考基因组。
+  access: pip install celloracle；文档与教程：https://morris-lab.github.io/CellOracle.documentation/ ；另有 Docker 镜像。
+  limits: 修改版 Apache License 2.0，仅限非商业学术用途，其他用途须联系开发团队。模拟只在输入数据已有的细胞状态之间进行，结果需实验验证。
+  tools: Scanpy、Cicero（scATAC 共可及性）、gimmemotifs（基序扫描）、velocyto 式向量场
+  cite: 'Kamimoto K, et al. Dissecting cell identity via network inference and in silico gene perturbation. Nature 2023. DOI: 10.1038/s41586-022-05688-9。'
+  topics: [gene-network-inference]
+- id: beeline
+  name: BEELINE / BoolODE
+  url: https://murali-group.github.io/Beeline/
+  domain: [molecular, methods]
+  kind: 软件/工具包
+  summary: 单细胞基因调控网络推断算法的统一评测框架，附带由布尔模型生成模拟数据的 BoolODE。
+  questions: 在统一的数据与金标准上比较多种 GRN 推断算法（AUPRC、早期精度等）；用 BoolODE 把布尔模型转成带噪声的微分方程，生成真值已知的模拟单细胞数据。
+  data: GitHub 仓库 Murali-group/Beeline（各算法以 Docker 容器运行）与 Murali-group/BoolODE；评测所用的合成网络、文献布尔模型与真实数据集见文档。
+  access: 文档：https://murali-group.github.io/Beeline/ ；代码：https://github.com/Murali-group/Beeline 、https://github.com/Murali-group/BoolODE （BoolODE 仓库说明：复现原论文请使用 v0.1 版本）。
+  limits: 两个仓库均为 GPL-3.0。模拟数据的排名依赖模拟器的动力学假设，不能直接外推到真实数据。
+  tools: Docker、Python、Slingshot（拟时序）、arboreto、SCENIC 等被评测算法
+  cite: 'Pratapa A, et al. Benchmarking algorithms for gene regulatory network inference from single-cell transcriptomic data. Nat Methods 2020. DOI: 10.1038/s41592-019-0690-6。'
+  topics: [gene-network-inference]
+- id: boolnet
+  name: BoolNet
+  url: https://cran.r-project.org/package=BoolNet
+  domain: [molecular, dynamics]
+  kind: 软件/工具包
+  summary: 构建、模拟与分析布尔网络的 R 包。
+  questions: 模拟同步、异步与概率布尔网络，寻找吸引子及其吸引域，做扰动与稳健性分析，并从时间序列重建布尔规则（REVEAL、最佳拟合扩展）。
+  data: R 包（CRAN，2026-11 时为 2.1.9 版）；可读入文本格式的布尔规则文件，内置若干示例网络。
+  access: install.packages("BoolNet")
+  limits: Artistic-2.0。状态空间随基因数以 2^n 增长，穷举吸引子只适用于小网络；由数据重建的规则常有多个并列解。
+  tools: R、igraph、SBML 相关工具
+  cite: 'Müssel C, Hopfensitz M, Kestler HA. BoolNet—an R package for generation, reconstruction and analysis of Boolean networks. Bioinformatics 2010. DOI: 10.1093/bioinformatics/btq124。'
+  topics: [gene-network-inference, controllability]

@@ -1,0 +1,108 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>通过网络推断与计算机基因扰动解析细胞身份 · 生物医学网络科学</title><meta name="description" content="论文精读：Dissecting cell identity via network inference and in silico gene perturbation"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Serif+SC:wght@600;700&display=swap"><link rel="stylesheet" href="assets/css/site.css?v=27b56190"><script>try{var t=localStorage.getItem("bcna:theme");if(t)document.documentElement.setAttribute("data-theme",JSON.parse(t))}catch(e){}</script></head><body class="dom-molecular"><header class="topbar"><div class="topbar-inner"><button class="menu-btn" type="button" aria-label="打开知识目录" aria-expanded="false">☰ 目录</button><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" opacity=".55"><line x1="6" y1="7" x2="18" y2="5"/><line x1="6" y1="7" x2="13" y2="19"/><line x1="18" y1="5" x2="13" y2="19"/><line x1="18" y1="5" x2="22" y2="15"/><line x1="13" y1="19" x2="22" y2="15"/></g><circle cx="6" cy="7" r="3" fill="#3047c2"/><circle cx="18" cy="5" r="2.4" fill="#3047c2"/><circle cx="13" cy="19" r="4" fill="#d9661f"/><circle cx="22" cy="15" r="2.2" fill="#3047c2"/></svg><span>生物医学网络科学<small>Biomedical Network Science</small></span></a><nav class="topnav" aria-label="主导航"><a href="index.html">首页</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html" aria-current="page">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a></nav><form class="top-search" action="search.html" role="search"><input type="search" name="q" placeholder="搜索概念、算法、论文…" aria-label="站内搜索"></form><button class="theme-btn" type="button" aria-label="切换深浅色">◐</button></div></header><div class="shell"><nav class="rail tree" aria-label="知识体系"><details class="dom-theory"><summary>网络基础理论</summary><ol><li><a href="d-theory.html">领域概览</a></li><li><a href="network-basics.html" data-lec="L01">复杂系统与网络的数学表示</a></li><li><a href="network-metrics.html" data-lec="L02">网络结构指标与随机图</a></li><li><a href="network-models.html" data-lec="L03">小世界与无标度网络模型</a></li><li><a href="community-structure.html" data-lec="L04">社团结构与社区发现</a></li><li><a href="degree-correlations.html">度相关性与网络结构的高阶统计</a></li><li><a href="network-construction.html">网络构建与统计验证</a></li></ol></details><details class="dom-dynamics"><summary>网络动力学与控制</summary><ol><li><a href="d-dynamics.html">领域概览</a></li><li><a href="spreading.html" data-lec="L05">网络上的传播与免疫</a></li><li><a href="synchronization.html" data-lec="L06">同步与协同动力学</a></li><li><a href="robustness.html">网络鲁棒性、渗流与级联失效</a></li><li><a href="controllability.html" data-lec="L07">网络可控性与稳定性</a></li></ol></details><details class="dom-brain"><summary>脑网络与连接组</summary><ol><li><a href="d-brain.html">领域概览</a></li><li><a href="brain-connectome.html" data-lec="L09">脑连接组：结构与功能连接</a></li><li><a href="dynamic-brain-networks.html" data-lec="L10">动态功能连接与多层脑网络</a></li><li><a href="fmri-data-practice.html" data-lec="L17">fMRI 数据与脑网络分析实践</a></li></ol></details><details class="dom-symptom"><summary>症状网络与网络精神病学</summary><ol><li><a href="d-symptom.html">领域概览</a></li><li><a href="symptom-networks.html" data-lec="L11">症状网络与网络精神病学</a></li></ol></details><details class="dom-molecular" open><summary>分子网络与基因调控</summary><ol><li><a href="d-molecular.html">领域概览</a></li><li><a href="molecular-networks.html" data-lec="L12">生物分子网络与拓扑特征</a></li><li><a href="gene-network-inference.html" aria-current="page" data-lec="L13">基因调控网络推断与共表达分析</a><ol class="sub"><li><a href="gene-network-inference.inference-problem.html"><span class="n">01</span>网络推断问题：从“一起变化”到“谁调控谁”</a></li><li><a href="gene-network-inference.method-landscape.html"><span class="n">02</span>方法家族全景：假设与数据要求</a></li><li><a href="gene-network-inference.wgcna.html"><span class="n">03</span>WGCNA：加权基因共表达网络分析</a></li><li><a href="gene-network-inference.module-interpretation.html"><span class="n">04</span>解读共表达模块时要追问的三件事</a></li><li><a href="gene-network-inference.module-preservation.html"><span class="n">05</span>模块保守性与可重复性检验</a></li><li><a href="gene-network-inference.differential-coexpression.html"><span class="n">06</span>差异共表达分析</a></li><li><a href="gene-network-inference.partial-correlation-shrinkage.html"><span class="n">07</span>偏相关、高斯图模型与收缩估计</a></li><li><a href="gene-network-inference.beyond-correlation.html"><span class="n">08</span>超越相关：信息论、树模型与单细胞方法</a></li><li><a href="gene-network-inference.bayesian-networks.html"><span class="n">09</span>贝叶斯网络与因果结构学习</a></li><li><a href="gene-network-inference.dynamic-models.html"><span class="n">10</span>动力学模型、时间序列与单细胞拟时序</a></li><li><a href="gene-network-inference.regulatory-dynamics.html"><span class="n">11</span>调控动力学模型：布尔网络、Hill 函数与随机微分方程</a></li><li><a href="gene-network-inference.perturbation-simulation.html"><span class="n">12</span>单细胞 GRN 与扰动模拟：CellOracle</a></li><li><a href="gene-network-inference.prior-knowledge.html"><span class="n">13</span>先验知识整合：TF–靶基因数据库、ChIP-seq 与 ATAC</a></li><li><a href="gene-network-inference.evaluation.html"><span class="n">14</span>推断结果的评估</a></li><li><a href="gene-network-inference.derivations.html"><span class="n">15</span>数学推导与算法</a></li><li><a href="gene-network-inference.frontiers.html"><span class="n">16</span>研究前沿与开放问题</a></li><li><a href="gene-network-inference.biomedical.html"><span class="n">17</span>生物医学应用</a></li><li><a href="gene-network-inference.limitations.html"><span class="n">18</span>适用范围与常见误用</a></li></ol></li></ol></details><details class="dom-medicine"><summary>网络医学与药物网络</summary><ol><li><a href="d-medicine.html">领域概览</a></li><li><a href="network-medicine.html" data-lec="L14">疾病模块、网络邻近度与药物重定位</a></li></ol></details><details class="dom-methods"><summary>计算方法与研究规范</summary><ol><li><a href="d-methods.html">领域概览</a></li><li><a href="analysis-workflow.html" data-lec="L08">网络分析流程与 NetworkX 实践</a></li><li><a href="reproducible-research.html" data-lec="L15">研究问题、可复现分析与敏感性分析</a></li><li><a href="reporting-frontiers.html" data-lec="L16">结果呈现与研究前沿</a></li></ol></details><div class="tree-links"><a href="index.html">首页</a><a href="lab.html">可视化实验室</a><a href="code.html">计算方法与代码库</a><a href="papers.html">文献知识库</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="search.html">站内搜索</a><a href="about.html">关于本站</a></div></nav><main id="main"><div class="lec-grid"><div style="min-width:0"><div class="lec-head"><nav class="crumb"><a href="papers.html">文献知识库</a> › 分子网络与基因调控</nav><div class="eyebrow"><b>经典论文</b><span>难度：进阶</span></div><h1>通过网络推断与计算机基因扰动解析细胞身份</h1><p class="porig big">Dissecting cell identity via network inference and in silico gene perturbation</p><p class="small">Kamimoto K, Stringa B, Hoffmann CM, Jindal K, Solnica-Krezel L, Morris SA · <i>Nature</i> 2023 · <a href="https://doi.org/10.1038/s41586-022-05688-9" target="_blank" rel="noopener">DOI: 10.1038/s41586-022-05688-9</a></p><div class="chips"><span class="chip">CellOracle</span><span class="chip">基因调控网络</span><span class="chip">单细胞多组学</span><span class="chip">扰动模拟</span><span class="chip">转录因子</span><span class="chip">细胞命运</span><span class="chip">斑马鱼</span></div><div class="objectives"><h2>一句话</h2><p style="margin:0">用单细胞多组学构建细胞状态特异的调控网络，在网络上模拟转录因子敲除以预测细胞命运偏移，并在斑马鱼中验证新表型。</p><p class="small" style="margin:8px 0 0">相关专题：<a href="gene-network-inference.html">基因调控网络推断与共表达分析</a></p></div></div><section class="block prose" id="notes"><h2 id="一句话看懂">一句话看懂</h2>
+<p>先用染色质开放数据和基序列出“哪个转录因子可能调控哪个基因”，再在每种细胞状态中用线性回归给这些边定权重，然后把某个转录因子“关掉”，让变化沿网络传播，看细胞在发育轨迹上往哪里移动。作者用这种计算机扰动重现了小鼠和人造血中已知的转录因子表型，并在斑马鱼中预测、再用实验证实了
+noto 缺失的一个新表型和新的轴中胚层调控因子 lhx1a。</p>
+<h2 id="研究背景与问题">研究背景与问题</h2>
+<p>单细胞测序让人们能按细胞状态推断基因调控网络，SCENIC
+等方法可以告诉我们每种细胞中哪些转录因子程序活跃。但网络本身是静态的边列表，很难直接回答实验生物学家最关心的问题：<strong>改变某个转录因子，细胞身份会怎样变？</strong>
+逐个做敲除实验成本高，尤其在发育体系中。作者希望把推断出的网络变成一个可以“做实验”的模型，先在计算机中筛选，再把有限的实验资源用在最有希望的转录因子上。</p>
+<h2 id="核心思想与方法">核心思想与方法</h2>
+<ol type="1">
+<li><strong>基础 GRN</strong>：在 scATAC-seq 的开放峰中，用 Cicero
+找出与转录起始位点共可及（得分不低于
+0.8）的远端调控区，再用基序扫描得到候选“转录因子 → 靶基因”边。没有 ATAC
+数据时，可用作者为 10 个物种、23 个参考基因组准备的启动子基础
+GRN，或用约 10 万个细胞、13 种组织的小鼠 scATAC
+图谱构建的通用网络。</li>
+<li><strong>细胞状态特异的 GRN</strong>：在 scRNA-seq
+的每个细胞簇内，对每个靶基因用其候选转录因子做岭回归（贝叶斯岭或装袋岭），按
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+值与系数大小过滤，得到有向、带符号的簇特异网络。</li>
+<li><strong>信号传播</strong>：把目标转录因子表达设为 0，按
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><msub><mi>x</mi><mi>j</mi></msub><mo>=</mo><msub><mo>∑</mo><mi>i</mi></msub><msub><mi>b</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mi mathvariant="normal">Δ</mi><msub><mi>x</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\Delta x_j=\sum_i b_{ij}\Delta x_i</annotation></semantics></math>
+逐轮传播，默认 3
+轮。线性模型是有意的选择：导数为常数，传播才能写成系数的乘积，因此不能直接换成树模型。</li>
+<li><strong>细胞移动与扰动得分</strong>：把模拟的表达变化与每个细胞到近邻的表达差做相关，经
+softmax 转成转移概率，投影成嵌入空间中的向量场（借用 RNA
+速度的做法）；再与拟时序梯度给出的分化方向做内积，得到扰动得分（PS）。PS
+为负表示敲除使细胞逆着正常分化方向移动。</li>
+</ol>
+<div class="callout-def">
+<p><strong>扰动得分</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">P</mi><mi mathvariant="normal">S</mi></mrow><mo>=</mo><msub><mi mathvariant="bold-italic">𝒗</mi><mtext mathvariant="normal">KO</mtext></msub><mo>⋅</mo><msub><mi mathvariant="bold-italic">𝒗</mi><mtext mathvariant="normal">dev</mtext></msub></mrow><annotation encoding="application/x-tex">\mathrm{PS}=\mathbf v_{\text{KO}}\cdot\mathbf v_{\text{dev}}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="bold-italic">𝒗</mi><mtext mathvariant="normal">KO</mtext></msub><annotation encoding="application/x-tex">\mathbf v_{\text{KO}}</annotation></semantics></math>
+是敲除模拟得到的细胞移动向量场，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="bold-italic">𝒗</mi><mtext mathvariant="normal">dev</mtext></msub><annotation encoding="application/x-tex">\mathbf v_{\text{dev}}</annotation></semantics></math>
+是由拟时序梯度得到的分化方向向量场。系统筛选时按负 PS
+之和给转录因子排序，以随机化 GRN 得到的零分布第 99 百分位为阈值。</p>
+</div>
+<p>各步骤的假设与适用范围见<a
+href="gene-network-inference.perturbation-simulation.html">单细胞 GRN
+与扰动模拟</a>。</p>
+<h2 id="主要发现">主要发现</h2>
+<ol type="1">
+<li><strong>网络推断的基准比较</strong>：以 ChIP-Atlas 中 80
+个转录因子、1298 套 ChIP-seq 数据作为真值，按 AUROC，CellOracle 与
+SCENIC 优于 WGCNA、DCOL 和 GENIE3；使用 scATAC 基础 GRN 优于启动子基础
+GRN，基序打乱后的基础 GRN 表现下降；每簇只有 25 个或 10 个细胞时 AUROC
+明显降低。</li>
+<li><strong>小鼠造血：重现已知表型</strong>。在 Paul 等的 2730
+个髓系祖细胞上，Spi1（PU.1）与 Gata1
+的敲除模拟重现了已知的谱系偏转；另外 8
+个转录因子（Klf1、Gfi1b、Fli1、Gfi1、Gata2、Lmo2、Runx1、Irf8）的模拟与文献报道的敲除表型一致；对
+90 个转录因子系统筛选，排名前 30 的有 85%
+是已报道的髓系分化调控因子。分析还推广到另一套小鼠造血数据（44,082
+个细胞）和一套人类造血数据（5610 个细胞）。模拟没有检出已报道的 Spi1
+敲除后红系祖细胞减少，作者认为可能源于模型不预测的细胞增殖变化。</li>
+<li><strong>斑马鱼：预测并实验验证新表型</strong>。在 38,731
+个细胞的胚胎发育图谱上对 232 个“活跃”转录因子逐一模拟敲除，预测 noto
+缺失会增强脊索前板分化。对受精后 10 小时的 noto
+突变体（flh<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mrow><mi>n</mi><mn>1</mn><mi>/</mi><mi>n</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">^{n1/n1}</annotation></semantics></math>）做单细胞测序，脊索细胞减少
+98%，脊索前板细胞增加 38.6%；noto 的 CRISPR 突变胚胎给出同样趋势。</li>
+<li><strong>新的轴中胚层调控因子
+lhx1a</strong>：在四个独立生物学重复、共 45,582 个细胞的 lhx1a CRISPR
+突变胚胎中，早期脊索细胞群扩大
+70.2%（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>1.34</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>35</mn></mrow></msup></mrow><annotation encoding="application/x-tex">P=1.34\times10^{-35}</annotation></semantics></math>），较晚期的脊索与脊索前板细胞群减少，与“lhx1a
+缺失抑制早期轴中胚层继续分化”的预测一致。</li>
+</ol>
+<h2 id="怎样读这篇论文">怎样读这篇论文</h2>
+<p>先读方法总览图，弄清各步骤的输入与输出；再读造血部分，它是方法的“阳性对照”；然后读斑马鱼部分，区分哪些是预测、哪些是实验（突变体与
+CRISPR
+胚胎的单细胞测序）。网络推断的基准比较在扩展数据中，留意真值来源；方法部分的信号传播与转移概率计算值得细读。代码与教程公开在
+GitHub。</p>
+<h2 id="局限与后续工作">局限与后续工作</h2>
+<ul>
+<li><strong>只能在已有状态之间移动</strong>：模拟向量只在输入数据已有的轨迹空间中展示，数据中不存在的细胞状态无法分析。</li>
+<li><strong>依赖基序与表达</strong>：基序未知或表达过于稀疏的转录因子无法模拟。</li>
+<li><strong>线性与局部</strong>：簇内线性回归不能表示协同、阈值与开关，只传播有限几步；模拟给出相对方向而非表达量的绝对变化，不预测增殖与死亡（造血中漏检的红系祖细胞减少即是一例）。</li>
+<li><strong>得分的简化</strong>：作者指出，单一的负 PS
+不能概括整个向量场，可能过度简化转录因子的作用。</li>
+<li><strong>因果性来自假设</strong>：网络系数来自簇内共变，方向来自基序先验；若共变来自未测的共同调控者，模拟会把相关外推成干预效应。湿实验验证集中在斑马鱼，造血体系中是与已知表型的对照。</li>
+<li><strong>基准的局限</strong>：ChIP-seq
+测的是结合而非调控，作为真值并不完整（见<a
+href="gene-network-inference.evaluation.html">推断结果的评估</a>）。</li>
+<li><strong>后续方向</strong>：用大规模 Perturb-seq
+数据系统检验这类模拟，见<a
+href="gene-network-inference.frontiers.html">研究前沿</a>。</li>
+</ul>
+<h2 id="关联知识">关联知识</h2>
+<ul>
+<li><a href="gene-network-inference.perturbation-simulation.html">单细胞
+GRN 与扰动模拟</a>：逐步讲解 CellOracle 的流程，以及“关联 → 方向 →
+因果”的数据阶梯。</li>
+<li><a
+href="gene-network-inference.prior-knowledge.html">先验知识整合</a>：基础
+GRN 属于以染色质可及性与基序为来源的先验。</li>
+<li><a
+href="gene-network-inference.regulatory-dynamics.html">调控动力学模型</a>：线性传播与
+Hill 函数、拨动开关等非线性模型的对比。</li>
+<li><a
+href="controllability.nonlinear-control.html">非线性网络的控制</a>：从“改变哪些节点能把系统推向目标吸引子”的角度看转录因子扰动。</li>
+</ul>
+<h2 id="延伸思考">延伸思考</h2>
+<ol type="1">
+<li>如果转录因子 T 与基因 G 的共表达来自共同上游调控者 U，而 G
+启动子上恰好有 T 的基序，CellOracle 会预测敲除 T 后 G
+怎样变化？怎样设计实验检验？</li>
+<li>作者默认只传播 3
+轮。传播轮数太少或太多各会带来什么问题？与线性动力系统的稳定性有什么关系？</li>
+<li>如果要把 CellOracle
+用于肿瘤细胞状态（例如上皮–间质转化），你认为最大的障碍是什么？需要哪些数据来验证预测？</li>
+</ol>
+</section><nav class="pager"><a href="paper-liu2022_internetaddiction.html">← 青少年早、中、晚期问题性网络使用的核心症状与症状关系：网络分析</a><a href="paper-zhang2016_inputgraph.html">输入图：控制复杂网络的隐藏几何结构 →</a></nav></div><aside class="toc" data-auto aria-label="本页目录"><b>本页目录</b></aside></div></main></div><div class="nav-scrim" hidden></div><footer class="site"><div><b>生物医学网络科学</b><span>Biomedical Network Science</span><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="about.html">关于本站</a></div></footer><script src="assets/js/site.js?v=f9da7610"></script></body></html>

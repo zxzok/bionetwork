@@ -1,0 +1,121 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>双伽马 HRF 与刺激卷积——组块设计和事件相关设计的预测响应 · 生物医学网络科学</title><meta name="description" content="fMRI 数据与脑网络分析实践 · 代码示例：双伽马 HRF 与刺激卷积——组块设计和事件相关设计的预测响应"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Serif+SC:wght@600;700&display=swap"><link rel="stylesheet" href="assets/css/site.css?v=27b56190"><script>try{var t=localStorage.getItem("bcna:theme");if(t)document.documentElement.setAttribute("data-theme",JSON.parse(t))}catch(e){}</script></head><body class="dom-brain"><header class="topbar"><div class="topbar-inner"><button class="menu-btn" type="button" aria-label="打开知识目录" aria-expanded="false">☰ 目录</button><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" opacity=".55"><line x1="6" y1="7" x2="18" y2="5"/><line x1="6" y1="7" x2="13" y2="19"/><line x1="18" y1="5" x2="13" y2="19"/><line x1="18" y1="5" x2="22" y2="15"/><line x1="13" y1="19" x2="22" y2="15"/></g><circle cx="6" cy="7" r="3" fill="#3047c2"/><circle cx="18" cy="5" r="2.4" fill="#3047c2"/><circle cx="13" cy="19" r="4" fill="#d9661f"/><circle cx="22" cy="15" r="2.2" fill="#3047c2"/></svg><span>生物医学网络科学<small>Biomedical Network Science</small></span></a><nav class="topnav" aria-label="主导航"><a href="index.html">首页</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html" aria-current="page">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a></nav><form class="top-search" action="search.html" role="search"><input type="search" name="q" placeholder="搜索概念、算法、论文…" aria-label="站内搜索"></form><button class="theme-btn" type="button" aria-label="切换深浅色">◐</button></div></header><div class="shell"><nav class="rail tree" aria-label="知识体系"><details class="dom-theory"><summary>网络基础理论</summary><ol><li><a href="d-theory.html">领域概览</a></li><li><a href="network-basics.html" data-lec="L01">复杂系统与网络的数学表示</a></li><li><a href="network-metrics.html" data-lec="L02">网络结构指标与随机图</a></li><li><a href="network-models.html" data-lec="L03">小世界与无标度网络模型</a></li><li><a href="community-structure.html" data-lec="L04">社团结构与社区发现</a></li><li><a href="degree-correlations.html">度相关性与网络结构的高阶统计</a></li><li><a href="network-construction.html">网络构建与统计验证</a></li></ol></details><details class="dom-dynamics"><summary>网络动力学与控制</summary><ol><li><a href="d-dynamics.html">领域概览</a></li><li><a href="spreading.html" data-lec="L05">网络上的传播与免疫</a></li><li><a href="synchronization.html" data-lec="L06">同步与协同动力学</a></li><li><a href="robustness.html">网络鲁棒性、渗流与级联失效</a></li><li><a href="controllability.html" data-lec="L07">网络可控性与稳定性</a></li></ol></details><details class="dom-brain" open><summary>脑网络与连接组</summary><ol><li><a href="d-brain.html">领域概览</a></li><li><a href="brain-connectome.html" data-lec="L09">脑连接组：结构与功能连接</a></li><li><a href="dynamic-brain-networks.html" data-lec="L10">动态功能连接与多层脑网络</a></li><li><a href="fmri-data-practice.html" data-lec="L17">fMRI 数据与脑网络分析实践</a><ol class="sub"><li><a href="fmri-data-practice.bold-signal.html"><span class="n">01</span>BOLD 信号与神经血管耦合</a></li><li><a href="fmri-data-practice.hrf-design.html"><span class="n">02</span>血流动力学响应与实验设计</a></li><li><a href="fmri-data-practice.glm.html"><span class="n">03</span>一般线性模型与组水平推断</a></li><li><a href="fmri-data-practice.task-rest-naturalistic.html"><span class="n">04</span>任务态、静息态与自然观影</a></li><li><a href="fmri-data-practice.preprocessing-pipeline.html"><span class="n">05</span>预处理流程</a></li><li><a href="fmri-data-practice.motion-denoising.html"><span class="n">06</span>头动与去噪</a></li><li><a href="fmri-data-practice.data-formats.html"><span class="n">07</span>数据格式：DICOM、NIfTI 与 BIDS</a></li><li><a href="fmri-data-practice.tool-ecosystem.html"><span class="n">08</span>分析工具生态</a></li><li><a href="fmri-data-practice.nilearn-pipeline.html"><span class="n">09</span>从 4D 影像到连接矩阵</a></li><li><a href="fmri-data-practice.group-inference-pitfalls.html"><span class="n">10</span>组间比较与预测建模的统计陷阱</a></li><li><a href="fmri-data-practice.open-data.html"><span class="n">11</span>公开数据资源与使用规范</a></li><li><a href="fmri-data-practice.methods-reporting.html"><span class="n">12</span>方法部分怎么写</a></li><li><a href="fmri-data-practice.derivations.html"><span class="n">13</span>数学推导与算法</a></li><li><a href="fmri-data-practice.frontiers.html"><span class="n">14</span>研究前沿与开放问题</a></li><li><a href="fmri-data-practice.biomedical.html"><span class="n">15</span>生物医学应用</a></li><li><a href="fmri-data-practice.limitations.html"><span class="n">16</span>适用范围与常见误用</a></li></ol></li></ol></details><details class="dom-symptom"><summary>症状网络与网络精神病学</summary><ol><li><a href="d-symptom.html">领域概览</a></li><li><a href="symptom-networks.html" data-lec="L11">症状网络与网络精神病学</a></li></ol></details><details class="dom-molecular"><summary>分子网络与基因调控</summary><ol><li><a href="d-molecular.html">领域概览</a></li><li><a href="molecular-networks.html" data-lec="L12">生物分子网络与拓扑特征</a></li><li><a href="gene-network-inference.html" data-lec="L13">基因调控网络推断与共表达分析</a></li></ol></details><details class="dom-medicine"><summary>网络医学与药物网络</summary><ol><li><a href="d-medicine.html">领域概览</a></li><li><a href="network-medicine.html" data-lec="L14">疾病模块、网络邻近度与药物重定位</a></li></ol></details><details class="dom-methods"><summary>计算方法与研究规范</summary><ol><li><a href="d-methods.html">领域概览</a></li><li><a href="analysis-workflow.html" data-lec="L08">网络分析流程与 NetworkX 实践</a></li><li><a href="reproducible-research.html" data-lec="L15">研究问题、可复现分析与敏感性分析</a></li><li><a href="reporting-frontiers.html" data-lec="L16">结果呈现与研究前沿</a></li></ol></details><div class="tree-links"><a href="index.html">首页</a><a href="lab.html">可视化实验室</a><a href="code.html">计算方法与代码库</a><a href="papers.html">文献知识库</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="search.html">站内搜索</a><a href="about.html">关于本站</a></div></nav><main id="main"><header class="doc-head"><nav class="crumb"><a href="code.html">代码库</a> <span class="sep">/</span> <a href="code.html#brain">脑网络与连接组</a> <span class="sep">/</span> <a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a></nav><div class="eyebrow" style="margin-top:14px"><b>Example</b><span>01 / 08</span></div><h1>双伽马 HRF 与刺激卷积——组块设计和事件相关设计的预测响应</h1><dl class="doc-meta"><div><dt>所属专题</dt><dd><a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a></dd></div><div><dt>下载</dt><dd><a href="notebooks/fmri-data-practice.ipynb" download>Notebook</a> · <a href="notebooks/fmri-data-practice.py" download>.py</a></dd></div><div><dt>浏览器</dt><dd><a class="lite-link" href="lite/notebooks/index.html?path=examples/fmri-data-practice.ipynb" target="_blank" rel="noopener">在 JupyterLite 中打开 ↗</a></dd></div></dl></header><section class="block prose"><p>用 SPM 的典型 HRF：h(t) = Gamma(t; 6, 1) - Gamma(t; 16, 1) / 6，先在
+0.1 s 的细网格上与刺激序列卷积， 再每隔一个 TR
+取样，得到设计矩阵里的一列。 输出解读：HRF 约 5 s 达峰、约 15.7 s
+下冲最低；组块设计的预测响应是平滑、滞后的“方波”，
+间隔很近的事件响应会线性叠加。两个事件相隔 4 s
+时，叠加后的峰值远高于单个事件。</p>
+</section><section class="block"><h2><span class="tag">Output</span>输出图</h2><div class="ex-figs"><img src="gallery/fmri-data-practice-0-0.png" alt="双伽马 HRF 与刺激卷积——组块设计和事件相关设计的预测响应：输出图 1" loading="lazy"></div></section><section class="block"><h2><span class="tag">Output</span>文字输出</h2><pre class="ex-out">HRF 峰值时间 5.0 s，下冲最低点 15.7 s，下冲/峰值 = 0.089
+设计矩阵中这两列的长度： 168 168 （= 时间点数）
+单个事件峰值 0.2087，两个事件（相隔 4 s）峰值 0.2941，比值 1.41</pre></section><section class="block prose"><h2><span class="tag">Code</span>代码</h2><div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># 用 SPM 的典型 HRF：h(t) = Gamma(t; 6, 1) - Gamma(t; 16, 1) / 6，先在 0.1 s 的细网格上与刺激序列卷积，</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co"># 再每隔一个 TR 取样，得到设计矩阵里的一列。</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co"># 输出解读：HRF 约 5 s 达峰、约 15.7 s 下冲最低；组块设计的预测响应是平滑、滞后的“方波”，</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co"># 间隔很近的事件响应会线性叠加。两个事件相隔 4 s 时，叠加后的峰值远高于单个事件。</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.stats <span class="im">import</span> gamma</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>dt <span class="op">=</span> <span class="fl">0.1</span>                                   <span class="co"># 细网格步长（s）</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>t_h <span class="op">=</span> np.arange(<span class="dv">0</span>, <span class="dv">32</span>, dt)</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>hrf <span class="op">=</span> gamma.pdf(t_h, <span class="dv">6</span>) <span class="op">-</span> gamma.pdf(t_h, <span class="dv">16</span>) <span class="op">/</span> <span class="dv">6</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>hrf <span class="op">/=</span> hrf.<span class="bu">sum</span>()                           <span class="co"># 归一化：单位面积，卷积后组块平台约为 1</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>i_peak, i_min <span class="op">=</span> hrf.argmax(), hrf.argmin()</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f&quot;HRF 峰值时间 </span><span class="sc">{</span>t_h[i_peak]<span class="sc">:.1f}</span><span class="ss"> s，下冲最低点 </span><span class="sc">{</span>t_h[i_min]<span class="sc">:.1f}</span><span class="ss"> s，&quot;</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>      <span class="ss">f&quot;下冲/峰值 = </span><span class="sc">{</span><span class="op">-</span>hrf[i_min] <span class="op">/</span> hrf[i_peak]<span class="sc">:.3f}</span><span class="ss">&quot;</span>)</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>T, TR <span class="op">=</span> <span class="dv">168</span>, <span class="fl">2.0</span></span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> np.arange(<span class="dv">0</span>, T <span class="op">*</span> TR, dt)</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>step <span class="op">=</span> <span class="bu">int</span>(<span class="bu">round</span>(TR <span class="op">/</span> dt))</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>block <span class="op">=</span> ((t <span class="op">%</span> <span class="dv">60</span>) <span class="op">&gt;=</span> <span class="dv">30</span>).astype(<span class="bu">float</span>)     <span class="co"># 30 s 休息、30 s 任务交替</span></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>rng <span class="op">=</span> np.random.default_rng(<span class="dv">1</span>)</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>onsets <span class="op">=</span> np.cumsum(rng.uniform(<span class="dv">4</span>, <span class="dv">12</span>, <span class="dv">40</span>))  <span class="co"># 事件相关：间隔 4–12 s 的 1 s 短刺激</span></span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>onsets <span class="op">=</span> onsets[onsets <span class="op">&lt;</span> T <span class="op">*</span> TR <span class="op">-</span> <span class="dv">20</span>]</span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>events <span class="op">=</span> np.zeros_like(t)</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> o <span class="kw">in</span> onsets:</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>    events[(t <span class="op">&gt;=</span> o) <span class="op">&amp;</span> (t <span class="op">&lt;</span> o <span class="op">+</span> <span class="dv">1</span>)] <span class="op">=</span> <span class="fl">1.0</span></span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>x_block <span class="op">=</span> np.convolve(block, hrf)[:<span class="bu">len</span>(t)]</span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>x_event <span class="op">=</span> np.convolve(events, hrf)[:<span class="bu">len</span>(t)]</span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>frame_times <span class="op">=</span> t[::step]</span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;设计矩阵中这两列的长度：&quot;</span>, <span class="bu">len</span>(x_block[::step]), <span class="bu">len</span>(x_event[::step]), <span class="st">&quot;（= 时间点数）&quot;</span>)</span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a><span class="co"># 线性叠加：相隔 4 s 的两个事件</span></span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a>one <span class="op">=</span> np.zeros_like(t)<span class="op">;</span> one[(t <span class="op">&gt;=</span> <span class="dv">20</span>) <span class="op">&amp;</span> (t <span class="op">&lt;</span> <span class="dv">21</span>)] <span class="op">=</span> <span class="dv">1</span></span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a>two <span class="op">=</span> one.copy()<span class="op">;</span> two[(t <span class="op">&gt;=</span> <span class="dv">24</span>) <span class="op">&amp;</span> (t <span class="op">&lt;</span> <span class="dv">25</span>)] <span class="op">=</span> <span class="dv">1</span></span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a>r1, r2 <span class="op">=</span> np.convolve(one, hrf)[:<span class="bu">len</span>(t)], np.convolve(two, hrf)[:<span class="bu">len</span>(t)]</span>
+<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f&quot;单个事件峰值 </span><span class="sc">{</span>r1<span class="sc">.</span><span class="bu">max</span>()<span class="sc">:.4f}</span><span class="ss">，两个事件（相隔 4 s）峰值 </span><span class="sc">{</span>r2<span class="sc">.</span><span class="bu">max</span>()<span class="sc">:.4f}</span><span class="ss">，&quot;</span></span>
+<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a>      <span class="ss">f&quot;比值 </span><span class="sc">{</span>r2<span class="sc">.</span><span class="bu">max</span>() <span class="op">/</span> r1<span class="sc">.</span><span class="bu">max</span>()<span class="sc">:.2f}</span><span class="ss">&quot;</span>)</span>
+<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(<span class="dv">3</span>, <span class="dv">1</span>, figsize<span class="op">=</span>(<span class="dv">8</span>, <span class="dv">7</span>))</span>
+<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">0</span>].plot(t_h, hrf, color<span class="op">=</span><span class="st">&quot;k&quot;</span>)</span>
+<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">0</span>].axhline(<span class="dv">0</span>, color<span class="op">=</span><span class="st">&quot;gray&quot;</span>, lw<span class="op">=</span><span class="fl">0.5</span>)</span>
+<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">0</span>].set_title(<span class="st">&quot;Canonical double-gamma HRF (SPM parameters)&quot;</span>)</span>
+<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">0</span>].set_xlabel(<span class="st">&quot;time (s)&quot;</span>)</span>
+<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">1</span>].fill_between(t, <span class="dv">0</span>, block <span class="op">*</span> x_block.<span class="bu">max</span>(), color<span class="op">=</span><span class="st">&quot;0.85&quot;</span>, label<span class="op">=</span><span class="st">&quot;block on&quot;</span>)</span>
+<span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">1</span>].plot(t, x_block, color<span class="op">=</span><span class="st">&quot;C0&quot;</span>, label<span class="op">=</span><span class="st">&quot;predicted BOLD&quot;</span>)</span>
+<span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">1</span>].plot(frame_times, x_block[::step], <span class="st">&quot;.&quot;</span>, color<span class="op">=</span><span class="st">&quot;C3&quot;</span>, ms<span class="op">=</span><span class="dv">3</span>, label<span class="op">=</span><span class="st">&quot;sampled every TR&quot;</span>)</span>
+<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">1</span>].set_title(<span class="st">&quot;Block design convolved with the HRF&quot;</span>)</span>
+<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">1</span>].legend(loc<span class="op">=</span><span class="st">&quot;upper right&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">2</span>].vlines(onsets, <span class="dv">0</span>, x_event.<span class="bu">max</span>(), color<span class="op">=</span><span class="st">&quot;0.7&quot;</span>, lw<span class="op">=</span><span class="fl">0.8</span>)</span>
+<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">2</span>].plot(t, x_event, color<span class="op">=</span><span class="st">&quot;C2&quot;</span>)</span>
+<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">2</span>].set_title(<span class="st">&quot;Event-related design: responses overlap and add up&quot;</span>)</span>
+<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">2</span>].set_xlabel(<span class="st">&quot;time (s)&quot;</span>)</span>
+<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb1-56"><a href="#cb1-56" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div>
+</section><section class="block"><h2><span class="tag">Run</span>在浏览器中运行</h2><p class="small">首次加载 Python 环境约需 20–40 秒；可以修改参数后重新运行。</p><div class="cell"><div class="cell-head"><h3>双伽马 HRF 与刺激卷积——组块设计和事件相关设计的预测响应</h3><div><button class="btn run" type="button">运行</button> <button class="btn ghost reset" type="button">还原</button> <button class="btn ghost copy" type="button">复制</button></div></div><textarea id="fmri-data-practice-cell0" rows="30" spellcheck="false" aria-label="双伽马 HRF 与刺激卷积——组块设计和事件相关设计的预测响应 代码"># 用 SPM 的典型 HRF：h(t) = Gamma(t; 6, 1) - Gamma(t; 16, 1) / 6，先在 0.1 s 的细网格上与刺激序列卷积，
+# 再每隔一个 TR 取样，得到设计矩阵里的一列。
+# 输出解读：HRF 约 5 s 达峰、约 15.7 s 下冲最低；组块设计的预测响应是平滑、滞后的“方波”，
+# 间隔很近的事件响应会线性叠加。两个事件相隔 4 s 时，叠加后的峰值远高于单个事件。
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy.stats import gamma
+
+dt = 0.1                                   # 细网格步长（s）
+t_h = np.arange(0, 32, dt)
+hrf = gamma.pdf(t_h, 6) - gamma.pdf(t_h, 16) / 6
+hrf /= hrf.sum()                           # 归一化：单位面积，卷积后组块平台约为 1
+
+i_peak, i_min = hrf.argmax(), hrf.argmin()
+print(f&quot;HRF 峰值时间 {t_h[i_peak]:.1f} s，下冲最低点 {t_h[i_min]:.1f} s，&quot;
+      f&quot;下冲/峰值 = {-hrf[i_min] / hrf[i_peak]:.3f}&quot;)
+
+T, TR = 168, 2.0
+t = np.arange(0, T * TR, dt)
+step = int(round(TR / dt))
+block = ((t % 60) &gt;= 30).astype(float)     # 30 s 休息、30 s 任务交替
+rng = np.random.default_rng(1)
+onsets = np.cumsum(rng.uniform(4, 12, 40))  # 事件相关：间隔 4–12 s 的 1 s 短刺激
+onsets = onsets[onsets &lt; T * TR - 20]
+events = np.zeros_like(t)
+for o in onsets:
+    events[(t &gt;= o) &amp; (t &lt; o + 1)] = 1.0
+
+x_block = np.convolve(block, hrf)[:len(t)]
+x_event = np.convolve(events, hrf)[:len(t)]
+frame_times = t[::step]
+print(&quot;设计矩阵中这两列的长度：&quot;, len(x_block[::step]), len(x_event[::step]), &quot;（= 时间点数）&quot;)
+
+# 线性叠加：相隔 4 s 的两个事件
+one = np.zeros_like(t); one[(t &gt;= 20) &amp; (t &lt; 21)] = 1
+two = one.copy(); two[(t &gt;= 24) &amp; (t &lt; 25)] = 1
+r1, r2 = np.convolve(one, hrf)[:len(t)], np.convolve(two, hrf)[:len(t)]
+print(f&quot;单个事件峰值 {r1.max():.4f}，两个事件（相隔 4 s）峰值 {r2.max():.4f}，&quot;
+      f&quot;比值 {r2.max() / r1.max():.2f}&quot;)
+
+fig, ax = plt.subplots(3, 1, figsize=(8, 7))
+ax[0].plot(t_h, hrf, color=&quot;k&quot;)
+ax[0].axhline(0, color=&quot;gray&quot;, lw=0.5)
+ax[0].set_title(&quot;Canonical double-gamma HRF (SPM parameters)&quot;)
+ax[0].set_xlabel(&quot;time (s)&quot;)
+ax[1].fill_between(t, 0, block * x_block.max(), color=&quot;0.85&quot;, label=&quot;block on&quot;)
+ax[1].plot(t, x_block, color=&quot;C0&quot;, label=&quot;predicted BOLD&quot;)
+ax[1].plot(frame_times, x_block[::step], &quot;.&quot;, color=&quot;C3&quot;, ms=3, label=&quot;sampled every TR&quot;)
+ax[1].set_title(&quot;Block design convolved with the HRF&quot;)
+ax[1].legend(loc=&quot;upper right&quot;, fontsize=8)
+ax[2].vlines(onsets, 0, x_event.max(), color=&quot;0.7&quot;, lw=0.8)
+ax[2].plot(t, x_event, color=&quot;C2&quot;)
+ax[2].set_title(&quot;Event-related design: responses overlap and add up&quot;)
+ax[2].set_xlabel(&quot;time (s)&quot;)
+fig.tight_layout()
+plt.show()</textarea><div class="out" aria-live="polite"></div></div></section><nav class="pager"><a href="code.html#brain"><small>代码库</small>fMRI 数据与脑网络分析实践</a><a href="ex-fmri-data-practice-1.html"><small>下一个示例</small>GLM 的最小二乘估计、对比 t 值，以及忽略自相关的代价</a></nav></main></div><div class="nav-scrim" hidden></div><footer class="site"><div><b>生物医学网络科学</b><span>Biomedical Network Science</span><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="about.html">关于本站</a></div></footer><script src="assets/js/site.js?v=f9da7610"></script></body></html>

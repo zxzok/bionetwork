@@ -1,0 +1,406 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>头动与去噪 · fMRI 数据与脑网络分析实践 · 生物医学网络科学</title><meta name="description" content="fMRI 数据与脑网络分析实践 · 头动与去噪"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Serif+SC:wght@600;700&display=swap"><link rel="stylesheet" href="assets/css/site.css?v=27b56190"><script>try{var t=localStorage.getItem("bcna:theme");if(t)document.documentElement.setAttribute("data-theme",JSON.parse(t))}catch(e){}</script></head><body class="dom-brain"><header class="topbar"><div class="topbar-inner"><button class="menu-btn" type="button" aria-label="打开知识目录" aria-expanded="false">☰ 目录</button><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" opacity=".55"><line x1="6" y1="7" x2="18" y2="5"/><line x1="6" y1="7" x2="13" y2="19"/><line x1="18" y1="5" x2="13" y2="19"/><line x1="18" y1="5" x2="22" y2="15"/><line x1="13" y1="19" x2="22" y2="15"/></g><circle cx="6" cy="7" r="3" fill="#3047c2"/><circle cx="18" cy="5" r="2.4" fill="#3047c2"/><circle cx="13" cy="19" r="4" fill="#d9661f"/><circle cx="22" cy="15" r="2.2" fill="#3047c2"/></svg><span>生物医学网络科学<small>Biomedical Network Science</small></span></a><nav class="topnav" aria-label="主导航"><a href="index.html">首页</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html" aria-current="page">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a></nav><form class="top-search" action="search.html" role="search"><input type="search" name="q" placeholder="搜索概念、算法、论文…" aria-label="站内搜索"></form><button class="theme-btn" type="button" aria-label="切换深浅色">◐</button></div></header><div class="shell"><nav class="rail tree" aria-label="知识体系"><details class="dom-theory"><summary>网络基础理论</summary><ol><li><a href="d-theory.html">领域概览</a></li><li><a href="network-basics.html" data-lec="L01">复杂系统与网络的数学表示</a></li><li><a href="network-metrics.html" data-lec="L02">网络结构指标与随机图</a></li><li><a href="network-models.html" data-lec="L03">小世界与无标度网络模型</a></li><li><a href="community-structure.html" data-lec="L04">社团结构与社区发现</a></li><li><a href="degree-correlations.html">度相关性与网络结构的高阶统计</a></li><li><a href="network-construction.html">网络构建与统计验证</a></li></ol></details><details class="dom-dynamics"><summary>网络动力学与控制</summary><ol><li><a href="d-dynamics.html">领域概览</a></li><li><a href="spreading.html" data-lec="L05">网络上的传播与免疫</a></li><li><a href="synchronization.html" data-lec="L06">同步与协同动力学</a></li><li><a href="robustness.html">网络鲁棒性、渗流与级联失效</a></li><li><a href="controllability.html" data-lec="L07">网络可控性与稳定性</a></li></ol></details><details class="dom-brain" open><summary>脑网络与连接组</summary><ol><li><a href="d-brain.html">领域概览</a></li><li><a href="brain-connectome.html" data-lec="L09">脑连接组：结构与功能连接</a></li><li><a href="dynamic-brain-networks.html" data-lec="L10">动态功能连接与多层脑网络</a></li><li><a href="fmri-data-practice.html" data-lec="L17">fMRI 数据与脑网络分析实践</a><ol class="sub"><li><a href="fmri-data-practice.bold-signal.html"><span class="n">01</span>BOLD 信号与神经血管耦合</a></li><li><a href="fmri-data-practice.hrf-design.html"><span class="n">02</span>血流动力学响应与实验设计</a></li><li><a href="fmri-data-practice.glm.html"><span class="n">03</span>一般线性模型与组水平推断</a></li><li><a href="fmri-data-practice.task-rest-naturalistic.html"><span class="n">04</span>任务态、静息态与自然观影</a></li><li><a href="fmri-data-practice.preprocessing-pipeline.html"><span class="n">05</span>预处理流程</a></li><li><a href="fmri-data-practice.motion-denoising.html" aria-current="page"><span class="n">06</span>头动与去噪</a></li><li><a href="fmri-data-practice.data-formats.html"><span class="n">07</span>数据格式：DICOM、NIfTI 与 BIDS</a></li><li><a href="fmri-data-practice.tool-ecosystem.html"><span class="n">08</span>分析工具生态</a></li><li><a href="fmri-data-practice.nilearn-pipeline.html"><span class="n">09</span>从 4D 影像到连接矩阵</a></li><li><a href="fmri-data-practice.group-inference-pitfalls.html"><span class="n">10</span>组间比较与预测建模的统计陷阱</a></li><li><a href="fmri-data-practice.open-data.html"><span class="n">11</span>公开数据资源与使用规范</a></li><li><a href="fmri-data-practice.methods-reporting.html"><span class="n">12</span>方法部分怎么写</a></li><li><a href="fmri-data-practice.derivations.html"><span class="n">13</span>数学推导与算法</a></li><li><a href="fmri-data-practice.frontiers.html"><span class="n">14</span>研究前沿与开放问题</a></li><li><a href="fmri-data-practice.biomedical.html"><span class="n">15</span>生物医学应用</a></li><li><a href="fmri-data-practice.limitations.html"><span class="n">16</span>适用范围与常见误用</a></li></ol></li></ol></details><details class="dom-symptom"><summary>症状网络与网络精神病学</summary><ol><li><a href="d-symptom.html">领域概览</a></li><li><a href="symptom-networks.html" data-lec="L11">症状网络与网络精神病学</a></li></ol></details><details class="dom-molecular"><summary>分子网络与基因调控</summary><ol><li><a href="d-molecular.html">领域概览</a></li><li><a href="molecular-networks.html" data-lec="L12">生物分子网络与拓扑特征</a></li><li><a href="gene-network-inference.html" data-lec="L13">基因调控网络推断与共表达分析</a></li></ol></details><details class="dom-medicine"><summary>网络医学与药物网络</summary><ol><li><a href="d-medicine.html">领域概览</a></li><li><a href="network-medicine.html" data-lec="L14">疾病模块、网络邻近度与药物重定位</a></li></ol></details><details class="dom-methods"><summary>计算方法与研究规范</summary><ol><li><a href="d-methods.html">领域概览</a></li><li><a href="analysis-workflow.html" data-lec="L08">网络分析流程与 NetworkX 实践</a></li><li><a href="reproducible-research.html" data-lec="L15">研究问题、可复现分析与敏感性分析</a></li><li><a href="reporting-frontiers.html" data-lec="L16">结果呈现与研究前沿</a></li></ol></details><div class="tree-links"><a href="index.html">首页</a><a href="lab.html">可视化实验室</a><a href="code.html">计算方法与代码库</a><a href="papers.html">文献知识库</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="search.html">站内搜索</a><a href="about.html">关于本站</a></div></nav><main id="main"><div class="lec-grid"><article style="min-width:0"><header class="doc-head"><nav class="crumb"><a href="d-brain.html">脑网络与连接组</a> <span class="sep">/</span> <a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a></nav><div class="eyebrow" style="margin-top:14px"><b>fMRI 数据与脑网络分析实践</b><span>06 / 16</span></div><h1>头动与去噪</h1><dl class="doc-meta"><div><dt>所属专题</dt><dd><a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a></dd></div><div><dt>阅读</dt><dd>约 11 分钟</dd></div></dl></header><section class="block prose" id="notes"><p>头动是功能连接研究中最难缠的混杂因素。Power 等（2012,
+<em>NeuroImage</em>）发现，即使做过刚体配准并回归了头动参数，头动仍会在全脑造成系统性的伪相关：许多<strong>长距离相关被削弱、短距离相关被增强</strong>。Van
+Dijk 等（2012, <em>NeuroImage</em>）在 1000
+名青年成人中观察到，头动越大，默认网络和额顶控制网络内部的连接越弱，而局部连接和左右运动区之间的连接越强。由于儿童、老人和患者通常动得更多，头动很容易被误读为发育或疾病效应：Satterthwaite
+等（2012, <em>NeuroImage</em>）在 456
+名儿童青少年中发现年龄与头动高度相关，在年龄与头动无关的子样本中，头动对所检查的每一类连接指标都有明显影响。</p>
+<h3 id="两个逐帧质量指标">两个逐帧质量指标</h3>
+<div class="callout-def">
+<p><strong>帧位移</strong>（framewise displacement, FD；Power 等,
+2012）：相邻两帧之间 6 个刚体参数变化量的绝对值之和，</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">F</mi><mi mathvariant="normal">D</mi></mrow><mi>t</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><msub><mi>d</mi><mrow><mi>x</mi><mo>,</mo><mi>t</mi></mrow></msub><mo stretchy="false" form="prefix">|</mo><mi>+</mi><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><msub><mi>d</mi><mrow><mi>y</mi><mo>,</mo><mi>t</mi></mrow></msub><mo stretchy="false" form="prefix">|</mo><mi>+</mi><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><msub><mi>d</mi><mrow><mi>z</mi><mo>,</mo><mi>t</mi></mrow></msub><mo stretchy="false" form="prefix">|</mo><mi>+</mi><mi>r</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><msub><mi>α</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">|</mo><mi>+</mi><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><msub><mi>β</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">|</mo><mi>+</mi><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><msub><mi>γ</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">|</mo><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><mi>r</mi><mo>=</mo><mn>50</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">mm</mtext><mo>,</mo></mrow><annotation encoding="application/x-tex">\mathrm{FD}_t=|\Delta d_{x,t}|+|\Delta d_{y,t}|+|\Delta d_{z,t}|+r\,(|\Delta\alpha_t|+|\Delta\beta_t|+|\Delta\gamma_t|),\qquad r=50\ \text{mm},</annotation></semantics></math></p>
+<p>其中转角以弧度计，乘以
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+换算成半径 50 mm 球面上的弧长——50 mm
+大约是大脑皮层到头部中心的平均距离。0.01 rad（约 0.57°）的转动相当于 0.5
+mm 的位移。</p>
+<p><strong>DVARS</strong>：相邻两帧之间全脑体素强度差的均方根，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">V</mi><mi mathvariant="normal">A</mi><mi mathvariant="normal">R</mi><mi mathvariant="normal">S</mi></mrow><mi>t</mi></msub><mo>=</mo><msqrt><mrow><mo stretchy="false" form="prefix">⟨</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>I</mi><mrow><mi>v</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>−</mo><msub><mi>I</mi><mrow><mi>v</mi><mo>,</mo><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><msub><mo stretchy="false" form="postfix">⟩</mo><mi>v</mi></msub></mrow></msqrt></mrow><annotation encoding="application/x-tex">\mathrm{DVARS}_t=\sqrt{\langle (I_{v,t}-I_{v,t-1})^2\rangle_v}</annotation></semantics></math>（D
+指时间导数，VARS
+指体素上的均方根）。它的绝对值依赖数据的整体强度与噪声水平；<strong>标准化
+DVARS</strong>（fMRIPrep 的 <code>std_dvars</code>
+列）除以无伪迹时的期望值，使正常帧约为 1（Afyouni &amp; Nichols, 2018,
+<em>NeuroImage</em> 讨论了 DVARS 的分解与推断）。</p>
+</div>
+<p>在示例数据的 40 名被试上，按上式由
+<code>trans_*</code>、<code>rot_*</code> 列逐帧复算 FD，与 fMRIPrep
+给出的 <code>framewise_displacement</code> 列完全一致（最大差异约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>15</mn></mrow></msup></mrow><annotation encoding="application/x-tex">5\times 10^{-15}</annotation></semantics></math>
+mm）。注意 FD 有不同的定义：FSL 的 MCFLIRT
+输出的相对均方根位移（Jenkinson 等, 2002,
+<em>NeuroImage</em>）是另一种量，数值与 Power 的 FD
+不能互换，阈值也不能照搬。</p>
+<h3 id="去噪策略">去噪策略</h3>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>策略</th>
+<th>回归量</th>
+<th>优点</th>
+<th>局限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6P / 12P</td>
+<td>6 个头动参数（及导数）</td>
+<td>简单</td>
+<td>远远不够（Power 等, 2012；Parkes 等, 2018）</td>
+</tr>
+<tr>
+<td>24P</td>
+<td>6 参数 + 导数 + 平方 + 导数平方（Friston 等, 1996, <em>Magn Reson
+Med</em>）</td>
+<td>吸收部分非线性头动效应</td>
+<td>仍有残余伪迹</td>
+</tr>
+<tr>
+<td>36P</td>
+<td>24P 的思路用于 9 个信号：6 头动 + 白质 + 脑脊液 +
+全局信号（Satterthwaite 等, 2013, <em>NeuroImage</em>）</td>
+<td>残余 QC-FC 低</td>
+<td>含全局信号回归；消耗 36 个自由度</td>
+</tr>
+<tr>
+<td>aCompCor</td>
+<td>白质/脑脊液掩膜内信号的主成分（Behzadi 等, 2007,
+<em>NeuroImage</em>）</td>
+<td>不需要生理记录</td>
+<td>高头动数据中效果有限（Parkes 等, 2018）</td>
+</tr>
+<tr>
+<td>ICA-AROMA</td>
+<td>用 4 个时空特征自动识别头动相关的独立成分（Pruim 等, 2015,
+<em>NeuroImage</em>）</td>
+<td>保留时间自相关结构，自由度损失小</td>
+<td>fMRIPrep 24.0 起不再内置，需另行运行</td>
+</tr>
+<tr>
+<td>剔除坏帧（scrubbing / censoring）</td>
+<td>去掉 FD、DVARS 超阈值的帧</td>
+<td>对突发大头动最有效</td>
+<td>每人保留的帧数不同；破坏时间连续性</td>
+</tr>
+<tr>
+<td>全局信号回归（GSR）</td>
+<td>全脑平均信号</td>
+<td>进一步降低头动、呼吸伪迹</td>
+<td>改变相关分布，引入负相关；是否使用至今无共识（Murphy &amp; Fox,
+2017, <em>NeuroImage</em>）</td>
+</tr>
+</tbody>
+</table></div>
+<p>两项系统比较给出了相互印证的结论。Ciric 等（2017,
+<em>NeuroImage</em>）在 393 名被试中比较了 14 种策略，评价标准包括残余
+QC-FC、QC-FC 的距离依赖、网络可识别性和自由度损失：含 GSR
+的策略使头动与连接的关联最小，却暴露出距离依赖的伪迹；剔除坏帧能减轻距离依赖，但损失更多数据。Parkes
+等（2018, <em>NeuroImage</em>）在四个数据集上比较了 19
+条流程，结论包括：只回归头动参数和白质/脑脊液信号（无论是否扩展）都不足以去除头动伪迹；aCompCor
+可能只适用于低头动数据；剔除坏帧效果好，但<strong>其主要好处来自排除了高头动个体</strong>；GSR
+改善了几乎所有流程，但加重了距离依赖；精神分裂症与对照的组间差异高度依赖于预处理策略。</p>
+<p>nilearn 的 <code>load_confounds_strategy</code>
+把这些策略封装成预设（以 nilearn 0.13–0.14 的源代码为准）：</p>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>预设</th>
+<th>头动</th>
+<th>白质/脑脊液</th>
+<th>其他</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>"simple"</code></td>
+<td>24 个（<code>motion="full"</code>）</td>
+<td>2 个（均值）</td>
+<td>高通余弦基；可加 <code>global_signal</code></td>
+</tr>
+<tr>
+<td><code>"scrubbing"</code></td>
+<td>24 个</td>
+<td>8 个（均值、导数、平方、导数平方）</td>
+<td>剔除 FD &gt; 0.5 mm 或标准化 DVARS &gt; 1.5
+的帧，再剔除剩余片段中短于 5 帧的部分（<code>scrub=5</code>）</td>
+</tr>
+<tr>
+<td><code>"compcor"</code></td>
+<td>24 个</td>
+<td>—</td>
+<td>解剖 CompCor，默认取全部成分（<code>n_compcor="all"</code>）</td>
+</tr>
+<tr>
+<td><code>"ica_aroma"</code></td>
+<td>—</td>
+<td>2 个</td>
+<td>需要 fMRIPrep 的 ICA-AROMA 输出</td>
+</tr>
+</tbody>
+</table></div>
+<p>nilearn 0.13 把 scrubbing 的默认阈值从 FD 0.2 mm、标准化 DVARS 3 改为
+0.5 mm 和
+1.5；它的文档提醒，若某被试超过一半的帧被标为高头动，该策略可能不适合，应调整阈值或排除该被试。Power
+等（2012）原文的做法略有不同：FD &gt; 0.5 mm 或 DVARS &gt; 0.5%ΔBOLD
+的帧被标记，再把每个标记帧的<strong>前 1 帧和后 2
+帧</strong>一并标记，并要求剔除后至少保留 125 帧（约 5
+分钟）。报告时要写清用的是哪一种规则。</p>
+<h3
+id="示例数据头动有多大scrubbing-会删掉多少">示例数据：头动有多大，scrubbing
+会删掉多少</h3>
+<p>在 40
+名被试的示例数据上（完整混杂变量表，<code>reduce_confounds=False</code>）：</p>
+<ul>
+<li>平均 FD：儿童 0.36 mm，成人 0.21 mm（两样本
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+检验
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.15</mn></mrow><annotation encoding="application/x-tex">p=0.15</annotation></semantics></math>，Mann–Whitney
+检验
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.06</mn></mrow><annotation encoding="application/x-tex">p=0.06</annotation></semantics></math>）；个人平均
+FD 从 0.08 mm 到 1.27 mm 不等，5 人超过 0.5 mm。</li>
+<li>标准化 DVARS 每人的中位数在 0.97–1.43 之间（总体中位数
+1.20），因此“&gt; 1.5”这一条单独就平均标记约 1/5 的帧（每人中位数 32.5
+帧）；FD &gt; 0.5 mm 单独标记的帧数中位数为 15.5。</li>
+<li>按 nilearn 的 scrubbing 规则，每人被剔除的帧数中位数为 49.5（共 168
+帧，约 29%），儿童中位数 57、成人 25；最多的一人只剩 18 帧，5
+人（其中儿童 4 人）保留不足一半。</li>
+<li>Wang 等（2024, <em>PLoS Comput
+Biol</em>）在同一个数据集（ds000228）上评估 fMRIPrep + nilearn
+去噪策略时，排除了平均 FD &gt; 0.25 mm 或在 0.2 mm 阈值下超过 80%
+的帧被剔除的被试，并报告排除后儿童组的头动仍高于成人组。按这一标准，这
+40 人中有 22 人会被排除——31 名儿童中 19 人，9 名成人中 3 人。</li>
+</ul>
+<p>最后一点说明了一个常被忽视的问题：<strong>排除标准本身就与组别相关</strong>。在发育或临床研究中，按头动排除被试会改变两组的构成（留下来的儿童是“特别能保持不动”的儿童），这本身就可能引入偏倚。排除标准应在看结果之前确定，并报告每组排除的人数和排除前后的人口学特征。</p>
+<h3 id="怎样检查去噪效果qc-fc-与距离依赖">怎样检查去噪效果：QC-FC
+与距离依赖</h3>
+<div class="callout-def">
+<p><strong>QC-FC</strong>：对每条边，计算被试之间“连接强度（Fisher
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>z</mi><annotation encoding="application/x-tex">z</annotation></semantics></math>）”与“平均
+FD”的相关，通常用控制年龄、性别等变量的偏相关（Ciric 等,
+2017）。理想的去噪结果中，QC-FC 的分布应接近零假设下的分布；还可以看
+QC-FC
+与两脑区之间欧氏距离的相关（<strong>距离依赖</strong>），头动伪迹通常使近距离边的
+QC-FC 更正。</p>
+</div>
+<p>在零假设下，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+名被试、控制一个协变量时，偏相关的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>r</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">|r|</annotation></semantics></math>
+中位数约为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.6745</mn><mi>/</mi><msqrt><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">0.6745/\sqrt{n-2}</annotation></semantics></math>：40
+人时约 0.11，35 人时约 0.12。下面的代码接着<a
+href="fmri-data-practice.nilearn-pipeline.html">从 4D
+影像到连接矩阵</a>的变量运行，对<strong>同一批原始脑区信号</strong>套用
+5 种去噪方案，比较
+QC-FC（控制年龄）及其距离依赖、平均连接、负连接比例，以及以组别为自变量、平均
+FD 为协变量的逐边 GLM 中经 FDR 校正后显著的边数。先用不做任何清洗的
+masker 取一次脑区平均，再用 <code>signal.clean</code>
+尝试各种方案：去趋势、滤波和回归都是对时间序列的线性运算，与空间平均可以交换次序，结果与每次重跑
+masker 一致（示例数据上最大差异约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>14</mn></mrow></msup></mrow><annotation encoding="application/x-tex">7\times10^{-14}</annotation></semantics></math>），但快得多，便于做<a
+href="reproducible-research.multiverse-analysis.html">多元宇宙分析</a>。</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy <span class="im">import</span> stats</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> nilearn <span class="im">import</span> signal</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> nilearn.connectome <span class="im">import</span> sym_matrix_to_vec</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> qc_fc(mats, fd, covar):</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    <span class="co">&quot;&quot;&quot;每条边：跨被试的 Fisher z 连接值与平均 FD 的偏相关（控制截距与协变量）。&quot;&quot;&quot;</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    Z <span class="op">=</span> np.arctanh(sym_matrix_to_vec(mats, discard_diagonal<span class="op">=</span><span class="va">True</span>))</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    C <span class="op">=</span> np.column_stack([np.ones(<span class="bu">len</span>(fd)), covar])</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    resid <span class="op">=</span> <span class="kw">lambda</span> Y: Y <span class="op">-</span> C <span class="op">@</span> np.linalg.lstsq(C, Y, rcond<span class="op">=</span><span class="va">None</span>)[<span class="dv">0</span>]</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    rz, rf <span class="op">=</span> resid(Z), resid(fd[:, <span class="va">None</span>])</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> (rz <span class="op">*</span> rf).<span class="bu">sum</span>(<span class="dv">0</span>) <span class="op">/</span> np.sqrt((rz <span class="op">**</span> <span class="dv">2</span>).<span class="bu">sum</span>(<span class="dv">0</span>) <span class="op">*</span> (rf <span class="op">**</span> <span class="dv">2</span>).<span class="bu">sum</span>(<span class="dv">0</span>))</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> regressors(tsv, gsr<span class="op">=</span><span class="va">False</span>):</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>    <span class="co">&quot;&quot;&quot;24 头动 + 8 白质/脑脊液（gsr=True 时再加 4 个全局信号项，即 36P）。&quot;&quot;&quot;</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> pd.read_csv(tsv, sep<span class="op">=</span><span class="st">&quot;</span><span class="ch">\t</span><span class="st">&quot;</span>)</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>    cols <span class="op">=</span> [<span class="st">&quot;trans_x&quot;</span>, <span class="st">&quot;trans_y&quot;</span>, <span class="st">&quot;trans_z&quot;</span>, <span class="st">&quot;rot_x&quot;</span>, <span class="st">&quot;rot_y&quot;</span>, <span class="st">&quot;rot_z&quot;</span>,</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>            <span class="st">&quot;white_matter&quot;</span>, <span class="st">&quot;csf&quot;</span>] <span class="op">+</span> ([<span class="st">&quot;global_signal&quot;</span>] <span class="cf">if</span> gsr <span class="cf">else</span> [])</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>    base <span class="op">=</span> df[cols]</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>    d <span class="op">=</span> base.diff().bfill()</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> pd.concat([base, d, base <span class="op">**</span> <span class="dv">2</span>, d <span class="op">**</span> <span class="dv">2</span>], axis<span class="op">=</span><span class="dv">1</span>).to_numpy()</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>fd <span class="op">=</span> np.array([pd.read_csv(c, sep<span class="op">=</span><span class="st">&quot;</span><span class="ch">\t</span><span class="st">&quot;</span>)[<span class="st">&quot;framewise_displacement&quot;</span>].mean()</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>               <span class="cf">for</span> c <span class="kw">in</span> conf_files])                         <span class="co"># 每人平均 FD（mm）</span></span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>age <span class="op">=</span> pheno[<span class="st">&quot;Age&quot;</span>].to_numpy(<span class="bu">float</span>)</span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> (pheno[<span class="st">&quot;Child_Adult&quot;</span>] <span class="op">==</span> <span class="st">&quot;child&quot;</span>).to_numpy(<span class="bu">float</span>)</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>dist <span class="op">=</span> sym_matrix_to_vec(np.linalg.norm(coords[:, <span class="va">None</span>] <span class="op">-</span> coords[<span class="va">None</span>], axis<span class="op">=-</span><span class="dv">1</span>),</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>                         discard_diagonal<span class="op">=</span><span class="va">True</span>)              <span class="co"># 脑区间欧氏距离（mm）</span></span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>ok <span class="op">=</span> np.array(n_kept) <span class="op">&gt;=</span> <span class="dv">84</span>                                  <span class="co"># scrubbing 后保留不足一半者剔除</span></span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>raw <span class="op">=</span> [NiftiLabelsMasker(labels_img<span class="op">=</span>atlas.maps, standardize<span class="op">=</span><span class="va">None</span>).fit_transform(f)</span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>       <span class="cf">for</span> f <span class="kw">in</span> func_files]                                  <span class="co"># 只取脑区平均，不做清洗</span></span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>pipelines <span class="op">=</span> {</span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;仅去趋势和滤波&quot;</span>: <span class="kw">lambda</span> i: (<span class="va">None</span>, <span class="va">None</span>),</span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;精简 15 列&quot;</span>:     <span class="kw">lambda</span> i: (pd.read_csv(conf_files[i], sep<span class="op">=</span><span class="st">&quot;</span><span class="ch">\t</span><span class="st">&quot;</span>).to_numpy(), <span class="va">None</span>),</span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;32P&quot;</span>:            <span class="kw">lambda</span> i: (regressors(full_files[i]), <span class="va">None</span>),</span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;32P+scrubbing&quot;</span>:  <span class="kw">lambda</span> i: scrubbing_confounds(full_files[i]),</span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;36P(含GSR)&quot;</span>:     <span class="kw">lambda</span> i: (regressors(full_files[i], gsr<span class="op">=</span><span class="va">True</span>), <span class="va">None</span>),</span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> name, make <span class="kw">in</span> pipelines.items():</span>
+<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a>    ts <span class="op">=</span> []</span>
+<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i, x <span class="kw">in</span> <span class="bu">enumerate</span>(raw):</span>
+<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a>        C, keep <span class="op">=</span> make(i)</span>
+<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a>        ts.append(signal.clean(x, confounds<span class="op">=</span>C, sample_mask<span class="op">=</span>keep, detrend<span class="op">=</span><span class="va">True</span>,</span>
+<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a>                               standardize<span class="op">=</span><span class="st">&quot;zscore_sample&quot;</span>, low_pass<span class="op">=</span><span class="fl">0.08</span>,</span>
+<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a>                               high_pass<span class="op">=</span><span class="fl">0.01</span>, t_r<span class="op">=</span>data.t_r))</span>
+<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a>    m <span class="op">=</span> conn.fit_transform(ts)</span>
+<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a>    out <span class="op">=</span> []</span>
+<span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> sel <span class="kw">in</span> (np.ones(<span class="bu">len</span>(raw), <span class="bu">bool</span>), ok):                <span class="co"># 40 人；剔除 5 人后 35 人</span></span>
+<span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a>        r <span class="op">=</span> qc_fc(m[sel], fd[sel], age[sel])</span>
+<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a>        Zs <span class="op">=</span> np.arctanh(sym_matrix_to_vec(m[sel], discard_diagonal<span class="op">=</span><span class="va">True</span>))</span>
+<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a>        D <span class="op">=</span> np.column_stack([np.ones(sel.<span class="bu">sum</span>()), g[sel], fd[sel]])</span>
+<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a>        b, rss, <span class="op">*</span>_ <span class="op">=</span> np.linalg.lstsq(D, Zs, rcond<span class="op">=</span><span class="va">None</span>)</span>
+<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a>        dof <span class="op">=</span> sel.<span class="bu">sum</span>() <span class="op">-</span> <span class="dv">3</span></span>
+<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a>        t <span class="op">=</span> b[<span class="dv">1</span>] <span class="op">/</span> np.sqrt(rss <span class="op">/</span> dof <span class="op">*</span> np.linalg.inv(D.T <span class="op">@</span> D)[<span class="dv">1</span>, <span class="dv">1</span>])</span>
+<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a>        q <span class="op">=</span> stats.false_discovery_control(<span class="dv">2</span> <span class="op">*</span> stats.t.sf(np.<span class="bu">abs</span>(t), dof))</span>
+<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a>        out.append(<span class="ss">f&quot;|QC-FC|=</span><span class="sc">{</span>np<span class="sc">.</span>median(np.<span class="bu">abs</span>(r))<span class="sc">:.3f}</span><span class="ss"> 距离=</span><span class="sc">{</span>stats<span class="sc">.</span>spearmanr(r, dist)[<span class="dv">0</span>]<span class="sc">:+.2f}</span><span class="ss"> 显著边=</span><span class="sc">{</span>(q <span class="op">&lt;</span> <span class="fl">0.05</span>)<span class="sc">.</span><span class="bu">sum</span>()<span class="sc">}</span><span class="ss">&quot;</span>)</span>
+<span id="cb1-56"><a href="#cb1-56" aria-hidden="true" tabindex="-1"></a>    Z <span class="op">=</span> np.arctanh(sym_matrix_to_vec(m, discard_diagonal<span class="op">=</span><span class="va">True</span>))</span>
+<span id="cb1-57"><a href="#cb1-57" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f&quot;</span><span class="sc">{</span>name<span class="sc">:14s}</span><span class="ss"> 平均r=</span><span class="sc">{</span>np<span class="sc">.</span>tanh(Z)<span class="sc">.</span>mean()<span class="sc">:.2f}</span><span class="ss"> 负边=</span><span class="sc">{</span>np<span class="sc">.</span>mean(Z <span class="op">&lt;</span> <span class="dv">0</span>)<span class="sc">:.0%}</span><span class="ss"> | 40人 </span><span class="sc">{</span>out[<span class="dv">0</span>]<span class="sc">}</span><span class="ss"> | 35人 </span><span class="sc">{</span>out[<span class="dv">1</span>]<span class="sc">}</span><span class="ss">&quot;</span>)</span></code></pre></div>
+<p>nilearn 0.14.1 的输出整理如下（“显著边”为 4950 条边中 FDR
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>&lt;</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">q&lt;0.05</annotation></semantics></math>
+的条数）：</p>
+<div class="table-wrap"><table style="width:99%;">
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>去噪方案</th>
+<th>平均
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math></th>
+<th>负连接比例</th>
+<th>40
+人：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="prefix">|</mo><annotation encoding="application/x-tex">\lvert</annotation></semantics></math>QC-FC<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="postfix">|</mo><annotation encoding="application/x-tex">\rvert</annotation></semantics></math>
+中位数</th>
+<th>40 人：距离依赖</th>
+<th>40 人：显著边</th>
+<th>35
+人：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="prefix">|</mo><annotation encoding="application/x-tex">\lvert</annotation></semantics></math>QC-FC<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="postfix">|</mo><annotation encoding="application/x-tex">\rvert</annotation></semantics></math>
+中位数</th>
+<th>35 人：距离依赖</th>
+<th>35 人：显著边</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>仅去趋势和带通滤波</td>
+<td>0.39</td>
+<td>9%</td>
+<td>0.176</td>
+<td>−0.18</td>
+<td>0</td>
+<td>0.224</td>
+<td>−0.07</td>
+<td>0</td>
+</tr>
+<tr>
+<td>精简 15 列（数据集自带）</td>
+<td>0.14</td>
+<td>30%</td>
+<td>0.142</td>
+<td>−0.09</td>
+<td>3</td>
+<td>0.155</td>
+<td>−0.05</td>
+<td>10</td>
+</tr>
+<tr>
+<td>32P</td>
+<td>0.20</td>
+<td>25%</td>
+<td>0.145</td>
+<td>−0.20</td>
+<td>0</td>
+<td>0.142</td>
+<td>−0.05</td>
+<td>0</td>
+</tr>
+<tr>
+<td>32P + scrubbing</td>
+<td>0.19</td>
+<td>29%</td>
+<td>0.283</td>
+<td>+0.01</td>
+<td>0</td>
+<td>0.123</td>
+<td>+0.16</td>
+<td>0</td>
+</tr>
+<tr>
+<td>36P（含 GSR）</td>
+<td>0.01</td>
+<td>50%</td>
+<td>0.134</td>
+<td>−0.17</td>
+<td>0</td>
+<td>0.141</td>
+<td>+0.01</td>
+<td>9</td>
+</tr>
+</tbody>
+</table></div>
+<p>几点读法：</p>
+<ol type="1">
+<li><strong>不去噪时</strong>，平均相关高达 0.39，QC-FC
+中位数明显高于零假设下的约 0.11，且 QC-FC
+与距离负相关——近距离的边受头动影响更大，与 Power
+等（2012）的描述一致。</li>
+<li><strong>scrubbing 而不排除被试，反而最差</strong>（40 人时
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="prefix">|</mo><annotation encoding="application/x-tex">\lvert</annotation></semantics></math>QC-FC<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="postfix">|</mo><annotation encoding="application/x-tex">\rvert</annotation></semantics></math>
+中位数
+0.283）。原因是少数被试只剩十几到几十帧，相关系数估计噪声极大，而这些人恰恰是高头动者。排除保留帧不足一半的
+5 人后，它变成五种方案中最好的（0.123，接近零假设下的约 0.12）。这正是
+Parkes 等（2018）所说“剔除坏帧的好处主要来自排除高头动个体”。这一行 40
+人的数值在 nilearn 0.13.0
+上略有不同（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="prefix">|</mo><annotation encoding="application/x-tex">\lvert</annotation></semantics></math>QC-FC<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="postfix">|</mo><annotation encoding="application/x-tex">\rvert</annotation></semantics></math>
+中位数 0.253、平均
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+0.18）——差别来自剩余帧数少于回归量个数的被试，此时回归已经退化，结果对数值细节很敏感；表中其余数值两个版本完全一致。</li>
+<li><strong>GSR 把平均相关推到 0 附近，负连接占一半</strong>（Murphy
+&amp; Fox, 2017 讨论的“反相关”问题）。</li>
+<li><strong>显著边的数目随去噪方案和被试集合剧烈变化</strong>（0 到 10
+条）。在这样小的样本中，没有任何一个“显著边”的结论是稳健的。</li>
+</ol>
+<div class="callout-warn">
+<p><strong>自由度可能被耗尽。</strong> 168 帧、TR = 2 s 的扫描，经
+0.01–0.08 Hz 带通后，大约只剩
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>168</mn><mo>×</mo><mn>2</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">s</mtext><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.08</mn><mo>−</mo><mn>0.01</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace><mtext mathvariant="normal">Hz</mtext><mo>≈</mo><mn>47</mn></mrow><annotation encoding="application/x-tex">2\times 168\times 2\ \text{s}\times(0.08-0.01)\ \text{Hz}\approx 47</annotation></semantics></math>
+个独立的频率成分（精确计数为 46，推导见<a
+href="fmri-data-practice.derivations.html">数学推导与算法</a>）。32P
+再消耗 32 个，剩下十几个；若 scrubbing 后只剩 118 帧，带通后约 33
+个，回归后几乎为零。Ciric
+等（2017）把“自由度损失”作为评价去噪策略的独立标准，原因就在这里：短扫描配上大量回归量，残差里剩下的可能更多是估计噪声而不是信号。对短扫描，要么减少回归量（如用
+ICA-AROMA 或较少的 CompCor
+成分），要么放宽带通的低通端，要么延长扫描。</p>
+</div>
+<h3 id="滤波回归与剔除坏帧的顺序">滤波、回归与剔除坏帧的顺序</h3>
+<p>去噪各步都是线性运算，但<strong>不能随意交换次序</strong>。先带通滤波、再用未滤波的混杂变量回归，会把混杂变量的高频成分重新带回已滤掉的频段；Hallquist
+等（2013,
+<em>NeuroImage</em>）发现这种做法使功能连接被系统性高估，幅度通常为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>0.10</mn></mrow><annotation encoding="application/x-tex">r=0.10</annotation></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.35</mn><annotation encoding="application/x-tex">0.35</annotation></semantics></math>，且与头动和心脏伪迹有关。Lindquist
+等（2019, <em>Hum Brain
+Mapp</em>）指出每个回归步骤都是一次投影，依次做多个投影会把数据移回已去掉的子空间；补救办法是把所有步骤合成一个线性滤波，或对回归量也做同样的处理。nilearn
+的 <code>signal.clean</code>
+对数据与混杂变量做同样的去趋势和滤波后再回归；scrubbing 配合 Butterworth
+滤波时，先用三次样条插补坏帧、滤波，再把数据和混杂变量中的坏帧一起删去。原理见<a
+href="fmri-data-practice.derivations.html">数学推导与算法</a>的 E
+节，代码示例页用模拟信号展示了三种顺序的差别。</p>
+</section><section class="block related-box"><h2>继续阅读</h2><ul><li>代码示例：<a href="ex-fmri-data-practice-0.html">双伽马 HRF 与刺激卷积——组块设计和事件相关设计的预测响应</a>、<a href="ex-fmri-data-practice-1.html">GLM 的最小二乘估计、对比 t 值，以及忽略自相关的代价</a>、<a href="ex-fmri-data-practice-2.html">由头动参数计算帧位移 FD、DVARS 与 scrubbing 时间掩膜</a>、<a href="ex-fmri-data-practice-3.html">混杂回归是投影——滤波与回归的顺序为什么重要</a></li><li>论文精读：<a href="paper-gorgolewski2016_bids.html">脑影像数据结构：组织与描述神经影像实验数据的格式</a>、<a href="paper-esteban2019_fmriprep.html">fMRIPrep：稳健的功能磁共振预处理流程</a></li></ul></section><nav class="pager"><a href="fmri-data-practice.preprocessing-pipeline.html"><small>上一页</small>预处理流程</a><a href="fmri-data-practice.data-formats.html"><small>下一页</small>数据格式：DICOM、NIfTI 与 BIDS</a></nav></article><aside class="toc" data-auto aria-label="本页目录"><b>本页目录</b></aside></div></main></div><div class="nav-scrim" hidden></div><footer class="site"><div><b>生物医学网络科学</b><span>Biomedical Network Science</span><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="about.html">关于本站</a></div></footer><script src="assets/js/site.js?v=f9da7610"></script></body></html>

@@ -5,10 +5,10 @@ en: Symptom networks and network psychiatry
 domain: symptom
 legacy: L11
 summary: 把症状视为相互作用的网络节点，估计偏相关、Ising 与时间序列网络，并检验中心性、稳定性与组间差异。
-keywords: [网络精神病学, 症状网络, 高斯图模型, 偏相关, EBICglasso, Ising 模型, 混合图模型, 可预测性, 强度中心性, 预期影响, 桥中心性, 共病, bootstrap, CS 系数, 网络比较检验, 经验取样, mlVAR, GVAR, 横截滞后面板网络, 网络干预分析, 模块控制]
-synonyms: [network psychiatry, network psychometrics, 网络心理测量学, symptom network, 共同原因模型, common cause model, 潜变量模型, latent variable model, reflective model, 局部独立性, local independence, Gaussian graphical model, GGM, 高斯图模型, partial correlation, 偏相关, 精度矩阵, precision matrix, 条件独立, conditional independence, graphical LASSO, glasso, 图形 LASSO, EBIC, extended BIC, 扩展贝叶斯信息准则, EBICglasso, ggmModSelect, 收缩偏倚, shrinkage, Ising model, Ising 模型, 二值数据, binary data, eLasso, IsingFit, 逐节点回归, nodewise regression, neighborhood selection, 邻域选择, AND 规则, OR 规则, mixed graphical model, MGM, mgm, 混合图模型, predictability, 可预测性, 多分格相关, polychoric correlation, strength, 强度中心性, expected influence, EI, 预期影响, bridge centrality, bridge strength, bridge expected influence, 桥中心性, 桥梁中心性, 桥强度, 桥症状, comorbidity, 共病, bootnet, qgraph, networktools, goldbricker, psychonetrics, CS 系数, correlation stability coefficient, case-dropping bootstrap, 病例删除, netSimulator, 样本量, network comparison test, NCT, NetworkComparisonTest, 网络比较检验, 网络结构不变性, 全局强度不变性, global strength, moderated network model, 调节网络模型, ESM, EMA, 经验取样, 生态瞬时评估, experience sampling, VAR, 向量自回归, mlVAR, 多层 VAR, GVAR, graphical VAR, 时间网络, temporal network, 同期网络, contemporaneous network, 个体间网络, between-subjects network, 个体内, within-person, 个体中心化, ergodicity, 遍历性, idiographic, 个体化网络, cross-lagged panel network, CLPN, 横截滞后面板网络, panel-GVAR, RI-CLPM, network intervention analysis, NIA, 网络干预分析, CBT-I, 替代稳定态, 滞后, hysteresis, 临界慢化, critical slowing down, 对撞偏倚, collider bias, 可重复性, replicability, 中心性假说, centrality hypothesis, 模块控制, module control, 最小支配集, MDSet, AMCS, PHQ-9, GAD-7, ISI, PSS-14]
+keywords: [网络精神病学, 症状网络, 高斯图模型, 偏相关, EBICglasso, Ising 模型, 混合图模型, 可预测性, 贝叶斯网络, 有向无环图, d-分离, 强度中心性, 预期影响, 桥中心性, 共病, bootstrap, CS 系数, 网络比较检验, 经验取样, mlVAR, GVAR, 横截滞后面板网络, 网络干预分析, 模块控制]
+synonyms: [network psychiatry, network psychometrics, 网络心理测量学, symptom network, 共同原因模型, common cause model, 潜变量模型, latent variable model, reflective model, 局部独立性, local independence, Gaussian graphical model, GGM, 高斯图模型, partial correlation, 偏相关, 精度矩阵, precision matrix, 条件独立, conditional independence, graphical LASSO, glasso, 图形 LASSO, EBIC, extended BIC, 扩展贝叶斯信息准则, EBICglasso, ggmModSelect, 收缩偏倚, shrinkage, Ising model, Ising 模型, 二值数据, binary data, eLasso, IsingFit, 逐节点回归, nodewise regression, neighborhood selection, 邻域选择, AND 规则, OR 规则, mixed graphical model, MGM, mgm, 混合图模型, predictability, 可预测性, 多分格相关, polychoric correlation, strength, 强度中心性, expected influence, EI, 预期影响, bridge centrality, bridge strength, bridge expected influence, 桥中心性, 桥梁中心性, 桥强度, 桥症状, comorbidity, 共病, bootnet, qgraph, networktools, goldbricker, psychonetrics, CS 系数, correlation stability coefficient, case-dropping bootstrap, 病例删除, netSimulator, 样本量, network comparison test, NCT, NetworkComparisonTest, 网络比较检验, 网络结构不变性, 全局强度不变性, global strength, moderated network model, 调节网络模型, ESM, EMA, 经验取样, 生态瞬时评估, experience sampling, VAR, 向量自回归, mlVAR, 多层 VAR, GVAR, graphical VAR, 时间网络, temporal network, 同期网络, contemporaneous network, 个体间网络, between-subjects network, 个体内, within-person, 个体中心化, ergodicity, 遍历性, idiographic, 个体化网络, cross-lagged panel network, CLPN, 横截滞后面板网络, panel-GVAR, RI-CLPM, network intervention analysis, NIA, 网络干预分析, CBT-I, 替代稳定态, 滞后, hysteresis, 临界慢化, critical slowing down, 对撞偏倚, collider bias, Berkson 偏倚, Berkson's bias, 选择偏倚, 贝叶斯网络, Bayesian network, BN, 有向无环图, directed acyclic graph, DAG, 马尔可夫性质, Markov property, 忠实性, faithfulness, 因果充分性, causal sufficiency, d-分离, d-separation, 道德图, moral graph, v 结构, v-structure, 马尔可夫等价, Markov equivalence, CPDAG, 结构学习, structure learning, 爬山算法, hill-climbing, PC 算法, BIC, bnlearn, boot.strength, averaged.network, 平均网络, 边强度, 方向概率, 可重复性, replicability, 中心性假说, centrality hypothesis, 模块控制, module control, 最小支配集, MDSet, AMCS, PHQ-9, GAD-7, ISI, PSS-14]
 demos: [symptom]
-reviewed: 2026-11-15
+reviewed: 2026-11-30
 ---
 
 ## 概述 {#overview}
@@ -19,7 +19,7 @@ reviewed: 2026-11-15
 
 - **理论**：[共同原因模型与网络理论](symptom-networks.network-theory.html)，说明为什么要把症状看成网络，以及“替代稳定态”“滞后”等复杂系统概念如何进入精神病理学；
 - **估计**：连续/有序数据的[偏相关与高斯图模型](symptom-networks.gaussian-graphical-model.html)与[正则化估计](symptom-networks.regularization.html)；二值数据的 [Ising 模型](symptom-networks.ising-model.html)；混合类型数据的[混合图模型与可预测性](symptom-networks.mixed-graphical-models.html)；
-- **解读与推断**：贯穿全专题的[横断面统计依赖与因果作用](symptom-networks.dependence-vs-causation.html)之分；[症状中心性](symptom-networks.centrality.html)、[桥中心性与共病](symptom-networks.bridge-centrality.html)；[抽样不确定性与稳定性](symptom-networks.stability.html)、[样本量与估计方法的选择](symptom-networks.sample-size.html)、[网络比较](symptom-networks.network-comparison.html)；
+- **解读与推断**：贯穿全专题的[横断面统计依赖与因果作用](symptom-networks.dependence-vs-causation.html)之分，以及在横断面数据上估计方向的[贝叶斯网络与有向无环图](symptom-networks.bayesian-networks.html)；[症状中心性](symptom-networks.centrality.html)、[桥中心性与共病](symptom-networks.bridge-centrality.html)；[抽样不确定性与稳定性](symptom-networks.stability.html)、[样本量与估计方法的选择](symptom-networks.sample-size.html)、[网络比较](symptom-networks.network-comparison.html)；
 - **动态与干预**：[个体动态网络（ESM、mlVAR、GVAR）](symptom-networks.temporal-networks.html)、[面板数据网络（CLPN 与 panel-GVAR）](symptom-networks.panel-networks.html)、[网络干预分析](symptom-networks.network-intervention.html)；
 - **应用与争议**：[临床应用、可重复性与中心性假说之争](symptom-networks.clinical-controversies.html)，以及[症状网络模块控制](symptom-networks.module-control.html)方面的研究。
 
@@ -233,6 +233,139 @@ Dablander & Hinne（2019, *Scientific Reports*）用模拟的有向无环因果�
 
 ::: {.callout-warn}
 **正确的表述**是：“在本样本的截面偏相关网络中，失眠的强度中心性最高，提示它与其他症状的条件关联最强；它是否在症状维持中起因果作用，需要纵向或干预研究检验。”而不是“失眠是抑郁症的核心症状，应优先治疗”。
+:::
+
+## 贝叶斯网络与有向无环图 {#bayesian-networks}
+
+[偏相关网络](symptom-networks.gaussian-graphical-model.html)的边没有方向：它回答“控制其余症状后，两个症状是否仍然相关”，不回答“谁影响谁”。**贝叶斯网络**（Bayesian network, BN）在同一份横断面数据上更进一步，用一个**有向无环图**（directed acyclic graph, DAG）表示变量之间的条件独立结构，并在一组较强的假设下把箭头读作可能的因果方向。McNally、Heeren 与 Robinaugh（2017）把它用于 PTSD 症状之后，不少症状网络研究把 DAG 作为偏相关网络的补充分析。本页说明 DAG 的数学含义、怎样从数据中学习、bootstrap 平均网络里的两个数字各表示什么，以及这类分析在症状数据上成立的前提。贝叶斯网络在基因调控网络推断中的用法（模块网络、动态贝叶斯网络、干预数据）见[贝叶斯网络与因果结构学习](gene-network-inference.bayesian-networks.html)。
+
+### DAG 与马尔可夫性质
+
+DAG 由节点和有向边组成，沿箭头走不出回路。指向节点 $i$ 的节点称为它的**父节点** $\mathrm{Pa}(i)$；从 $i$ 出发沿箭头能到达的节点称为它的**后代**。贝叶斯网络规定联合分布按图分解：
+
+$$
+P(x_1,\dots,x_p)=\prod_{i=1}^{p}P\big(x_i\mid x_{\mathrm{Pa}(i)}\big).
+$$
+
+::: {.callout-def}
+**马尔可夫性质**（Markov property，局部形式）：给定父节点，每个变量与它的全部非后代条件独立。它与上式的因子分解等价。
+
+**忠实性**（faithfulness）：数据中的条件独立关系**只**来自图结构，而不是参数恰好相互抵消。没有忠实性，就不能由“数据中独立”反推“图中缺边”。
+
+**因果充分性**（causal sufficiency）：任意两个被测变量的共同原因也都被测量了。
+
+前两条让 DAG 成为条件独立关系的准确描述；三条合起来，DAG 的箭头才可以读作直接因果作用。
+:::
+
+三个变量只有三种基本连接方式，它们蕴含的独立关系不同（下表的症状例子是设想的因果结构，用于说明规则）：
+
+| 结构 | 设想的例子 | 不加条件时 $A$ 与 $C$ | 给定中间节点 $B$ 后 |
+|---|---|---|---|
+| 链 $A\to B\to C$ | 噩梦 → 失眠 → 注意力差 | 相关 | 独立 |
+| 叉 $A\leftarrow B\to C$ | 失眠 ← 情绪低落 → 兴趣丧失 | 相关 | 独立 |
+| 对撞 $A\to B\leftarrow C$ | 失眠 → 疲乏 ← 工作压力 | **独立** | **相关** |
+
+链与叉在条件独立上无法区分，只有对撞结构留下了独特的“指纹”。这一点决定了观测数据能识别哪些方向（见下文“马尔可夫等价”）。
+
+### d-分离：从图中读出条件独立
+
+马尔可夫性质只直接给出“给定父节点”的独立。要判断任意两个节点在给定任意集合 $Z$ 后是否独立，使用 Pearl 提出的 **d-分离**（d-separation）准则。
+
+::: {.callout-def}
+**d-分离**：节点 $X$ 与 $Y$ 之间的一条路径（不计箭头方向）被集合 $Z$ **阻断**，当且仅当路径上存在某个节点 $M$ 满足以下之一：
+
+1. $M$ 是链（$\to M\to$）或叉（$\leftarrow M\to$）的中间节点，且 $M\in Z$；
+2. $M$ 是对撞点（$\to M\leftarrow$），且 $M$ 本身及其所有后代都**不在** $Z$ 中。
+
+若 $X$ 与 $Y$ 之间的**所有**路径都被 $Z$ 阻断，称 $X$ 与 $Y$ 被 $Z$ d-分离。分布满足马尔可夫性质时，d-分离 ⇒ $X\perp Y\mid Z$；再加上忠实性，反过来也成立。
+:::
+
+第 2 条与直觉相反：对撞点本来阻断路径，**以它（或它的后代）为条件反而打通路径**。[横断面统计依赖与因果作用](symptom-networks.dependence-vs-causation.html)中“控制疲乏后，失眠与压力出现负偏相关”就是这条规则。
+
+把它用到量表上：总分是全部条目的共同结果，相当于一个所有条目都指向的对撞点。只分析“总分达到划界分”的人，等于以这个对撞点为条件，会在条目之间制造原本不存在的负关联，这就是 **Berkson 偏倚**。de Ron、Fried 与 Epskamp（2021, *Psychological Medicine*）以 2807 名重性抑郁患者的汉密尔顿抑郁量表条目网络为真值做模拟，发现按总分筛选后 GGM 与 Ising 网络对真实结构的恢复变差，划界分越高越差，原因是选择在条目之间引入了负边。临床样本和“达到划界分”的筛选样本都应考虑这一偏倚。
+
+### 与 GGM 的关系：道德图
+
+对线性高斯 DAG，可以直接写出它对应的精度矩阵（推导见[数学推导与算法](symptom-networks.derivations.html) H 节），由此得到 DAG 与 GGM 之间的精确对应。
+
+::: {.callout-def}
+**道德图**（moral graph）：把 DAG 中每个节点的父节点两两连边（“让共同的父节点结婚”），再去掉所有箭头得到的无向图。在线性高斯模型和一般参数（满足忠实性）下，GGM 的边（精度矩阵的非零元）恰好是 DAG 道德图的边：两个症状在 GGM 中相连，当且仅当它们在 DAG 中直接相连，或者有共同的子节点。
+:::
+
+由此可以得到三点：
+
+- **GGM 的边通常多于 DAG 的边**：每个对撞结构都会在两个父节点之间多出一条 GGM 边。设 $C=A+B+e$，$A$、$B$、$e$ 相互独立且方差均为 1，则 $A$ 与 $B$ 的相关为 0，控制 $C$ 后的偏相关却是 $-0.5$。
+- **由 GGM 不能唯一确定 DAG**：不同的 DAG 可以有相同的道德图。贝叶斯网络能比 GGM 多给出的方向信息，主要来自识别对撞结构。
+- **两种结果应对照阅读**：GGM 中有、DAG 中没有的边，常提示一个对撞结构；两者都有的边是更稳定的直接依赖。
+
+### 结构学习：打分加搜索
+
+从数据学习 DAG 有两类思路。**基于约束**的方法（如 PC 算法）先用一系列条件独立检验找出骨架，再按检验结果给对撞结构定向；**基于打分**的方法给每个候选 DAG 打分，在图空间中搜索高分结构；两者结合的称为混合方法。Briganti、Scutari 与 McNally（2023, *Psychological Methods*）的教程用一个抑郁症状数据集演示了这三类算法在 R 中的实现。症状网络文献中最常见的是**爬山算法**（hill-climbing）配 **BIC** 打分，R 包 bnlearn（Scutari 2010, *Journal of Statistical Software*）提供了实现。
+
+**BIC 打分**。Schwarz（1978）定义的 BIC 为 $-2\log L+d\log n$，**越小越好**。bnlearn 把 BIC 除以 $-2$（文档称 rescaled by −2），使之与对数似然同向：
+
+$$
+\mathrm{BIC}_{\text{bnlearn}}(G)=\log L(\hat\theta_G\mid D)-\frac{d_G}{2}\log n=\sum_{i=1}^{p}\Big[\log L_i\big(\hat\theta_i\mid x_i,\,x_{\mathrm{Pa}(i)}\big)-\frac{d_i}{2}\log n\Big],
+$$
+
+所以**在 bnlearn 中 BIC 越大越好**，读软件输出或文献时要先弄清采用哪种约定。$d_G$ 是参数个数，$n$ 是样本量。第二个等号说明分数可以按节点分解，改动一条边只需重算一两个节点的局部分数。对数似然奖励拟合，$\tfrac{d}{2}\log n$ 惩罚复杂度；样本量越大，加一条边需要的似然增益越大。
+
+**爬山搜索**。从空图（或给定的起点）出发，每一步考察所有“加一条边、删一条边、反转一条边”且不产生回路的改动，执行使分数增加最多的一个；没有任何改动能提高分数时停止。爬山只保证**局部最优**，常用**随机重启**和**扰动**（随机加删若干条边后继续爬）跳出局部最优。搜索空间极大：5 个节点的 DAG 共有 29,281 个，10 个节点约 $4.2\times10^{18}$ 个，17 个节点（DSM-IV 的 PTSD 症状数）约 $6.3\times10^{52}$ 个，穷举是不可能的。
+
+### bootstrap 平均网络：“强度”与“方向概率”
+
+单次爬山得到的 DAG 很不稳定：样本稍有变化，边和箭头都可能改变。常用的做法沿用 Friedman、Goldszmidt 与 Wyner（1999）提出的 bootstrap 思路（bnlearn 的 `boot.strength()` 与 `averaged.network()`）：
+
+1. 有放回地重抽 $R$ 个样本（`boot.strength()` 默认 $R=200$；McNally 等 2017 用了 10,000），每个样本学习一个 DAG $G_b$；
+2. 对每一对症状 $(i,j)$ 计算两个数；
+3. 保留强度不低于阈值 $\tau$ 的边，按方向概率大于 0.5 的方向画箭头，得到**平均网络**。
+
+::: {.callout-def}
+**边的强度**（strength）：$R$ 个 DAG 中 $i$ 与 $j$ 之间有边（不论方向）的比例，
+$$s_{ij}=\frac1R\,\#\{b:\ i\to j\in G_b\ \text{或}\ j\to i\in G_b\}.$$
+它衡量“这两个症状直接相连”在重抽样中有多稳定。
+
+**方向概率**（direction）：**在有边的那些 DAG 中**，边指向 $i\to j$ 的比例，
+$$d_{i\to j}=\frac{\#\{b:\ i\to j\in G_b\}}{\#\{b:\ i,j\ \text{之间有边}\}},\qquad d_{i\to j}+d_{j\to i}=1.$$
+它是一个条件比例，衡量方向判断的一致程度，**不是因果效应的大小**。
+:::
+
+阈值 $\tau$ 可以人为指定，也可以用 Scutari 与 Nagarajan（2013, *Artificial Intelligence in Medicine*）的方法估计：选取使“观测到的边强度的经验分布”与“理想情况下强度只取 0 或 1 的渐近分布”之间 $L_1$ 距离最小的阈值；`averaged.network()` 默认使用由强度估计自动算出的阈值。
+
+阅读平均网络的图时要先看边的粗细表示什么。McNally 等（2017）正文的 DAG 图中，粗细表示**方向概率**；补充材料中另一张图的粗细表示该边的 BIC 值大小，即它对模型拟合的重要性。前者回答“方向有多确定”，后者回答“这条依赖对拟合有多重要”。
+
+### 马尔可夫等价：方向为什么常常定不下来
+
+::: {.callout-def}
+**马尔可夫等价**：蕴含同一组条件独立关系的 DAG 互相等价。Verma 与 Pearl（1990）证明，两个 DAG 马尔可夫等价，当且仅当它们**骨架相同、v 结构相同**（v 结构即 $A\to C\leftarrow B$ 且 $A$、$B$ 不相邻）。一个等价类可以用**部分有向图**（CPDAG）表示：类内所有 DAG 方向一致的边画成箭头（“被迫定向”），可以翻转的边画成无向边。
+:::
+
+仅凭观测数据，任何打分或检验方法最多只能识别到等价类。等价的 DAG 有相同的似然和参数个数，BIC 完全相同。对于等价类中可以翻转的边，爬山最终选哪个方向取决于搜索路径和随机起点，而不是数据；在 bootstrap 中，这类边的方向概率会在 0.5 附近摇摆。
+
+例如三个症状 $A - B - C$，$A$ 与 $C$ 不直接相连。若数据显示 $A\perp C$，但给定 $B$ 后二者相关，唯一相容的结构是 $A\to B\leftarrow C$，两个箭头都被迫定向；若数据显示 $A\perp C\mid B$，则 $A\to B\to C$、$A\leftarrow B\leftarrow C$、$A\leftarrow B\to C$ 三者等价，两条边的方向都无法识别。所以，“某症状位于 DAG 顶端、驱动下游症状”这类结论，只有当通往下游的边由 v 结构（或由 v 结构推出的定向规则）强制定向时，才有数据上的依据。
+
+打破等价需要干预：固定一个变量后，它的上游不再随之变化，而下游会变（基因调控网络中的讨论见[马尔可夫等价与方向的可识别性](gene-network-inference.bayesian-networks.html)）。症状研究中对应的是针对单个症状的随机化干预（见[网络干预分析](symptom-networks.network-intervention.html)）。
+
+### 在横断面症状数据上使用 DAG 的前提
+
+1. **没有遗漏的共同原因**：创伤严重程度、人格特质、躯体疾病等未测变量若同时影响多个症状，DAG 会把它们造成的依赖画成症状之间的箭头。量表只覆盖部分症状时（例如用 DSM-IV 条目而缺少 DSM-5 新增的症状），这一前提更难满足。
+2. **没有反馈环**：DAG 不允许 $A\to B\to A$。网络理论的核心恰恰是症状之间的相互强化（失眠与疲乏、疲乏与情绪低落互为因果）。用 DAG 分析一个按理论应当含反馈的系统，本身就是一种近似。
+3. **样本独立、因果结构同质**：每人一次观测，人与人相互独立，而且所有人共享同一个因果结构。若不同亚组的因果方向不同，平均网络可能不对应任何一个人（与[个体内与个体间](symptom-networks.temporal-networks.html)的问题同源）。
+4. **忠实性与分布设定**：连续或近似连续的条目常用线性高斯 BN，有序条目也可以作为多项分布变量处理；分布设定不同，学到的结构可能不同。
+5. **没有按结果选样**：按总分或诊断筛选样本会引入 Berkson 偏倚（见上文 d-分离）。
+
+::: {.callout-warn}
+**常见误读**
+
+- **“箭头就是因果”**：箭头只是在上述前提下与数据相容的方向，而等价类内部的方向本来就不可识别。较稳妥的写法是：“在本样本的 bootstrap 平均 DAG 中，A → B 的方向在 X% 含该边的网络中出现。”
+- **“细边表示弱的因果作用”**：在按方向概率画粗细的图中，细边表示**方向不确定**。两个症状若互为因果，DAG 无法表示这种反馈，重抽样中两个方向都会经常出现，方向概率接近 50%，图上只剩一条细边；McNally 等（2017）指出，“生理反应 → 惊跳”这样的细边可能意味着双向作用。方向不可识别（处在同一等价类中）或信号太弱也会产生同样的细边。
+- **“位于顶端的症状就是干预靶点”**：层级由一串方向判断累积而成，其中任何一条方向概率接近 0.5 的边翻转，层级就会改变；能否作为靶点，仍需干预研究检验。
+- **“跑一次就够了”**：单次爬山的结果依赖起点和随机数。McNally 等报告，DAG 结果在不同操作系统之间、甚至同一操作系统的不同版本之间有所不同，建议固定计算环境、报告随机种子与软件版本，并以 bootstrap 平均网络为准。
+- **“DAG 比 GGM 更接近真相”**：DAG 用到的数据信息与 GGM 相同（都是条件独立关系），多出来的方向来自额外的假设。两者不一致时，应先检查对撞结构、遗漏变量和反馈环，而不是默认相信其中一个。
+:::
+
+::: {.callout-bio}
+**例：儿童期性侵犯经历者的 PTSD 症状 DAG**。McNally、Heeren 与 Robinaugh（2017, *European Journal of Psychotraumatology*）分析了 179 名报告儿童期性侵犯经历的成人的 17 个 DSM-IV PTSD 症状（统一为 0–3 分）。先估计的 GGM 中，对创伤提示物的生理反应、创伤相关噩梦和兴趣丧失的中心性较高，但介数、接近与强度中心性的 CS 系数分别只有 0.13、0.05 与 0.13，都低于 0.25，中心性排序不宜解读（见[抽样不确定性](symptom-networks.stability.html)）。DAG 分析使用 165 名无缺失数据者：bnlearn 爬山算法配 BIC 打分，并做随机重启与扰动；重抽 10,000 个 bootstrap 样本，用 Scutari 与 Nagarajan 的方法确定保留边的阈值，某方向在至少 51% 的网络中出现才画出箭头。平均网络中，对创伤提示物的生理反应位于最上游，直接指向“遇到提示物时心烦”、闪回、噩梦、回避相关活动、过度惊跳和兴趣丧失；与他人疏离、睡眠困难和情感麻木位于下游。作者据此提出“对创伤提示物的生理与情绪反应可能驱动其他症状”的假说，同时列出局限：DAG 不能表示反馈，细边可能代表隐藏的双向关系，但靠细边推测反馈的办法发现不了长度大于 2 的环；结果在不同操作系统之间有差异。
 :::
 
 ## 症状中心性及其解释 {#centrality}
@@ -456,7 +589,27 @@ Blanken 等（2019）分析了一项随机对照试验：104 名同时有失眠�
 
 ## 临床应用与争议 {#clinical-controversies}
 
-网络方法在十余年间迅速扩散，Robinaugh 等（2020, *Psychological Medicine*）对 2008–2018 年的文献做了系统回顾，并提出未来议程；Fried & Cramer（2017, *Perspectives on Psychological Science*）集中讨论了理论与方法上的挑战。以下几条争论最为集中。
+网络方法在十余年间迅速扩散。本页先概述第一个十年的文献全貌，再介绍争论最集中的几个问题；Fried & Cramer（2017, *Perspectives on Psychological Science*）集中讨论了这一领域在理论与方法上的挑战。
+
+### 十年文献概览（2008–2018）
+
+Robinaugh、Hoekstra、Toner 与 Borsboom（2020, *Psychological Medicine*；[精读](paper-robinaugh2020_decade.html)）是对网络方法第一个十年最系统的回顾。作者检索 Web of Science、PsycINFO 与 PubMed，从 1656 条记录中筛出 732 篇做全文评估，最终纳入 363 篇：理论文章 98 篇、方法文章 61 篇、实证文章 204 篇。几组数字勾勒出这一领域的面貌：
+
+- **增长极快**：90% 的文章发表在检索前的最后五年，60% 发表在最后两年。
+- **以横断面网络心理测量为主**：204 篇实证文章中，174 篇使用了某种网络分析，其中 170 篇用网络心理测量方法估计网络结构；141 篇分析横断面数据（176 个样本，样本量中位数 508，均值 2169），32 篇分析时间序列数据（44 个样本，中位数 76，均值 185）。
+- **抑郁与 PTSD 最多**：网络方法被用于多种精神障碍，其中纳入抑郁症状的文章 69 篇，PTSD 31 篇。
+- **关注的网络特征集中**：节点中心性与网络整体连接性是实证研究考察最多的两类特征，也就是“找中心症状”和“比较连接强度”。
+- **理论来源多样**：理论文章可归为五条线索：精神病学哲学、网络科学、情绪动力学与瞬时体验、认知行为理论、系统科学。
+
+作者对这批文献的批评，与本页其余各节的争论相互对应：
+
+1. **形式模型过于简化**：已有的计算模型大多假设症状是二值的、相互作用是瞬时的、正向的、成对的、对称的（作者称之为 BIPPS 模型），与多数障碍的临床实际不符。
+2. **横断面数据的推断界限**：横断面设计不能确立因果，群体结果未必反映个体；个体间网络与个体内网络可能不同，它们与真实因果结构的关系并不清楚（见[个体动态网络](symptom-networks.temporal-networks.html)）。
+3. **中心性与连接性证据偏弱**：中心性的实证结果与共同原因模型同样相容，对中心性假说的支持并不强；连接性与障碍持续或发病风险的关联证据有限。
+4. **测量不统一**：在 18 项单独估计抑郁症状网络的研究中，研究者使用了 12 种现成量表，症状数从 9 到 28 不等；多数数据并非为网络分析而收集。
+5. **缺少实验**：纳入的文献中没有一项研究对单个症状做过实验操纵。
+
+作者建议把网络方法当作一个**溯因**（abductive）研究纲领，围绕两个总目标推进：识别稳健的经验现象，发展能解释这些现象的形式理论。具体包括：用验证性分析检验探索性发现能否复现和推广；专门为症状网络设计研究，采集足以同时做个体间与个体内分析的大样本时间序列；为具体障碍建立计算模型；厘清数据生成的因果系统与估计出的统计网络之间的关系；发展跨研究整合结果的方法和更好的症状测量方法。这些建议与[研究前沿与开放问题](symptom-networks.frontiers.html)中的形式理论、个体化推断等问题一致。
 
 ### 可重复性之争
 
@@ -508,7 +661,7 @@ Pan 等（2024）把[网络可控性](controllability.html)理论用于症状网
 
 ## 数学推导与算法 {#derivations}
 
-本节从多元正态分布出发推导“偏相关为 0 ⇔ 条件独立”，写出图形 LASSO 与 EBIC 的完整形式，给出 Ising 伪似然估计、病例删除 bootstrap 与 CS 系数、NCT 置换检验和 GVAR 三种网络的算法。符号：$p$ 个症状（节点），$n$ 名被试，$X\in\mathbb R^{n\times p}$，样本协方差（或相关）矩阵 $S$，总体协方差 $\Sigma$，精度矩阵 $K=\Sigma^{-1}$。偏相关等于精度矩阵归一化负值的回归推导（不需要正态假设）见[脑连接组的数学推导](brain-connectome.derivations.html)。
+本节从多元正态分布出发推导“偏相关为 0 ⇔ 条件独立”，写出图形 LASSO 与 EBIC 的完整形式，给出 Ising 伪似然估计、病例删除 bootstrap 与 CS 系数、NCT 置换检验、GVAR 三种网络的算法，以及线性高斯 DAG 与 GGM 的对应关系和爬山搜索算法。符号：$p$ 个症状（节点），$n$ 名被试，$X\in\mathbb R^{n\times p}$，样本协方差（或相关）矩阵 $S$，总体协方差 $\Sigma$，精度矩阵 $K=\Sigma^{-1}$。偏相关等于精度矩阵归一化负值的回归推导（不需要正态假设）见[脑连接组的数学推导](brain-connectome.derivations.html)。
 
 ### A. 高斯图模型：为什么 $K_{ij}=0$ 意味着条件独立
 
@@ -642,6 +795,46 @@ $$
 
 mlVAR 的两步近似：（1）用每人的样本均值 $\bar{\mathbf y}_k$ 代替 $\boldsymbol\mu_k$，对滞后预测变量做个体中心化，逐变量拟合多层回归，得到 $B$ 的固定效应与随机效应；（2）由残差估计 $\Sigma_\varepsilon$（同期网络），由各人均值之间的回归估计 $\Sigma_\mu^{-1}$ 的结构（个体间网络）。直接把全部观测合并计算协方差，得到的是 $\Sigma_\mu$ 与个体内协方差的混合，这就是[代码示例](symptom-networks.html#code)中合并相关接近 0 的原因。
 
+
+### H. 线性高斯 DAG 的精度矩阵与爬山搜索
+
+把线性高斯 DAG 写成结构方程 $x=Bx+e$：$B_{ij}\neq0$ 当且仅当 $j\to i$，$e\sim\mathcal N(0,\Omega)$，$\Omega=\operatorname{diag}(\omega_1,\dots,\omega_p)$。由于无环，按拓扑序排列节点后 $B$ 严格下三角，$I-B$ 可逆，于是
+
+$$
+x=(I-B)^{-1}e,\qquad \Sigma=(I-B)^{-1}\,\Omega\,(I-B)^{-\top},\qquad K=\Sigma^{-1}=(I-B)^{\top}\,\Omega^{-1}\,(I-B).
+$$
+
+逐元素展开（$i\neq j$）：
+
+$$
+K_{ij}=-\frac{B_{ij}}{\omega_i}-\frac{B_{ji}}{\omega_j}+\sum_{k}\frac{B_{ki}B_{kj}}{\omega_k}.
+$$
+
+前两项只在 $i$、$j$ 直接相连时非零，第三项只在 $i$、$j$ 有共同子节点 $k$ 时非零。所以 $K_{ij}\neq0$ 只可能出现在道德图的边上；在一般参数下（三项不恰好抵消，即忠实性）反之也成立。这就是[贝叶斯网络与有向无环图](symptom-networks.bayesian-networks.html)中“GGM 的边 = DAG 的道德图”的来源。**算例**：$C=aA+bB+e_C$，三个误差方差均为 1，则 $K_{AB}=ab$，$K_{AA}=1+a^2$，$K_{BB}=1+b^2$，控制 $C$ 后 $A$ 与 $B$ 的偏相关为 $-ab/\sqrt{(1+a^2)(1+b^2)}$；$a=b=1$ 时为 $-0.5$，而二者的边际相关为 0。两条同号的作用汇聚到同一个结果，控制该结果后产生负偏相关。
+
+```text
+算法 4  爬山搜索 + bootstrap 平均网络（打分采用 bnlearn 约定的 BIC，越大越好）
+输入：数据 X（n×p）；重启次数 T；每次扰动的边数 m；bootstrap 次数 R；阈值 τ（可自动估计）
+输出：边强度 s、方向概率 d、平均网络
+1. 对 b = 1..R：
+2.     有放回抽取 n 人，得 X_b
+3.     G ← 空图；best ← G
+4.     对 t = 0..T：
+5.         若 t > 0：G ← best 随机加、删或反转 m 条边（保持无环）
+6.         重复：
+7.             枚举所有“加一条边 / 删一条边 / 反转一条边”且不成环的候选 G'
+8.             Δ(G') ← score(G') − score(G)        // 分数可分解，只重算改动涉及的 1–2 个节点
+9.             若 max Δ ≤ 0：跳出；否则 G ← argmax Δ
+10.        若 score(G) > score(best)：best ← G
+11.    G_b ← best
+12. s_ij ← #{b : i 与 j 在 G_b 中相连} / R
+13. d_{i→j} ← #{b : i→j ∈ G_b} / #{b : i 与 j 在 G_b 中相连}
+14. 平均网络：保留 s_ij ≥ τ 的边，方向取 d > 0.5 的一侧
+成环检查：加入 i→j 会成环，当且仅当图中已有从 j 到 i 的有向路径（一次深度优先搜索）
+```
+
+两点注意：（1）等价 DAG 的 BIC 完全相同，第 9 步在等价类内部的选择取决于枚举顺序和随机扰动，这正是可翻转边的方向概率徘徊在 0.5 附近的原因；（2）bootstrap 样本中有重复个体，强度与方向概率描述的是“同一样本内结论的稳定性”，与换一个总体能否重复是两回事。
+
 ## 研究前沿与开放问题 {#frontiers}
 
 1. **群体网络能否推广到个体？** Fisher, Medaglia & Jeronimus（2018, *PNAS*，DOI: [10.1073/pnas.1711978115](https://doi.org/10.1073/pnas.1711978115)）显示个体间变异与个体内变异的结构可以相差很大。截面网络中的边在多少个体身上成立，如何用 ESM 数据检验，仍是核心问题。
@@ -651,6 +844,7 @@ mlVAR 的两步近似：（1）用每人的样本均值 $\bar{\mathbf y}_k$ 代�
 5. **从数据模型到形式理论**：如何写出可模拟的症状动力学模型，并用其预测不同数据设计下应出现的统计网络（Haslbeck 等, 2021）？形式理论能否给出网络中心性无法给出的干预预测？
 6. **面板数据中的个体内效应**：只有少数几波测量时，如何可靠地分离个体内滞后效应与特质差异？panel-GVAR 在常见队列样本量下的估计精度如何？
 7. **干预网络与控制理论的结合**：能否用随机化干预数据（NIA）检验由[模块控制](symptom-networks.module-control.html)或其他控制理论方法预测的“关键症状”？
+8. **横断面因果发现能走多远？** Briganti、Scutari 与 McNally（2023, *Psychological Methods*，DOI: [10.1037/met0000479](https://doi.org/10.1037/met0000479)）主张用贝叶斯网络在横断面心理数据中寻找可能的因果关系。症状之间普遍存在的反馈、未测的共同原因和按总分选样，会在多大程度上扭曲学到的方向？能否用模拟（由已知的含反馈动力学模型生成数据）系统评估这些偏差？见[贝叶斯网络与有向无环图](symptom-networks.bayesian-networks.html)。
 
 ## 生物医学应用 {#biomedical}
 
@@ -660,6 +854,10 @@ mlVAR 的两步近似：（1）用每人的样本均值 $\bar{\mathbf y}_k$ 代�
 
 ::: {.callout-bio}
 **共病研究**：抑郁–焦虑、PTSD–抑郁、物质使用–情绪障碍等共病组合常用[桥中心性](symptom-networks.bridge-centrality.html)识别连接两组症状的条目。由于不同量表之间存在内容重叠的条目，可靠的桥症状结论需要同时报告社团划分方法、条目重叠检查与桥中心性的稳定性。
+:::
+
+::: {.callout-bio}
+**行为成瘾：青少年问题性网络使用**。Liu、Xu、Zhang、Tian 与 Wu（2022, *Computers in Human Behavior*；[精读](paper-liu2022_internetaddiction.html)）在中国大陆 37 所中小学调查了 4852 名青少年，用修订版陈氏网络成瘾量表（CIAS-R，26 个条目）测量问题性网络使用，选出达到划界分的 1375 人（占 28%，平均年龄 14.49 岁），估计 26 个条目的正则化网络（325 条可能的边中 151 条非零），并比较早（10–12 岁）、中（13–15 岁）、晚期（16–18 岁）三个阶段。各阶段的中心症状不同：早期为“需要更多上网时间才能满足”和“没有网络生活空虚”，中期为“睡眠减少”“无法停止”和“情绪低落”，晚期以“情绪低落”最为中心；三个阶段网络的整体结构和全局强度相似，差别在具体的症状关联上。由于样本是按量表总分筛选的，解读条目间的关联时要考虑 Berkson 偏倚（见[贝叶斯网络与有向无环图](symptom-networks.bayesian-networks.html)中的 d-分离）。
 :::
 
 公开数据中常含 PHQ-9、GAD-7 等量表条目，例如美国 NHANES 调查公开了数千名成人的 PHQ-9 逐条目数据（见延伸资源），可以构建症状网络；分析流程通常在 R（qgraph + bootnet + NetworkComparisonTest）或 JASP 的 Network 模块中完成，并按 Epskamp 等（2018）与 Burger 等（2023）的建议完整报告稳定性分析和估计细节。
@@ -676,12 +874,15 @@ mlVAR 的两步近似：（1）用每人的样本均值 $\bar{\mathbf y}_k$ 代�
 8. **误区**：群体 ESM 网络或截面网络描述了每一个患者体内的症状机制。→ **正解**：个体间、个体内同期与个体内时间网络回答不同问题，可以方向相反；推广到个体需要个体层面的证据。
 9. **误区**：两次随访的横截滞后网络给出了症状之间的因果方向。→ **正解**：两波数据无法分离稳定的个体间差异，滞后边可能来自特质水平的关联，且大小依赖随访间隔。
 10. **误区**：桥症状是两种障碍之间的机制联系。→ **正解**：桥症状依赖社团划分，并可能来自量表间内容重叠的条目。
+11. **误区**：贝叶斯网络（DAG）的箭头给出了症状之间的因果方向，细边表示作用弱。→ **正解**：观测数据只能识别到马尔可夫等价类，箭头还依赖无隐变量、无反馈环等假设；按方向概率画粗细时，细边表示方向不确定（可能是双向作用或方向不可识别），不表示作用弱。
+12. **误区**：在“达到划界分”的筛选样本或临床样本中估计的网络，可以直接代表症状之间的关系。→ **正解**：按总分选样等于以对撞点为条件（Berkson 偏倚），会在条目之间制造负关联。
 
 ## 关联知识 {#related}
 
 - [网络结构指标与随机图](network-metrics.html)：度、介数、接近中心性的原始定义及其“流动”假设，是理解症状中心性局限的起点。
 - [社团结构与社区发现](community-structure.html)：Louvain 等社团划分方法，用于识别症状模块，是桥中心性与模块控制的前提。
 - [网络可控性与稳定性](controllability.html)：最小支配集与结构可控性，症状网络模块控制的理论基础。
+- [基因调控网络推断与共表达分析](gene-network-inference.html)：贝叶斯网络、马尔可夫等价与干预数据在基因调控网络中的同一套逻辑，以及从关联、方向到因果的数据阶梯。
 - [脑连接组：结构与功能连接](brain-connectome.html)：偏相关、精度矩阵与正则化在功能连接估计中的同一用法。
 - [网络构建与统计验证](network-construction.html)：从原始测量构建网络、bootstrap 与置换检验的一般原则。
 - [动态功能连接与多层脑网络](dynamic-brain-networks.html)：时间序列上的网络估计、零模型与可重复性问题，与个体动态症状网络方法相通。
@@ -730,6 +931,19 @@ mlVAR 的两步近似：（1）用每人的样本均值 $\bar{\mathbf y}_k$ 代�
 - **核心内容**：该文（*Multivariate Behavioral Research*，DOI: [10.1080/00273171.2018.1454823](https://doi.org/10.1080/00273171.2018.1454823)）把 GGM 推广到时间序列，提出时间网络、同期网络与个体间网络三者的区分，并给出多被试的估计方法（mlVAR）。
 - **阅读提示**：对照[个体动态网络](symptom-networks.temporal-networks.html)与代码中的模拟，理解三种网络为什么可能符号不同。
 
+### Robinaugh 等 2020：The network approach to psychopathology: a review of the literature 2008–2018 and an agenda for future research
+
+- **背景**：网络方法提出后的第一个十年里文献迅速累积，理论、方法与实证三条线索各自发展，需要一次系统的盘点。
+- **核心内容**：该文（*Psychological Medicine* 50:353–366，DOI: [10.1017/S0033291719003404](https://doi.org/10.1017/S0033291719003404)）纳入 363 篇文章（理论 98、方法 61、实证 204），概括了各条线索的进展与问题，指出实证研究以横断面网络心理测量为主、集中于抑郁与 PTSD，并提出以“稳健现象 + 形式理论”为目标的研究议程（见[十年文献概览](symptom-networks.clinical-controversies.html)）。
+- **阅读提示**：先读各部分末尾的“批判性分析与未来方向”，再回到正文找证据；把文中提出的议程与本专题的[研究前沿](symptom-networks.frontiers.html)对照。
+- **精读**：[Robinaugh 2020](paper-robinaugh2020_decade.html)
+
+### McNally、Heeren & Robinaugh 2017：A Bayesian network analysis of posttraumatic stress disorder symptoms in adults reporting childhood sexual abuse
+
+- **背景**：偏相关网络无方向，中心性又不稳定，作者尝试用贝叶斯网络从横断面数据中推断症状之间可能的方向。
+- **核心内容**：该文（*European Journal of Psychotraumatology* 8(sup3):1341276，DOI: [10.1080/20008198.2017.1341276](https://doi.org/10.1080/20008198.2017.1341276)）在 179 名成人的 17 个 PTSD 症状上并列估计 GGM 与 bootstrap 平均 DAG，提出对创伤提示物的生理与情绪反应可能是驱动性症状，并讨论了 DAG 不能表示反馈等局限。
+- **阅读提示**：对照[贝叶斯网络与有向无环图](symptom-networks.bayesian-networks.html)，弄清两张 DAG 图中边的粗细分别表示什么；留意作者对细边、反馈环和计算环境差异的讨论。
+
 ### 其他方法文献
 
 | 主题 | 文献 |
@@ -750,6 +964,9 @@ mlVAR 的两步近似：（1）用每人的样本均值 $\bar{\mathbf y}_k$ 代�
 | 个体化网络 | Epskamp, van Borkulo 等 2018，*Clinical Psychological Science*，[10.1177/2167702617744325](https://doi.org/10.1177/2167702617744325)；Fisher 等 2017，*J Abnorm Psychol*，[10.1037/abn0000311](https://doi.org/10.1037/abn0000311) |
 | 面板数据网络 | Epskamp 2020，*Psychometrika*，[10.1007/s11336-020-09697-3](https://doi.org/10.1007/s11336-020-09697-3)；Wysocki 等 2025，*advances.in/psychology*，[10.56296/aip00037](https://doi.org/10.56296/aip00037)；Hamaker, Kuiper & Grasman 2015，*Psychological Methods*，[10.1037/a0038889](https://doi.org/10.1037/a0038889) |
 | 网络干预分析 | Blanken 等 2019，*Psychotherapy and Psychosomatics*，[10.1159/000495045](https://doi.org/10.1159/000495045) |
+| 贝叶斯网络 | Scutari 2010，*Journal of Statistical Software*，[10.18637/jss.v035.i03](https://doi.org/10.18637/jss.v035.i03)（bnlearn）；Scutari & Nagarajan 2013，*Artificial Intelligence in Medicine*，[10.1016/j.artmed.2012.12.006](https://doi.org/10.1016/j.artmed.2012.12.006)；Briganti, Scutari & McNally 2023，*Psychological Methods*，[10.1037/met0000479](https://doi.org/10.1037/met0000479)；Schwarz 1978，*Annals of Statistics*，[10.1214/aos/1176344136](https://doi.org/10.1214/aos/1176344136)（BIC）；Verma & Pearl 1990（马尔可夫等价，[arXiv:1304.1108](https://arxiv.org/abs/1304.1108)）；Friedman, Goldszmidt & Wyner 1999（bootstrap 平均网络，[arXiv:1301.6695](https://arxiv.org/abs/1301.6695)） |
+| 选择偏倚 | de Ron, Fried & Epskamp 2021，*Psychological Medicine*，[10.1017/S0033291719003209](https://doi.org/10.1017/S0033291719003209) |
+| 问题性网络使用 | Liu 等 2022，*Computers in Human Behavior*，[10.1016/j.chb.2021.107090](https://doi.org/10.1016/j.chb.2021.107090)（[精读](paper-liu2022_internetaddiction.html)）；Ko 等 2005，*Kaohsiung Journal of Medical Sciences*，[10.1016/S1607-551X(09)70206-2](https://doi.org/10.1016/S1607-551X(09)70206-2)（CIAS 划界分） |
 | 中心性与因果 | Dablander & Hinne 2019，*Scientific Reports*，[10.1038/s41598-019-43033-9](https://doi.org/10.1038/s41598-019-43033-9)；Spiller 等 2020，*BMC Medicine*，[10.1186/s12916-020-01740-5](https://doi.org/10.1186/s12916-020-01740-5) |
 | 可重复性争论 | Forbes 等 2017，[10.1037/abn0000276](https://doi.org/10.1037/abn0000276)；Borsboom 等 2017，[10.1037/abn0000306](https://doi.org/10.1037/abn0000306)；Forbes 等 2017 答复，[10.1037/abn0000313](https://doi.org/10.1037/abn0000313)（均为 *J Abnorm Psychol*）；Forbes 等 2021，*Multivariate Behavioral Research*，[10.1080/00273171.2019.1616526](https://doi.org/10.1080/00273171.2019.1616526)；Fried 等 2018，*Clinical Psychological Science*，[10.1177/2167702617745092](https://doi.org/10.1177/2167702617745092) |
 | 理论与综述 | Cramer 等 2010，*Behav Brain Sci*，[10.1017/S0140525X09991567](https://doi.org/10.1017/S0140525X09991567)；Cramer 等 2016，*PLOS ONE*，[10.1371/journal.pone.0167490](https://doi.org/10.1371/journal.pone.0167490)；Fried & Nesse 2015，*J Affect Disord*，[10.1016/j.jad.2014.10.010](https://doi.org/10.1016/j.jad.2014.10.010)；Fried & Cramer 2017，*Perspect Psychol Sci*，[10.1177/1745691617705892](https://doi.org/10.1177/1745691617705892)；Robinaugh 等 2020，*Psychol Med*，[10.1017/S0033291719003404](https://doi.org/10.1017/S0033291719003404)；Haslbeck 等 2021，*Psychological Methods*，[10.1037/met0000303](https://doi.org/10.1037/met0000303) |
@@ -769,6 +986,7 @@ mlVAR 的两步近似：（1）用每人的样本均值 $\bar{\mathbf y}_k$ 代�
 | 网站 | [psych-networks.com](https://psych-networks.com/) | Eiko Fried 维护的博客，含心理网络方法的教程、争论与新文献介绍（中心性解读、正则化后的 bootstrap、个体化方法等） |
 | 软件 | [JASP](https://jasp-stats.org/)；R 包 [bootnet](https://cran.r-project.org/package=bootnet)、[qgraph](https://cran.r-project.org/package=qgraph)、[networktools](https://cran.r-project.org/package=networktools) | JASP 的 Network 模块无需写代码；R 包分别负责估计与稳定性、绘图、桥中心性与条目重叠检查 |
 | 软件 | R 包 [IsingFit](https://cran.r-project.org/package=IsingFit)、[mgm](https://cran.r-project.org/package=mgm)、[mlVAR](https://cran.r-project.org/package=mlVAR)、[graphicalVAR](https://cran.r-project.org/package=graphicalVAR)、[psychonetrics](https://cran.r-project.org/package=psychonetrics)、[NetworkComparisonTest](https://cran.r-project.org/package=NetworkComparisonTest) | 分别对应 Ising 模型、混合图模型与可预测性、多层 VAR、单被试 GVAR、panel-GVAR 与潜变量网络、网络比较检验 |
+| 软件 | R 包 [bnlearn](https://www.bnlearn.com/)（[CRAN](https://cran.r-project.org/package=bnlearn)） | 贝叶斯网络结构学习：爬山等打分法、PC 等约束法与混合法，`boot.strength()` 与 `averaged.network()` 计算边强度、方向概率与平均网络；注意其 BIC 越大越好 |
 | 数据 | [NHANES 2021–2023 PHQ-9（DPQ_L）](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DPQ_L.htm) | 约 5500 名成人作答的 PHQ-9 九个条目（数据文件共 6337 条记录），公开下载，可用于构建抑郁症状网络 |
 
 ## 开放问题 {#questions}
@@ -777,3 +995,4 @@ mlVAR 的两步近似：（1）用每人的样本均值 $\bar{\mathbf y}_k$ 代�
 2. Pan 等（2024）的模块控制研究发现非情绪模块（如睡眠、压力相关条目）对情绪模块有更强的控制作用。如果要把这一发现推进到临床应用，你认为下一步应做什么研究？请说明研究设计（例如能否用网络干预分析检验）、主要结局指标以及可能的混杂因素。
 3. 一项研究用两次随访的横截滞后网络发现“失眠预测后续情绪低落，而不是相反”。在接受这一结论之前，你还需要看到哪些证据或敏感性分析？
 4. 两组样本的 NCT 结果是全局强度显著不同，但网络结构不变性检验不显著。这种组合可能在什么情况下出现？应如何解读？
+5. 一项研究用 bnlearn 学出抑郁症状的平均 DAG，“失眠”位于顶端，指向“疲乏”的边方向概率为 0.55。请说明这一数字的含义，列出至少三种可能的解释，并设计一项能区分这些解释的研究。

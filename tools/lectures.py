@@ -46,6 +46,18 @@ SERIES = [
     {"n": 6, "dir": "网络控制", "title": "网络控制", "en": "Network control",
      "dek": "能不能只推动少数几个节点，就把整张网络带到想要的状态：可控性、驱动节点与生物医学中的控制。",
      "topics": ["controllability"]},
+    {"n": 7, "dir": "脑网络构建与分析", "title": "脑网络构建与分析", "en": "Building and analysing brain networks",
+     "dek": "从定义节点和边开始构建脑网络：脑图谱、结构/功能/有效连接、阈值、高阶网络，以及小世界、模块、枢纽与疾病中的脑网络。",
+     "topics": ["brain-connectome", "dynamic-brain-networks"]},
+    {"n": 8, "dir": "脑影像数据与脑网络实践", "title": "脑影像数据与脑网络实践", "en": "Brain imaging data in practice",
+     "dek": "从扫描仪到连接矩阵：BOLD 信号与 GLM、预处理与头动、DICOM/NIfTI/BIDS、fMRIPrep 与 nilearn，以及组间比较和分类中的统计陷阱。",
+     "topics": ["fmri-data-practice", "brain-connectome"]},
+    {"n": 9, "dir": "精神卫生的症状网络分析", "title": "精神卫生的症状网络分析", "en": "Symptom networks in mental health",
+     "dek": "把精神障碍看成症状之间相互作用的网络：网络理论、EBICglasso 与 Ising 模型、中心性与稳健性检验、研究案例与争议。",
+     "topics": ["symptom-networks"]},
+    {"n": 10, "dir": "基因调控网络推断", "title": "基因调控网络推断", "en": "Gene regulatory network inference",
+     "dek": "从表达数据推断“谁调控谁”：共表达与 WGCNA、互信息与 GENIE3、布尔网络与微分方程、单细胞方法，以及怎样评价推断结果。",
+     "topics": ["gene-network-inference", "molecular-networks"]},
 ]
 
 

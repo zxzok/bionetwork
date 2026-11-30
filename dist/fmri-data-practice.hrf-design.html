@@ -1,0 +1,112 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>血流动力学响应与实验设计 · fMRI 数据与脑网络分析实践 · 生物医学网络科学</title><meta name="description" content="fMRI 数据与脑网络分析实践 · 血流动力学响应与实验设计"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Serif+SC:wght@600;700&display=swap"><link rel="stylesheet" href="assets/css/site.css?v=27b56190"><script>try{var t=localStorage.getItem("bcna:theme");if(t)document.documentElement.setAttribute("data-theme",JSON.parse(t))}catch(e){}</script></head><body class="dom-brain"><header class="topbar"><div class="topbar-inner"><button class="menu-btn" type="button" aria-label="打开知识目录" aria-expanded="false">☰ 目录</button><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" opacity=".55"><line x1="6" y1="7" x2="18" y2="5"/><line x1="6" y1="7" x2="13" y2="19"/><line x1="18" y1="5" x2="13" y2="19"/><line x1="18" y1="5" x2="22" y2="15"/><line x1="13" y1="19" x2="22" y2="15"/></g><circle cx="6" cy="7" r="3" fill="#3047c2"/><circle cx="18" cy="5" r="2.4" fill="#3047c2"/><circle cx="13" cy="19" r="4" fill="#d9661f"/><circle cx="22" cy="15" r="2.2" fill="#3047c2"/></svg><span>生物医学网络科学<small>Biomedical Network Science</small></span></a><nav class="topnav" aria-label="主导航"><a href="index.html">首页</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html" aria-current="page">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a></nav><form class="top-search" action="search.html" role="search"><input type="search" name="q" placeholder="搜索概念、算法、论文…" aria-label="站内搜索"></form><button class="theme-btn" type="button" aria-label="切换深浅色">◐</button></div></header><div class="shell"><nav class="rail tree" aria-label="知识体系"><details class="dom-theory"><summary>网络基础理论</summary><ol><li><a href="d-theory.html">领域概览</a></li><li><a href="network-basics.html" data-lec="L01">复杂系统与网络的数学表示</a></li><li><a href="network-metrics.html" data-lec="L02">网络结构指标与随机图</a></li><li><a href="network-models.html" data-lec="L03">小世界与无标度网络模型</a></li><li><a href="community-structure.html" data-lec="L04">社团结构与社区发现</a></li><li><a href="degree-correlations.html">度相关性与网络结构的高阶统计</a></li><li><a href="network-construction.html">网络构建与统计验证</a></li></ol></details><details class="dom-dynamics"><summary>网络动力学与控制</summary><ol><li><a href="d-dynamics.html">领域概览</a></li><li><a href="spreading.html" data-lec="L05">网络上的传播与免疫</a></li><li><a href="synchronization.html" data-lec="L06">同步与协同动力学</a></li><li><a href="robustness.html">网络鲁棒性、渗流与级联失效</a></li><li><a href="controllability.html" data-lec="L07">网络可控性与稳定性</a></li></ol></details><details class="dom-brain" open><summary>脑网络与连接组</summary><ol><li><a href="d-brain.html">领域概览</a></li><li><a href="brain-connectome.html" data-lec="L09">脑连接组：结构与功能连接</a></li><li><a href="dynamic-brain-networks.html" data-lec="L10">动态功能连接与多层脑网络</a></li><li><a href="fmri-data-practice.html" data-lec="L17">fMRI 数据与脑网络分析实践</a><ol class="sub"><li><a href="fmri-data-practice.bold-signal.html"><span class="n">01</span>BOLD 信号与神经血管耦合</a></li><li><a href="fmri-data-practice.hrf-design.html" aria-current="page"><span class="n">02</span>血流动力学响应与实验设计</a></li><li><a href="fmri-data-practice.glm.html"><span class="n">03</span>一般线性模型与组水平推断</a></li><li><a href="fmri-data-practice.task-rest-naturalistic.html"><span class="n">04</span>任务态、静息态与自然观影</a></li><li><a href="fmri-data-practice.preprocessing-pipeline.html"><span class="n">05</span>预处理流程</a></li><li><a href="fmri-data-practice.motion-denoising.html"><span class="n">06</span>头动与去噪</a></li><li><a href="fmri-data-practice.data-formats.html"><span class="n">07</span>数据格式：DICOM、NIfTI 与 BIDS</a></li><li><a href="fmri-data-practice.tool-ecosystem.html"><span class="n">08</span>分析工具生态</a></li><li><a href="fmri-data-practice.nilearn-pipeline.html"><span class="n">09</span>从 4D 影像到连接矩阵</a></li><li><a href="fmri-data-practice.group-inference-pitfalls.html"><span class="n">10</span>组间比较与预测建模的统计陷阱</a></li><li><a href="fmri-data-practice.open-data.html"><span class="n">11</span>公开数据资源与使用规范</a></li><li><a href="fmri-data-practice.methods-reporting.html"><span class="n">12</span>方法部分怎么写</a></li><li><a href="fmri-data-practice.derivations.html"><span class="n">13</span>数学推导与算法</a></li><li><a href="fmri-data-practice.frontiers.html"><span class="n">14</span>研究前沿与开放问题</a></li><li><a href="fmri-data-practice.biomedical.html"><span class="n">15</span>生物医学应用</a></li><li><a href="fmri-data-practice.limitations.html"><span class="n">16</span>适用范围与常见误用</a></li></ol></li></ol></details><details class="dom-symptom"><summary>症状网络与网络精神病学</summary><ol><li><a href="d-symptom.html">领域概览</a></li><li><a href="symptom-networks.html" data-lec="L11">症状网络与网络精神病学</a></li></ol></details><details class="dom-molecular"><summary>分子网络与基因调控</summary><ol><li><a href="d-molecular.html">领域概览</a></li><li><a href="molecular-networks.html" data-lec="L12">生物分子网络与拓扑特征</a></li><li><a href="gene-network-inference.html" data-lec="L13">基因调控网络推断与共表达分析</a></li></ol></details><details class="dom-medicine"><summary>网络医学与药物网络</summary><ol><li><a href="d-medicine.html">领域概览</a></li><li><a href="network-medicine.html" data-lec="L14">疾病模块、网络邻近度与药物重定位</a></li></ol></details><details class="dom-methods"><summary>计算方法与研究规范</summary><ol><li><a href="d-methods.html">领域概览</a></li><li><a href="analysis-workflow.html" data-lec="L08">网络分析流程与 NetworkX 实践</a></li><li><a href="reproducible-research.html" data-lec="L15">研究问题、可复现分析与敏感性分析</a></li><li><a href="reporting-frontiers.html" data-lec="L16">结果呈现与研究前沿</a></li></ol></details><div class="tree-links"><a href="index.html">首页</a><a href="lab.html">可视化实验室</a><a href="code.html">计算方法与代码库</a><a href="papers.html">文献知识库</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="search.html">站内搜索</a><a href="about.html">关于本站</a></div></nav><main id="main"><div class="lec-grid"><article style="min-width:0"><header class="doc-head"><nav class="crumb"><a href="d-brain.html">脑网络与连接组</a> <span class="sep">/</span> <a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a></nav><div class="eyebrow" style="margin-top:14px"><b>fMRI 数据与脑网络分析实践</b><span>02 / 16</span></div><h1>血流动力学响应与实验设计</h1><dl class="doc-meta"><div><dt>所属专题</dt><dd><a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a></dd></div><div><dt>阅读</dt><dd>约 4 分钟</dd></div></dl></header><section class="block prose" id="notes"><h3 id="血流动力学响应函数">血流动力学响应函数</h3>
+<p>一个极短的神经事件引起的 BOLD
+变化称为<strong>血流动力学响应函数</strong>（hemodynamic response
+function, HRF）。它缓慢上升，约 5 s 达峰，随后回落到基线以下形成下冲，约
+25 s
+后才基本回到基线。分析软件通常用两个伽马密度函数之差来近似它（双伽马
+HRF）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><msup><mi>t</mi><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>−</mo><mn>1</mn></mrow></msup><msup><mi>e</mi><mrow><mi>−</mi><mi>t</mi><mi>/</mi><msub><mi>b</mi><mn>1</mn></msub></mrow></msup></mrow><mrow><mi mathvariant="normal">Γ</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>a</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msubsup><mi>b</mi><mn>1</mn><msub><mi>a</mi><mn>1</mn></msub></msubsup></mrow></mfrac><mo>−</mo><mi>c</mi><mspace width="0.167em"></mspace><mfrac><mrow><msup><mi>t</mi><mrow><msub><mi>a</mi><mn>2</mn></msub><mo>−</mo><mn>1</mn></mrow></msup><msup><mi>e</mi><mrow><mi>−</mi><mi>t</mi><mi>/</mi><msub><mi>b</mi><mn>2</mn></msub></mrow></msup></mrow><mrow><mi mathvariant="normal">Γ</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>a</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msubsup><mi>b</mi><mn>2</mn><msub><mi>a</mi><mn>2</mn></msub></msubsup></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mi>t</mi><mo>≥</mo><mn>0</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">h(t)=\frac{t^{a_1-1}e^{-t/b_1}}{\Gamma(a_1)\,b_1^{a_1}}-c\,\frac{t^{a_2-1}e^{-t/b_2}}{\Gamma(a_2)\,b_2^{a_2}},\qquad t\ge 0 .</annotation></semantics></math></p>
+<p>SPM 的典型 HRF 取
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>6</mn><mo>,</mo><mspace width="0.222em"></mspace><msub><mi>a</mi><mn>2</mn></msub><mo>=</mo><mn>16</mn><mo>,</mo><mspace width="0.222em"></mspace><msub><mi>b</mi><mn>1</mn></msub><mo>=</mo><msub><mi>b</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">s</mtext><mo>,</mo><mspace width="0.222em"></mspace><mi>c</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">a_1=6,\ a_2=16,\ b_1=b_2=1\ \text{s},\ c=1/6</annotation></semantics></math>（nilearn
+的 <code>spm_hrf</code> 用同样的参数，比值取
+0.167）。数值计算给出：峰值在 5.0 s，下冲最低点在 15.75
+s，下冲深度约为峰值的 0.089 倍，约 12.1 s 时由正转负，24.8 s
+以后幅度不再超过峰值的 1%。nilearn 的 Glover
+HRF（<code>glover_hrf</code>）峰值同样在 5.0 s，但下冲更早（12.3
+s）、更深（约为峰值的 0.26 倍）。注意 nilearn 的
+<code>FirstLevelModel</code> <strong>默认用 Glover
+HRF</strong>（<code>hrf_model="glover"</code>），与 SPM
+默认不同，报告时要写明。</p>
+<p>HRF 在脑区之间、个体之间都有差异。常见做法是在设计矩阵中加入 HRF
+的时间导数（吸收峰值的小幅偏移）和离散度导数（吸收宽度变化），即
+<code>hrf_model="spm + derivative"</code> 或
+<code>"spm + derivative + dispersion"</code>（Friston 等, 1998,
+<em>NeuroImage</em>）；不对形状作假设时可用有限冲激响应（FIR）基，代价是参数多、方差大。</p>
+<h3 id="线性时不变假设与卷积">线性时不变假设与卷积</h3>
+<p>把 BOLD
+看成神经活动经过一个线性时不变（LTI）系统的输出，预测响应就是刺激序列
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">s(t)</annotation></semantics></math>
+与 HRF 的卷积：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo>*</mo><mi>h</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi>∞</mi></msubsup><mi>h</mi><mo stretchy="false" form="prefix">(</mo><mi>τ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>s</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo>−</mo><mi>τ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>d</mi><mi>τ</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">x(t)=(s*h)(t)=\int_0^{\infty}h(\tau)\,s(t-\tau)\,d\tau .</annotation></semantics></math></p>
+<p>Boynton 等（1996, <em>J Neurosci</em>）在人 V1
+上检验了这一假设：长刺激的响应可由短刺激的响应预测。线性意味着相邻事件的响应可以叠加——代码示例中，相隔
+4 s 的两个 1 s 事件叠加后的峰值是单个事件的 1.41
+倍。但刺激很短或很密时会偏离线性：Lewis 等（2016, <em>PNAS</em>）用快速
+fMRI 检测到 0.75 Hz
+的振荡响应，幅度比典型线性模型的预测大一个数量级。实际计算在比 TR
+细得多的网格上卷积（nilearn 的 <code>oversampling</code> 默认 50
+倍），再在每个采集时刻取样。</p>
+<h3 id="组块设计与事件相关设计">组块设计与事件相关设计</h3>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>设计</th>
+<th>做法</th>
+<th>优点</th>
+<th>代价</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>组块设计（block）</td>
+<td>任务与休息成段交替，如 30 s / 30 s</td>
+<td>信号变化大，<strong>检测力</strong>（detection
+power）高，适合功能定位</td>
+<td>难以分离单个试次；被试容易形成预期、习惯化</td>
+</tr>
+<tr>
+<td>事件相关设计（event-related）</td>
+<td>短刺激，间隔随机（抖动，jitter）</td>
+<td>可估计单个试次与 HRF 形状，<strong>估计效率</strong>（estimation
+efficiency）高；可按行为反应事后分类</td>
+<td>检测力较低，需要更多试次</td>
+</tr>
+<tr>
+<td>混合/半随机设计</td>
+<td>介于两者之间</td>
+<td>在两种目标之间折中</td>
+<td>设计需要计算优化</td>
+</tr>
+</tbody>
+</table></div>
+<p>Liu 等（2001,
+<em>NeuroImage</em>）证明检测力与估计效率之间存在根本的权衡：随机设计估计效率最高、检测力差；组块设计反之；半随机设计以不到两倍的扫描时长同时接近两者的最佳值。对给定对比
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>，设计的统计效率可写成</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">eff</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>c</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>1</mn><mrow><msup><mi>c</mi><mi>⊤</mi></msup><mo stretchy="false" form="prefix">(</mo><msup><mi>X</mi><mi>⊤</mi></msup><mi>X</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>c</mi></mrow></mfrac><mo>,</mo></mrow><annotation encoding="application/x-tex">\operatorname{eff}(c)=\frac{1}{c^\top (X^\top X)^{-1}c},</annotation></semantics></math></p>
+<p>它正比于对比估计的方差的倒数（推导见<a
+href="fmri-data-practice.derivations.html">数学推导与算法</a>）。比较候选设计时，可以先生成各自的设计矩阵，计算这个量，再决定刺激序列。</p>
+<div class="callout-warn">
+<p><strong>组块周期必须短于高通滤波的截止周期。</strong>
+扫描仪漂移是缓慢的，分析时用高通滤波（或余弦漂移回归量）去掉低频成分：nilearn
+的 <code>FirstLevelModel</code> 默认 <code>high_pass=0.01</code>
+Hz（周期 100 s），SPM 的默认截止周期是 128 s。如果一个“任务 +
+休息”周期长达 200
+s，任务效应本身的主频就低于截止频率，会和漂移一起被滤掉。设计组块长度时先算一下主频。</p>
+</div>
+<h3 id="事件文件">事件文件</h3>
+<p>BIDS 规定任务态数据必须配一个
+<code>*_events.tsv</code>：<code>onset</code>（相对于数据文件中第一个时间点开始采集的时刻，单位秒）和
+<code>duration</code>（秒）是必需列，<code>trial_type</code>
+等是可选列。如果开头的非稳态帧在保存前就被丢弃，时间零点对应的是<strong>第一个保存下来的时间点</strong>，而不是第一个采集的时间点——这是事件时间错位最常见的来源之一。用
+nilearn 生成设计矩阵：</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> nilearn.glm.first_level <span class="im">import</span> make_first_level_design_matrix</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>frame_times <span class="op">=</span> np.arange(<span class="dv">168</span>) <span class="op">*</span> <span class="fl">2.0</span>                       <span class="co"># 每个时间点的采集时刻（s）</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>events <span class="op">=</span> pd.DataFrame({<span class="st">&quot;onset&quot;</span>: [<span class="dv">20</span>, <span class="dv">80</span>, <span class="dv">140</span>, <span class="dv">200</span>, <span class="dv">260</span>],</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>                       <span class="st">&quot;duration&quot;</span>: [<span class="dv">30</span>] <span class="op">*</span> <span class="dv">5</span>,</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>                       <span class="st">&quot;trial_type&quot;</span>: [<span class="st">&quot;task&quot;</span>] <span class="op">*</span> <span class="dv">5</span>})</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>X <span class="op">=</span> make_first_level_design_matrix(frame_times, events,</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>                                   hrf_model<span class="op">=</span><span class="st">&quot;spm + derivative&quot;</span>,</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>                                   drift_model<span class="op">=</span><span class="st">&quot;cosine&quot;</span>, high_pass<span class="op">=</span><span class="fl">0.01</span>)</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">list</span>(X.columns))</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="co"># [&#39;task&#39;, &#39;task_derivative&#39;, &#39;drift_1&#39;, ..., &#39;drift_6&#39;, &#39;constant&#39;]</span></span></code></pre></div>
+</section><section class="block related-box"><h2>继续阅读</h2><ul><li>代码示例：<a href="ex-fmri-data-practice-0.html">双伽马 HRF 与刺激卷积——组块设计和事件相关设计的预测响应</a>、<a href="ex-fmri-data-practice-1.html">GLM 的最小二乘估计、对比 t 值，以及忽略自相关的代价</a>、<a href="ex-fmri-data-practice-2.html">由头动参数计算帧位移 FD、DVARS 与 scrubbing 时间掩膜</a>、<a href="ex-fmri-data-practice-3.html">混杂回归是投影——滤波与回归的顺序为什么重要</a></li><li>论文精读：<a href="paper-gorgolewski2016_bids.html">脑影像数据结构：组织与描述神经影像实验数据的格式</a>、<a href="paper-esteban2019_fmriprep.html">fMRIPrep：稳健的功能磁共振预处理流程</a></li></ul></section><nav class="pager"><a href="fmri-data-practice.bold-signal.html"><small>上一页</small>BOLD 信号与神经血管耦合</a><a href="fmri-data-practice.glm.html"><small>下一页</small>一般线性模型与组水平推断</a></nav></article><aside class="toc" data-auto aria-label="本页目录"><b>本页目录</b></aside></div></main></div><div class="nav-scrim" hidden></div><footer class="site"><div><b>生物医学网络科学</b><span>Biomedical Network Science</span><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="about.html">关于本站</a></div></footer><script src="assets/js/site.js?v=f9da7610"></script></body></html>

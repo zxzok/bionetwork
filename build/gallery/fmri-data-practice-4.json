@@ -1,0 +1,10 @@
+{
+ "topic": "fmri-data-practice",
+ "index": 4,
+ "title": "头动伪迹的距离依赖与 QC-FC——回归与剔除坏帧前后",
+ "hash": "9e05cad5d968cf406e51d06f13c7dcfed640e616",
+ "ok": true,
+ "figures": 1,
+ "stdout": "no denoising      |QC-FC| 中位数 0.207，与距离的秩相关 -0.35\nregress motion    |QC-FC| 中位数 0.125，与距离的秩相关 -0.14\nregress + censor  |QC-FC| 中位数 0.088，与距离的秩相关 +0.09\n零假设下 |r| 的中位数约 0.088",
+ "stderr": ""
+}

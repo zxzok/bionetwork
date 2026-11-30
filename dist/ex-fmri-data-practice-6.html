@@ -1,0 +1,153 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>信息泄漏——按 run 分组的交叉验证与在交叉验证之外做特征选择 · 生物医学网络科学</title><meta name="description" content="fMRI 数据与脑网络分析实践 · 代码示例：信息泄漏——按 run 分组的交叉验证与在交叉验证之外做特征选择"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Serif+SC:wght@600;700&display=swap"><link rel="stylesheet" href="assets/css/site.css?v=27b56190"><script>try{var t=localStorage.getItem("bcna:theme");if(t)document.documentElement.setAttribute("data-theme",JSON.parse(t))}catch(e){}</script></head><body class="dom-brain"><header class="topbar"><div class="topbar-inner"><button class="menu-btn" type="button" aria-label="打开知识目录" aria-expanded="false">☰ 目录</button><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" opacity=".55"><line x1="6" y1="7" x2="18" y2="5"/><line x1="6" y1="7" x2="13" y2="19"/><line x1="18" y1="5" x2="13" y2="19"/><line x1="18" y1="5" x2="22" y2="15"/><line x1="13" y1="19" x2="22" y2="15"/></g><circle cx="6" cy="7" r="3" fill="#3047c2"/><circle cx="18" cy="5" r="2.4" fill="#3047c2"/><circle cx="13" cy="19" r="4" fill="#d9661f"/><circle cx="22" cy="15" r="2.2" fill="#3047c2"/></svg><span>生物医学网络科学<small>Biomedical Network Science</small></span></a><nav class="topnav" aria-label="主导航"><a href="index.html">首页</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html" aria-current="page">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a></nav><form class="top-search" action="search.html" role="search"><input type="search" name="q" placeholder="搜索概念、算法、论文…" aria-label="站内搜索"></form><button class="theme-btn" type="button" aria-label="切换深浅色">◐</button></div></header><div class="shell"><nav class="rail tree" aria-label="知识体系"><details class="dom-theory"><summary>网络基础理论</summary><ol><li><a href="d-theory.html">领域概览</a></li><li><a href="network-basics.html" data-lec="L01">复杂系统与网络的数学表示</a></li><li><a href="network-metrics.html" data-lec="L02">网络结构指标与随机图</a></li><li><a href="network-models.html" data-lec="L03">小世界与无标度网络模型</a></li><li><a href="community-structure.html" data-lec="L04">社团结构与社区发现</a></li><li><a href="degree-correlations.html">度相关性与网络结构的高阶统计</a></li><li><a href="network-construction.html">网络构建与统计验证</a></li></ol></details><details class="dom-dynamics"><summary>网络动力学与控制</summary><ol><li><a href="d-dynamics.html">领域概览</a></li><li><a href="spreading.html" data-lec="L05">网络上的传播与免疫</a></li><li><a href="synchronization.html" data-lec="L06">同步与协同动力学</a></li><li><a href="robustness.html">网络鲁棒性、渗流与级联失效</a></li><li><a href="controllability.html" data-lec="L07">网络可控性与稳定性</a></li></ol></details><details class="dom-brain" open><summary>脑网络与连接组</summary><ol><li><a href="d-brain.html">领域概览</a></li><li><a href="brain-connectome.html" data-lec="L09">脑连接组：结构与功能连接</a></li><li><a href="dynamic-brain-networks.html" data-lec="L10">动态功能连接与多层脑网络</a></li><li><a href="fmri-data-practice.html" data-lec="L17">fMRI 数据与脑网络分析实践</a><ol class="sub"><li><a href="fmri-data-practice.bold-signal.html"><span class="n">01</span>BOLD 信号与神经血管耦合</a></li><li><a href="fmri-data-practice.hrf-design.html"><span class="n">02</span>血流动力学响应与实验设计</a></li><li><a href="fmri-data-practice.glm.html"><span class="n">03</span>一般线性模型与组水平推断</a></li><li><a href="fmri-data-practice.task-rest-naturalistic.html"><span class="n">04</span>任务态、静息态与自然观影</a></li><li><a href="fmri-data-practice.preprocessing-pipeline.html"><span class="n">05</span>预处理流程</a></li><li><a href="fmri-data-practice.motion-denoising.html"><span class="n">06</span>头动与去噪</a></li><li><a href="fmri-data-practice.data-formats.html"><span class="n">07</span>数据格式：DICOM、NIfTI 与 BIDS</a></li><li><a href="fmri-data-practice.tool-ecosystem.html"><span class="n">08</span>分析工具生态</a></li><li><a href="fmri-data-practice.nilearn-pipeline.html"><span class="n">09</span>从 4D 影像到连接矩阵</a></li><li><a href="fmri-data-practice.group-inference-pitfalls.html"><span class="n">10</span>组间比较与预测建模的统计陷阱</a></li><li><a href="fmri-data-practice.open-data.html"><span class="n">11</span>公开数据资源与使用规范</a></li><li><a href="fmri-data-practice.methods-reporting.html"><span class="n">12</span>方法部分怎么写</a></li><li><a href="fmri-data-practice.derivations.html"><span class="n">13</span>数学推导与算法</a></li><li><a href="fmri-data-practice.frontiers.html"><span class="n">14</span>研究前沿与开放问题</a></li><li><a href="fmri-data-practice.biomedical.html"><span class="n">15</span>生物医学应用</a></li><li><a href="fmri-data-practice.limitations.html"><span class="n">16</span>适用范围与常见误用</a></li></ol></li></ol></details><details class="dom-symptom"><summary>症状网络与网络精神病学</summary><ol><li><a href="d-symptom.html">领域概览</a></li><li><a href="symptom-networks.html" data-lec="L11">症状网络与网络精神病学</a></li></ol></details><details class="dom-molecular"><summary>分子网络与基因调控</summary><ol><li><a href="d-molecular.html">领域概览</a></li><li><a href="molecular-networks.html" data-lec="L12">生物分子网络与拓扑特征</a></li><li><a href="gene-network-inference.html" data-lec="L13">基因调控网络推断与共表达分析</a></li></ol></details><details class="dom-medicine"><summary>网络医学与药物网络</summary><ol><li><a href="d-medicine.html">领域概览</a></li><li><a href="network-medicine.html" data-lec="L14">疾病模块、网络邻近度与药物重定位</a></li></ol></details><details class="dom-methods"><summary>计算方法与研究规范</summary><ol><li><a href="d-methods.html">领域概览</a></li><li><a href="analysis-workflow.html" data-lec="L08">网络分析流程与 NetworkX 实践</a></li><li><a href="reproducible-research.html" data-lec="L15">研究问题、可复现分析与敏感性分析</a></li><li><a href="reporting-frontiers.html" data-lec="L16">结果呈现与研究前沿</a></li></ol></details><div class="tree-links"><a href="index.html">首页</a><a href="lab.html">可视化实验室</a><a href="code.html">计算方法与代码库</a><a href="papers.html">文献知识库</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="search.html">站内搜索</a><a href="about.html">关于本站</a></div></nav><main id="main"><header class="doc-head"><nav class="crumb"><a href="code.html">代码库</a> <span class="sep">/</span> <a href="code.html#brain">脑网络与连接组</a> <span class="sep">/</span> <a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a></nav><div class="eyebrow" style="margin-top:14px"><b>Example</b><span>07 / 08</span></div><h1>信息泄漏——按 run 分组的交叉验证与在交叉验证之外做特征选择</h1><dl class="doc-meta"><div><dt>所属专题</dt><dd><a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a></dd></div><div><dt>下载</dt><dd><a href="notebooks/fmri-data-practice.ipynb" download>Notebook</a> · <a href="notebooks/fmri-data-practice.py" download>.py</a></dd></div><div><dt>浏览器</dt><dd><a class="lite-link" href="lite/notebooks/index.html?path=examples/fmri-data-practice.ipynb" target="_blank" rel="noopener">在 JupyterLite 中打开 ↗</a></dd></div></dl></header><section class="block prose"><p>第一部分：6 个 run，每个 run 40 个时间点，标签 A/B 每 10
+个时间点交替（组块设计）； 体素信号是 AR(1) 噪声（phi =
+0.9），与标签毫无关系。用 1-近邻分类：
+随机打乱切分时，测试点的“时间邻居”就在训练集里，准确率虚高；留一 run
+交叉验证回到约 0.5。 第二部分：40 个样本、5000
+个纯噪声特征、随机标签。先在全部样本上挑出组间差异最大的 20 个特征
+再做交叉验证（错误），与在每一折的训练集里挑特征（正确）比较。</p>
+</section><section class="block"><h2><span class="tag">Output</span>输出图</h2><div class="ex-figs"><img src="gallery/fmri-data-practice-6-0.png" alt="信息泄漏——按 run 分组的交叉验证与在交叉验证之外做特征选择：输出图 1" loading="lazy"></div></section><section class="block"><h2><span class="tag">Output</span>文字输出</h2><pre class="ex-out">随机 6 折：0.92；留一 run：0.49（范围 0.40–0.57；数据中没有任何真实信号）
+随机标签：在交叉验证外选特征 0.98，在交叉验证内选特征 0.48</pre></section><section class="block prose"><h2><span class="tag">Code</span>代码</h2><div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># 第一部分：6 个 run，每个 run 40 个时间点，标签 A/B 每 10 个时间点交替（组块设计）；</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co"># 体素信号是 AR(1) 噪声（phi = 0.9），与标签毫无关系。用 1-近邻分类：</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co"># 随机打乱切分时，测试点的“时间邻居”就在训练集里，准确率虚高；留一 run 交叉验证回到约 0.5。</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co"># 第二部分：40 个样本、5000 个纯噪声特征、随机标签。先在全部样本上挑出组间差异最大的 20 个特征</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co"># 再做交叉验证（错误），与在每一折的训练集里挑特征（正确）比较。</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>rng <span class="op">=</span> np.random.default_rng(<span class="dv">2</span>)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>n_run, per_run, n_vox <span class="op">=</span> <span class="dv">6</span>, <span class="dv">40</span>, <span class="dv">50</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>labels <span class="op">=</span> np.tile(np.repeat([<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">0</span>, <span class="dv">1</span>], <span class="dv">10</span>), n_run)</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>runs <span class="op">=</span> np.repeat(np.arange(n_run), per_run)</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> simulate_runs():</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>    X <span class="op">=</span> np.empty((n_run <span class="op">*</span> per_run, n_vox))</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> r <span class="kw">in</span> <span class="bu">range</span>(n_run):</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>        e <span class="op">=</span> rng.standard_normal((per_run, n_vox))</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, per_run):</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>            e[k] <span class="op">=</span> <span class="fl">0.9</span> <span class="op">*</span> e[k <span class="op">-</span> <span class="dv">1</span>] <span class="op">+</span> np.sqrt(<span class="dv">1</span> <span class="op">-</span> <span class="fl">0.81</span>) <span class="op">*</span> e[k]</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>        X[runs <span class="op">==</span> r] <span class="op">=</span> e</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> X</span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> one_nn(Xtr, ytr, Xte):</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>    d <span class="op">=</span> ((Xte[:, <span class="va">None</span>, :] <span class="op">-</span> Xtr[<span class="va">None</span>]) <span class="op">**</span> <span class="dv">2</span>).<span class="bu">sum</span>(<span class="op">-</span><span class="dv">1</span>)</span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> ytr[d.argmin(<span class="dv">1</span>)]</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> cv_acc(X, folds):</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>    pred <span class="op">=</span> np.empty_like(labels)</span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> te <span class="kw">in</span> folds:</span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>        tr <span class="op">=</span> np.setdiff1d(np.arange(<span class="bu">len</span>(labels)), te)</span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>        pred[te] <span class="op">=</span> one_nn(X[tr], labels[tr], X[te])</span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.mean(pred <span class="op">==</span> labels)</span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a>rand_s, run_s <span class="op">=</span> [], []</span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> rep <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">10</span>):                                           <span class="co"># 10 套独立模拟数据取平均</span></span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a>    X <span class="op">=</span> simulate_runs()</span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a>    rand_s.append(cv_acc(X, np.array_split(rng.permutation(<span class="bu">len</span>(labels)), <span class="dv">6</span>)))</span>
+<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a>    run_s.append(cv_acc(X, [np.flatnonzero(runs <span class="op">==</span> r) <span class="cf">for</span> r <span class="kw">in</span> <span class="bu">range</span>(n_run)]))</span>
+<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a>acc_random, acc_run <span class="op">=</span> np.mean(rand_s), np.mean(run_s)</span>
+<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f&quot;随机 6 折：</span><span class="sc">{</span>acc_random<span class="sc">:.2f}</span><span class="ss">；留一 run：</span><span class="sc">{</span>acc_run<span class="sc">:.2f}</span><span class="ss">&quot;</span></span>
+<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a>      <span class="ss">f&quot;（范围 </span><span class="sc">{</span><span class="bu">min</span>(run_s)<span class="sc">:.2f}</span><span class="ss">–</span><span class="sc">{</span><span class="bu">max</span>(run_s)<span class="sc">:.2f}</span><span class="ss">；数据中没有任何真实信号）&quot;</span>)</span>
+<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a>n, p, k <span class="op">=</span> <span class="dv">40</span>, <span class="dv">5000</span>, <span class="dv">20</span></span>
+<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a>outside, inside <span class="op">=</span> [], []</span>
+<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> rep <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">30</span>):</span>
+<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a>    Xn <span class="op">=</span> rng.standard_normal((n, p))</span>
+<span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a>    yn <span class="op">=</span> rng.permutation(np.r_[np.ones(<span class="dv">20</span>, <span class="bu">int</span>), np.zeros(<span class="dv">20</span>, <span class="bu">int</span>)])</span>
+<span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a>    tstat <span class="op">=</span> <span class="kw">lambda</span> A, b: np.<span class="bu">abs</span>(A[b <span class="op">==</span> <span class="dv">1</span>].mean(<span class="dv">0</span>) <span class="op">-</span> A[b <span class="op">==</span> <span class="dv">0</span>].mean(<span class="dv">0</span>))</span>
+<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a>    sel_all <span class="op">=</span> np.argsort(tstat(Xn, yn))[<span class="op">-</span>k:]                    <span class="co"># 错误：用了全部样本的标签</span></span>
+<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a>    folds <span class="op">=</span> np.array_split(rng.permutation(n), <span class="dv">5</span>)</span>
+<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a>    pa <span class="op">=</span> np.empty(n, <span class="bu">int</span>)<span class="op">;</span> pb <span class="op">=</span> np.empty(n, <span class="bu">int</span>)</span>
+<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> te <span class="kw">in</span> folds:</span>
+<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a>        tr <span class="op">=</span> np.setdiff1d(np.arange(n), te)</span>
+<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a>        cen <span class="op">=</span> <span class="kw">lambda</span> A, b: (A[b <span class="op">==</span> <span class="dv">1</span>].mean(<span class="dv">0</span>), A[b <span class="op">==</span> <span class="dv">0</span>].mean(<span class="dv">0</span>))</span>
+<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a>        m1, m0 <span class="op">=</span> cen(Xn[tr][:, sel_all], yn[tr])</span>
+<span id="cb1-56"><a href="#cb1-56" aria-hidden="true" tabindex="-1"></a>        Z <span class="op">=</span> Xn[te][:, sel_all]</span>
+<span id="cb1-57"><a href="#cb1-57" aria-hidden="true" tabindex="-1"></a>        pa[te] <span class="op">=</span> (((Z <span class="op">-</span> m1) <span class="op">**</span> <span class="dv">2</span>).<span class="bu">sum</span>(<span class="dv">1</span>) <span class="op">&lt;</span> ((Z <span class="op">-</span> m0) <span class="op">**</span> <span class="dv">2</span>).<span class="bu">sum</span>(<span class="dv">1</span>))</span>
+<span id="cb1-58"><a href="#cb1-58" aria-hidden="true" tabindex="-1"></a>        sel_tr <span class="op">=</span> np.argsort(tstat(Xn[tr], yn[tr]))[<span class="op">-</span>k:]          <span class="co"># 正确：只用训练折</span></span>
+<span id="cb1-59"><a href="#cb1-59" aria-hidden="true" tabindex="-1"></a>        m1, m0 <span class="op">=</span> cen(Xn[tr][:, sel_tr], yn[tr])</span>
+<span id="cb1-60"><a href="#cb1-60" aria-hidden="true" tabindex="-1"></a>        Z <span class="op">=</span> Xn[te][:, sel_tr]</span>
+<span id="cb1-61"><a href="#cb1-61" aria-hidden="true" tabindex="-1"></a>        pb[te] <span class="op">=</span> (((Z <span class="op">-</span> m1) <span class="op">**</span> <span class="dv">2</span>).<span class="bu">sum</span>(<span class="dv">1</span>) <span class="op">&lt;</span> ((Z <span class="op">-</span> m0) <span class="op">**</span> <span class="dv">2</span>).<span class="bu">sum</span>(<span class="dv">1</span>))</span>
+<span id="cb1-62"><a href="#cb1-62" aria-hidden="true" tabindex="-1"></a>    outside.append(np.mean(pa <span class="op">==</span> yn))<span class="op">;</span> inside.append(np.mean(pb <span class="op">==</span> yn))</span>
+<span id="cb1-63"><a href="#cb1-63" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f&quot;随机标签：在交叉验证外选特征 </span><span class="sc">{</span>np<span class="sc">.</span>mean(outside)<span class="sc">:.2f}</span><span class="ss">，在交叉验证内选特征 </span><span class="sc">{</span>np<span class="sc">.</span>mean(inside)<span class="sc">:.2f}</span><span class="ss">&quot;</span>)</span>
+<span id="cb1-64"><a href="#cb1-64" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-65"><a href="#cb1-65" aria-hidden="true" tabindex="-1"></a>names <span class="op">=</span> [<span class="st">&quot;random split&quot;</span>, <span class="st">&quot;leave-one-run-out&quot;</span>, <span class="st">&quot;selection outside CV&quot;</span>, <span class="st">&quot;selection inside CV&quot;</span>]</span>
+<span id="cb1-66"><a href="#cb1-66" aria-hidden="true" tabindex="-1"></a>vals <span class="op">=</span> [acc_random, acc_run, np.mean(outside), np.mean(inside)]</span>
+<span id="cb1-67"><a href="#cb1-67" aria-hidden="true" tabindex="-1"></a>plt.bar(names, vals, color<span class="op">=</span>[<span class="st">&quot;C3&quot;</span>, <span class="st">&quot;C0&quot;</span>, <span class="st">&quot;C3&quot;</span>, <span class="st">&quot;C0&quot;</span>])</span>
+<span id="cb1-68"><a href="#cb1-68" aria-hidden="true" tabindex="-1"></a>plt.axhline(<span class="fl">0.5</span>, color<span class="op">=</span><span class="st">&quot;k&quot;</span>, ls<span class="op">=</span><span class="st">&quot;--&quot;</span>, lw<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb1-69"><a href="#cb1-69" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">&quot;cross-validated accuracy&quot;</span>)</span>
+<span id="cb1-70"><a href="#cb1-70" aria-hidden="true" tabindex="-1"></a>plt.xticks(rotation<span class="op">=</span><span class="dv">15</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb1-71"><a href="#cb1-71" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">&quot;No true signal anywhere: red bars are leakage&quot;</span>)</span>
+<span id="cb1-72"><a href="#cb1-72" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div>
+</section><section class="block"><h2><span class="tag">Run</span>在浏览器中运行</h2><p class="small">首次加载 Python 环境约需 20–40 秒；可以修改参数后重新运行。</p><div class="cell"><div class="cell-head"><h3>信息泄漏——按 run 分组的交叉验证与在交叉验证之外做特征选择</h3><div><button class="btn run" type="button">运行</button> <button class="btn ghost reset" type="button">还原</button> <button class="btn ghost copy" type="button">复制</button></div></div><textarea id="fmri-data-practice-cell6" rows="30" spellcheck="false" aria-label="信息泄漏——按 run 分组的交叉验证与在交叉验证之外做特征选择 代码"># 第一部分：6 个 run，每个 run 40 个时间点，标签 A/B 每 10 个时间点交替（组块设计）；
+# 体素信号是 AR(1) 噪声（phi = 0.9），与标签毫无关系。用 1-近邻分类：
+# 随机打乱切分时，测试点的“时间邻居”就在训练集里，准确率虚高；留一 run 交叉验证回到约 0.5。
+# 第二部分：40 个样本、5000 个纯噪声特征、随机标签。先在全部样本上挑出组间差异最大的 20 个特征
+# 再做交叉验证（错误），与在每一折的训练集里挑特征（正确）比较。
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(2)
+n_run, per_run, n_vox = 6, 40, 50
+labels = np.tile(np.repeat([0, 1, 0, 1], 10), n_run)
+runs = np.repeat(np.arange(n_run), per_run)
+
+def simulate_runs():
+    X = np.empty((n_run * per_run, n_vox))
+    for r in range(n_run):
+        e = rng.standard_normal((per_run, n_vox))
+        for k in range(1, per_run):
+            e[k] = 0.9 * e[k - 1] + np.sqrt(1 - 0.81) * e[k]
+        X[runs == r] = e
+    return X
+
+def one_nn(Xtr, ytr, Xte):
+    d = ((Xte[:, None, :] - Xtr[None]) ** 2).sum(-1)
+    return ytr[d.argmin(1)]
+
+def cv_acc(X, folds):
+    pred = np.empty_like(labels)
+    for te in folds:
+        tr = np.setdiff1d(np.arange(len(labels)), te)
+        pred[te] = one_nn(X[tr], labels[tr], X[te])
+    return np.mean(pred == labels)
+
+rand_s, run_s = [], []
+for rep in range(10):                                           # 10 套独立模拟数据取平均
+    X = simulate_runs()
+    rand_s.append(cv_acc(X, np.array_split(rng.permutation(len(labels)), 6)))
+    run_s.append(cv_acc(X, [np.flatnonzero(runs == r) for r in range(n_run)]))
+acc_random, acc_run = np.mean(rand_s), np.mean(run_s)
+print(f&quot;随机 6 折：{acc_random:.2f}；留一 run：{acc_run:.2f}&quot;
+      f&quot;（范围 {min(run_s):.2f}–{max(run_s):.2f}；数据中没有任何真实信号）&quot;)
+
+n, p, k = 40, 5000, 20
+outside, inside = [], []
+for rep in range(30):
+    Xn = rng.standard_normal((n, p))
+    yn = rng.permutation(np.r_[np.ones(20, int), np.zeros(20, int)])
+    tstat = lambda A, b: np.abs(A[b == 1].mean(0) - A[b == 0].mean(0))
+    sel_all = np.argsort(tstat(Xn, yn))[-k:]                    # 错误：用了全部样本的标签
+    folds = np.array_split(rng.permutation(n), 5)
+    pa = np.empty(n, int); pb = np.empty(n, int)
+    for te in folds:
+        tr = np.setdiff1d(np.arange(n), te)
+        cen = lambda A, b: (A[b == 1].mean(0), A[b == 0].mean(0))
+        m1, m0 = cen(Xn[tr][:, sel_all], yn[tr])
+        Z = Xn[te][:, sel_all]
+        pa[te] = (((Z - m1) ** 2).sum(1) &lt; ((Z - m0) ** 2).sum(1))
+        sel_tr = np.argsort(tstat(Xn[tr], yn[tr]))[-k:]          # 正确：只用训练折
+        m1, m0 = cen(Xn[tr][:, sel_tr], yn[tr])
+        Z = Xn[te][:, sel_tr]
+        pb[te] = (((Z - m1) ** 2).sum(1) &lt; ((Z - m0) ** 2).sum(1))
+    outside.append(np.mean(pa == yn)); inside.append(np.mean(pb == yn))
+print(f&quot;随机标签：在交叉验证外选特征 {np.mean(outside):.2f}，在交叉验证内选特征 {np.mean(inside):.2f}&quot;)
+
+names = [&quot;random split&quot;, &quot;leave-one-run-out&quot;, &quot;selection outside CV&quot;, &quot;selection inside CV&quot;]
+vals = [acc_random, acc_run, np.mean(outside), np.mean(inside)]
+plt.bar(names, vals, color=[&quot;C3&quot;, &quot;C0&quot;, &quot;C3&quot;, &quot;C0&quot;])
+plt.axhline(0.5, color=&quot;k&quot;, ls=&quot;--&quot;, lw=1)
+plt.ylabel(&quot;cross-validated accuracy&quot;)
+plt.xticks(rotation=15, fontsize=8)
+plt.title(&quot;No true signal anywhere: red bars are leakage&quot;)
+plt.show()</textarea><div class="out" aria-live="polite"></div></div></section><nav class="pager"><a href="ex-fmri-data-practice-5.html"><small>上一个示例</small>类别不平衡时，准确率、平衡准确率与多数类基线</a><a href="ex-fmri-data-practice-7.html"><small>下一个示例</small>逐边 GLM（头动作协变量）与 Benjamini–Hochberg FDR</a></nav></main></div><div class="nav-scrim" hidden></div><footer class="site"><div><b>生物医学网络科学</b><span>Biomedical Network Science</span><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="about.html">关于本站</a></div></footer><script src="assets/js/site.js?v=f9da7610"></script></body></html>

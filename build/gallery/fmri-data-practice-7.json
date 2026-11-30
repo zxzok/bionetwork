@@ -1,0 +1,10 @@
+{
+ "topic": "fmri-data-practice",
+ "index": 7,
+ "title": "逐边 GLM（头动作协变量）与 Benjamini–Hochberg FDR",
+ "hash": "d340e464bfc2f9c2e9360d9132a3b56ca6412645",
+ "ok": true,
+ "figures": 1,
+ "stdout": "平均 FD：儿童 0.42 mm，成人 0.17 mm，组别与 FD 的相关 r = 0.51\n仅组别：发现 337 条，其中真实差异 34 条，假发现 303 条（假发现比例 90%）\n组别 + 平均 FD：发现 3 条，其中真实差异 3 条，假发现 0 条（假发现比例 0%）",
+ "stderr": ""
+}

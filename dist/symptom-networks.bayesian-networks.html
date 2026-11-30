@@ -1,0 +1,317 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>贝叶斯网络与有向无环图 · 症状网络与网络精神病学 · 生物医学网络科学</title><meta name="description" content="症状网络与网络精神病学 · 贝叶斯网络与有向无环图"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Serif+SC:wght@600;700&display=swap"><link rel="stylesheet" href="assets/css/site.css?v=27b56190"><script>try{var t=localStorage.getItem("bcna:theme");if(t)document.documentElement.setAttribute("data-theme",JSON.parse(t))}catch(e){}</script></head><body class="dom-symptom"><header class="topbar"><div class="topbar-inner"><button class="menu-btn" type="button" aria-label="打开知识目录" aria-expanded="false">☰ 目录</button><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" opacity=".55"><line x1="6" y1="7" x2="18" y2="5"/><line x1="6" y1="7" x2="13" y2="19"/><line x1="18" y1="5" x2="13" y2="19"/><line x1="18" y1="5" x2="22" y2="15"/><line x1="13" y1="19" x2="22" y2="15"/></g><circle cx="6" cy="7" r="3" fill="#3047c2"/><circle cx="18" cy="5" r="2.4" fill="#3047c2"/><circle cx="13" cy="19" r="4" fill="#d9661f"/><circle cx="22" cy="15" r="2.2" fill="#3047c2"/></svg><span>生物医学网络科学<small>Biomedical Network Science</small></span></a><nav class="topnav" aria-label="主导航"><a href="index.html">首页</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html" aria-current="page">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a></nav><form class="top-search" action="search.html" role="search"><input type="search" name="q" placeholder="搜索概念、算法、论文…" aria-label="站内搜索"></form><button class="theme-btn" type="button" aria-label="切换深浅色">◐</button></div></header><div class="shell"><nav class="rail tree" aria-label="知识体系"><details class="dom-theory"><summary>网络基础理论</summary><ol><li><a href="d-theory.html">领域概览</a></li><li><a href="network-basics.html" data-lec="L01">复杂系统与网络的数学表示</a></li><li><a href="network-metrics.html" data-lec="L02">网络结构指标与随机图</a></li><li><a href="network-models.html" data-lec="L03">小世界与无标度网络模型</a></li><li><a href="community-structure.html" data-lec="L04">社团结构与社区发现</a></li><li><a href="degree-correlations.html">度相关性与网络结构的高阶统计</a></li><li><a href="network-construction.html">网络构建与统计验证</a></li></ol></details><details class="dom-dynamics"><summary>网络动力学与控制</summary><ol><li><a href="d-dynamics.html">领域概览</a></li><li><a href="spreading.html" data-lec="L05">网络上的传播与免疫</a></li><li><a href="synchronization.html" data-lec="L06">同步与协同动力学</a></li><li><a href="robustness.html">网络鲁棒性、渗流与级联失效</a></li><li><a href="controllability.html" data-lec="L07">网络可控性与稳定性</a></li></ol></details><details class="dom-brain"><summary>脑网络与连接组</summary><ol><li><a href="d-brain.html">领域概览</a></li><li><a href="brain-connectome.html" data-lec="L09">脑连接组：结构与功能连接</a></li><li><a href="dynamic-brain-networks.html" data-lec="L10">动态功能连接与多层脑网络</a></li><li><a href="fmri-data-practice.html" data-lec="L17">fMRI 数据与脑网络分析实践</a></li></ol></details><details class="dom-symptom" open><summary>症状网络与网络精神病学</summary><ol><li><a href="d-symptom.html">领域概览</a></li><li><a href="symptom-networks.html" data-lec="L11">症状网络与网络精神病学</a><ol class="sub"><li><a href="symptom-networks.network-theory.html"><span class="n">01</span>共同原因模型与网络理论</a></li><li><a href="symptom-networks.gaussian-graphical-model.html"><span class="n">02</span>偏相关与高斯图模型</a></li><li><a href="symptom-networks.regularization.html"><span class="n">03</span>正则化估计：EBICglasso</a></li><li><a href="symptom-networks.ising-model.html"><span class="n">04</span>Ising 模型与二值症状数据</a></li><li><a href="symptom-networks.mixed-graphical-models.html"><span class="n">05</span>混合图模型与可预测性</a></li><li><a href="symptom-networks.dependence-vs-causation.html"><span class="n">06</span>横断面统计依赖与因果作用</a></li><li><a href="symptom-networks.bayesian-networks.html" aria-current="page"><span class="n">07</span>贝叶斯网络与有向无环图</a></li><li><a href="symptom-networks.centrality.html"><span class="n">08</span>症状中心性及其解释</a></li><li><a href="symptom-networks.bridge-centrality.html"><span class="n">09</span>桥中心性与共病</a></li><li><a href="symptom-networks.stability.html"><span class="n">10</span>抽样不确定性：边权准确性与中心性稳定性</a></li><li><a href="symptom-networks.sample-size.html"><span class="n">11</span>样本量与估计方法的选择</a></li><li><a href="symptom-networks.network-comparison.html"><span class="n">12</span>网络比较与跨样本复现</a></li><li><a href="symptom-networks.temporal-networks.html"><span class="n">13</span>个体动态网络：经验取样与时间序列</a></li><li><a href="symptom-networks.panel-networks.html"><span class="n">14</span>面板数据网络：CLPN 与 panel-GVAR</a></li><li><a href="symptom-networks.network-intervention.html"><span class="n">15</span>网络干预分析</a></li><li><a href="symptom-networks.clinical-controversies.html"><span class="n">16</span>临床应用与争议</a></li><li><a href="symptom-networks.module-control.html"><span class="n">17</span>症状网络的模块控制</a></li><li><a href="symptom-networks.derivations.html"><span class="n">18</span>数学推导与算法</a></li><li><a href="symptom-networks.frontiers.html"><span class="n">19</span>研究前沿与开放问题</a></li><li><a href="symptom-networks.biomedical.html"><span class="n">20</span>生物医学应用</a></li><li><a href="symptom-networks.limitations.html"><span class="n">21</span>适用范围与常见误用</a></li></ol></li></ol></details><details class="dom-molecular"><summary>分子网络与基因调控</summary><ol><li><a href="d-molecular.html">领域概览</a></li><li><a href="molecular-networks.html" data-lec="L12">生物分子网络与拓扑特征</a></li><li><a href="gene-network-inference.html" data-lec="L13">基因调控网络推断与共表达分析</a></li></ol></details><details class="dom-medicine"><summary>网络医学与药物网络</summary><ol><li><a href="d-medicine.html">领域概览</a></li><li><a href="network-medicine.html" data-lec="L14">疾病模块、网络邻近度与药物重定位</a></li></ol></details><details class="dom-methods"><summary>计算方法与研究规范</summary><ol><li><a href="d-methods.html">领域概览</a></li><li><a href="analysis-workflow.html" data-lec="L08">网络分析流程与 NetworkX 实践</a></li><li><a href="reproducible-research.html" data-lec="L15">研究问题、可复现分析与敏感性分析</a></li><li><a href="reporting-frontiers.html" data-lec="L16">结果呈现与研究前沿</a></li></ol></details><div class="tree-links"><a href="index.html">首页</a><a href="lab.html">可视化实验室</a><a href="code.html">计算方法与代码库</a><a href="papers.html">文献知识库</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="search.html">站内搜索</a><a href="about.html">关于本站</a></div></nav><main id="main"><div class="lec-grid"><article style="min-width:0"><header class="doc-head"><nav class="crumb"><a href="d-symptom.html">症状网络与网络精神病学</a> <span class="sep">/</span> <a href="symptom-networks.html">症状网络与网络精神病学</a></nav><div class="eyebrow" style="margin-top:14px"><b>症状网络与网络精神病学</b><span>07 / 21</span></div><h1>贝叶斯网络与有向无环图</h1><dl class="doc-meta"><div><dt>所属专题</dt><dd><a href="symptom-networks.html">症状网络与网络精神病学</a></dd></div><div><dt>阅读</dt><dd>约 12 分钟</dd></div></dl></header><section class="block prose" id="notes"><p><a
+href="symptom-networks.gaussian-graphical-model.html">偏相关网络</a>的边没有方向：它回答“控制其余症状后，两个症状是否仍然相关”，不回答“谁影响谁”。<strong>贝叶斯网络</strong>（Bayesian
+network,
+BN）在同一份横断面数据上更进一步，用一个<strong>有向无环图</strong>（directed
+acyclic graph,
+DAG）表示变量之间的条件独立结构，并在一组较强的假设下把箭头读作可能的因果方向。McNally、Heeren
+与 Robinaugh（2017）把它用于 PTSD 症状之后，不少症状网络研究把 DAG
+作为偏相关网络的补充分析。本页说明 DAG
+的数学含义、怎样从数据中学习、bootstrap
+平均网络里的两个数字各表示什么，以及这类分析在症状数据上成立的前提。贝叶斯网络在基因调控网络推断中的用法（模块网络、动态贝叶斯网络、干预数据）见<a
+href="gene-network-inference.bayesian-networks.html">贝叶斯网络与因果结构学习</a>。</p>
+<h3 id="dag-与马尔可夫性质">DAG 与马尔可夫性质</h3>
+<p>DAG 由节点和有向边组成，沿箭头走不出回路。指向节点
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+的节点称为它的<strong>父节点</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">P</mi><mi mathvariant="normal">a</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Pa}(i)</annotation></semantics></math>；从
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+出发沿箭头能到达的节点称为它的<strong>后代</strong>。贝叶斯网络规定联合分布按图分解：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>x</mi><mi>p</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><munderover><mo>∏</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>p</mi></munderover><mi>P</mi><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>∣</mo><msub><mi>x</mi><mrow><mrow><mi mathvariant="normal">P</mi><mi mathvariant="normal">a</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo></mrow></msub><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">P(x_1,\dots,x_p)=\prod_{i=1}^{p}P\big(x_i\mid x_{\mathrm{Pa}(i)}\big).</annotation></semantics></math></p>
+<div class="callout-def">
+<p><strong>马尔可夫性质</strong>（Markov
+property，局部形式）：给定父节点，每个变量与它的全部非后代条件独立。它与上式的因子分解等价。</p>
+<p><strong>忠实性</strong>（faithfulness）：数据中的条件独立关系<strong>只</strong>来自图结构，而不是参数恰好相互抵消。没有忠实性，就不能由“数据中独立”反推“图中缺边”。</p>
+<p><strong>因果充分性</strong>（causal
+sufficiency）：任意两个被测变量的共同原因也都被测量了。</p>
+<p>前两条让 DAG 成为条件独立关系的准确描述；三条合起来，DAG
+的箭头才可以读作直接因果作用。</p>
+</div>
+<p>三个变量只有三种基本连接方式，它们蕴含的独立关系不同（下表的症状例子是设想的因果结构，用于说明规则）：</p>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>结构</th>
+<th>设想的例子</th>
+<th>不加条件时
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+与
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math></th>
+<th>给定中间节点
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+后</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>链
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>→</mo><mi>B</mi><mo>→</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">A\to B\to C</annotation></semantics></math></td>
+<td>噩梦 → 失眠 → 注意力差</td>
+<td>相关</td>
+<td>独立</td>
+</tr>
+<tr>
+<td>叉
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>←</mo><mi>B</mi><mo>→</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">A\leftarrow B\to C</annotation></semantics></math></td>
+<td>失眠 ← 情绪低落 → 兴趣丧失</td>
+<td>相关</td>
+<td>独立</td>
+</tr>
+<tr>
+<td>对撞
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>→</mo><mi>B</mi><mo>←</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">A\to B\leftarrow C</annotation></semantics></math></td>
+<td>失眠 → 疲乏 ← 工作压力</td>
+<td><strong>独立</strong></td>
+<td><strong>相关</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>链与叉在条件独立上无法区分，只有对撞结构留下了独特的“指纹”。这一点决定了观测数据能识别哪些方向（见下文“马尔可夫等价”）。</p>
+<h3 id="d-分离从图中读出条件独立">d-分离：从图中读出条件独立</h3>
+<p>马尔可夫性质只直接给出“给定父节点”的独立。要判断任意两个节点在给定任意集合
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+后是否独立，使用 Pearl 提出的
+<strong>d-分离</strong>（d-separation）准则。</p>
+<div class="callout-def">
+<p><strong>d-分离</strong>：节点
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+与
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math>
+之间的一条路径（不计箭头方向）被集合
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+<strong>阻断</strong>，当且仅当路径上存在某个节点
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>
+满足以下之一：</p>
+<ol type="1">
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>
+是链（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo><mi>M</mi><mo>→</mo></mrow><annotation encoding="application/x-tex">\to M\to</annotation></semantics></math>）或叉（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>←</mo><mi>M</mi><mo>→</mo></mrow><annotation encoding="application/x-tex">\leftarrow M\to</annotation></semantics></math>）的中间节点，且
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>∈</mo><mi>Z</mi></mrow><annotation encoding="application/x-tex">M\in Z</annotation></semantics></math>；</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>
+是对撞点（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo><mi>M</mi><mo>←</mo></mrow><annotation encoding="application/x-tex">\to M\leftarrow</annotation></semantics></math>），且
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>
+本身及其所有后代都<strong>不在</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+中。</li>
+</ol>
+<p>若
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+与
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math>
+之间的<strong>所有</strong>路径都被
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+阻断，称
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+与
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math>
+被
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+d-分离。分布满足马尔可夫性质时，d-分离 ⇒
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>⟂</mo><mi>Y</mi><mo>∣</mo><mi>Z</mi></mrow><annotation encoding="application/x-tex">X\perp Y\mid Z</annotation></semantics></math>；再加上忠实性，反过来也成立。</p>
+</div>
+<p>第 2
+条与直觉相反：对撞点本来阻断路径，<strong>以它（或它的后代）为条件反而打通路径</strong>。<a
+href="symptom-networks.dependence-vs-causation.html">横断面统计依赖与因果作用</a>中“控制疲乏后，失眠与压力出现负偏相关”就是这条规则。</p>
+<p>把它用到量表上：总分是全部条目的共同结果，相当于一个所有条目都指向的对撞点。只分析“总分达到划界分”的人，等于以这个对撞点为条件，会在条目之间制造原本不存在的负关联，这就是
+<strong>Berkson 偏倚</strong>。de Ron、Fried 与 Epskamp（2021,
+<em>Psychological Medicine</em>）以 2807
+名重性抑郁患者的汉密尔顿抑郁量表条目网络为真值做模拟，发现按总分筛选后
+GGM 与 Ising
+网络对真实结构的恢复变差，划界分越高越差，原因是选择在条目之间引入了负边。临床样本和“达到划界分”的筛选样本都应考虑这一偏倚。</p>
+<h3 id="与-ggm-的关系道德图">与 GGM 的关系：道德图</h3>
+<p>对线性高斯 DAG，可以直接写出它对应的精度矩阵（推导见<a
+href="symptom-networks.derivations.html">数学推导与算法</a> H
+节），由此得到 DAG 与 GGM 之间的精确对应。</p>
+<div class="callout-def">
+<p><strong>道德图</strong>（moral graph）：把 DAG
+中每个节点的父节点两两连边（“让共同的父节点结婚”），再去掉所有箭头得到的无向图。在线性高斯模型和一般参数（满足忠实性）下，GGM
+的边（精度矩阵的非零元）恰好是 DAG 道德图的边：两个症状在 GGM
+中相连，当且仅当它们在 DAG 中直接相连，或者有共同的子节点。</p>
+</div>
+<p>由此可以得到三点：</p>
+<ul>
+<li><strong>GGM 的边通常多于 DAG
+的边</strong>：每个对撞结构都会在两个父节点之间多出一条 GGM 边。设
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo>+</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">C=A+B+e</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>
+相互独立且方差均为 1，则
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+与
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+的相关为 0，控制
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>
+后的偏相关却是
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.5</mn></mrow><annotation encoding="application/x-tex">-0.5</annotation></semantics></math>。</li>
+<li><strong>由 GGM 不能唯一确定 DAG</strong>：不同的 DAG
+可以有相同的道德图。贝叶斯网络能比 GGM
+多给出的方向信息，主要来自识别对撞结构。</li>
+<li><strong>两种结果应对照阅读</strong>：GGM 中有、DAG
+中没有的边，常提示一个对撞结构；两者都有的边是更稳定的直接依赖。</li>
+</ul>
+<h3 id="结构学习打分加搜索">结构学习：打分加搜索</h3>
+<p>从数据学习 DAG 有两类思路。<strong>基于约束</strong>的方法（如 PC
+算法）先用一系列条件独立检验找出骨架，再按检验结果给对撞结构定向；<strong>基于打分</strong>的方法给每个候选
+DAG
+打分，在图空间中搜索高分结构；两者结合的称为混合方法。Briganti、Scutari
+与 McNally（2023, <em>Psychological
+Methods</em>）的教程用一个抑郁症状数据集演示了这三类算法在 R
+中的实现。症状网络文献中最常见的是<strong>爬山算法</strong>（hill-climbing）配
+<strong>BIC</strong> 打分，R 包 bnlearn（Scutari 2010, <em>Journal of
+Statistical Software</em>）提供了实现。</p>
+<p><strong>BIC 打分</strong>。Schwarz（1978）定义的 BIC 为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mi>L</mi><mo>+</mo><mi>d</mi><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">-2\log L+d\log n</annotation></semantics></math>，<strong>越小越好</strong>。bnlearn
+把 BIC 除以
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math>（文档称
+rescaled by −2），使之与对数似然同向：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">B</mi><mi mathvariant="normal">I</mi><mi mathvariant="normal">C</mi></mrow><mtext mathvariant="normal">bnlearn</mtext></msub><mo stretchy="false" form="prefix">(</mo><mi>G</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mi>L</mi><mo stretchy="false" form="prefix">(</mo><msub><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mi>G</mi></msub><mo>∣</mo><mi>D</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mfrac><msub><mi>d</mi><mi>G</mi></msub><mn>2</mn></mfrac><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mi>n</mi><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>p</mi></munderover><mo minsize="180%" maxsize="180%" stretchy="true" form="prefix">[</mo><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><msub><mi>L</mi><mi>i</mi></msub><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><msub><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><mo>∣</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><mspace width="0.167em"></mspace><msub><mi>x</mi><mrow><mrow><mi mathvariant="normal">P</mi><mi mathvariant="normal">a</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo></mrow></msub><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mo>−</mo><mfrac><msub><mi>d</mi><mi>i</mi></msub><mn>2</mn></mfrac><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mi>n</mi><mo minsize="180%" maxsize="180%" stretchy="true" form="postfix">]</mo><mo>,</mo></mrow><annotation encoding="application/x-tex">\mathrm{BIC}_{\text{bnlearn}}(G)=\log L(\hat\theta_G\mid D)-\frac{d_G}{2}\log n=\sum_{i=1}^{p}\Big[\log L_i\big(\hat\theta_i\mid x_i,\,x_{\mathrm{Pa}(i)}\big)-\frac{d_i}{2}\log n\Big],</annotation></semantics></math></p>
+<p>所以<strong>在 bnlearn 中 BIC
+越大越好</strong>，读软件输出或文献时要先弄清采用哪种约定。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mi>G</mi></msub><annotation encoding="application/x-tex">d_G</annotation></semantics></math>
+是参数个数，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+是样本量。第二个等号说明分数可以按节点分解，改动一条边只需重算一两个节点的局部分数。对数似然奖励拟合，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="false"><mfrac><mi>d</mi><mn>2</mn></mfrac></mstyle><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">\tfrac{d}{2}\log n</annotation></semantics></math>
+惩罚复杂度；样本量越大，加一条边需要的似然增益越大。</p>
+<p><strong>爬山搜索</strong>。从空图（或给定的起点）出发，每一步考察所有“加一条边、删一条边、反转一条边”且不产生回路的改动，执行使分数增加最多的一个；没有任何改动能提高分数时停止。爬山只保证<strong>局部最优</strong>，常用<strong>随机重启</strong>和<strong>扰动</strong>（随机加删若干条边后继续爬）跳出局部最优。搜索空间极大：5
+个节点的 DAG 共有 29,281 个，10 个节点约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.2</mn><mo>×</mo><msup><mn>10</mn><mn>18</mn></msup></mrow><annotation encoding="application/x-tex">4.2\times10^{18}</annotation></semantics></math>
+个，17 个节点（DSM-IV 的 PTSD 症状数）约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.3</mn><mo>×</mo><msup><mn>10</mn><mn>52</mn></msup></mrow><annotation encoding="application/x-tex">6.3\times10^{52}</annotation></semantics></math>
+个，穷举是不可能的。</p>
+<h3 id="bootstrap-平均网络强度与方向概率">bootstrap
+平均网络：“强度”与“方向概率”</h3>
+<p>单次爬山得到的 DAG
+很不稳定：样本稍有变化，边和箭头都可能改变。常用的做法沿用
+Friedman、Goldszmidt 与 Wyner（1999）提出的 bootstrap 思路（bnlearn 的
+<code>boot.strength()</code> 与 <code>averaged.network()</code>）：</p>
+<ol type="1">
+<li>有放回地重抽
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
+个样本（<code>boot.strength()</code> 默认
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>200</mn></mrow><annotation encoding="application/x-tex">R=200</annotation></semantics></math>；McNally
+等 2017 用了 10,000），每个样本学习一个 DAG
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>G</mi><mi>b</mi></msub><annotation encoding="application/x-tex">G_b</annotation></semantics></math>；</li>
+<li>对每一对症状
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(i,j)</annotation></semantics></math>
+计算两个数；</li>
+<li>保留强度不低于阈值
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+的边，按方向概率大于 0.5
+的方向画箭头，得到<strong>平均网络</strong>。</li>
+</ol>
+<div class="callout-def">
+<p><strong>边的强度</strong>（strength）：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
+个 DAG 中
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+与
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+之间有边（不论方向）的比例，
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mi>R</mi></mfrac><mspace width="0.167em"></mspace><mi>#</mi><mo stretchy="false" form="prefix">{</mo><mi>b</mi><mo>:</mo><mspace width="0.222em"></mspace><mi>i</mi><mo>→</mo><mi>j</mi><mo>∈</mo><msub><mi>G</mi><mi>b</mi></msub><mspace width="0.222em"></mspace><mtext mathvariant="normal">或</mtext><mspace width="0.222em"></mspace><mi>j</mi><mo>→</mo><mi>i</mi><mo>∈</mo><msub><mi>G</mi><mi>b</mi></msub><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{ij}=\frac1R\,\#\{b:\ i\to j\in G_b\ \text{或}\ j\to i\in G_b\}.</annotation></semantics></math>
+它衡量“这两个症状直接相连”在重抽样中有多稳定。</p>
+<p><strong>方向概率</strong>（direction）：<strong>在有边的那些 DAG
+中</strong>，边指向
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>→</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">i\to j</annotation></semantics></math>
+的比例，
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mrow><mi>i</mi><mo>→</mo><mi>j</mi></mrow></msub><mo>=</mo><mfrac><mrow><mi>#</mi><mo stretchy="false" form="prefix">{</mo><mi>b</mi><mo>:</mo><mspace width="0.222em"></mspace><mi>i</mi><mo>→</mo><mi>j</mi><mo>∈</mo><msub><mi>G</mi><mi>b</mi></msub><mo stretchy="false" form="postfix">}</mo></mrow><mrow><mi>#</mi><mo stretchy="false" form="prefix">{</mo><mi>b</mi><mo>:</mo><mspace width="0.222em"></mspace><mi>i</mi><mo>,</mo><mi>j</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">之间有边</mtext><mo stretchy="false" form="postfix">}</mo></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>d</mi><mrow><mi>i</mi><mo>→</mo><mi>j</mi></mrow></msub><mo>+</mo><msub><mi>d</mi><mrow><mi>j</mi><mo>→</mo><mi>i</mi></mrow></msub><mo>=</mo><mn>1</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">d_{i\to j}=\frac{\#\{b:\ i\to j\in G_b\}}{\#\{b:\ i,j\ \text{之间有边}\}},\qquad d_{i\to j}+d_{j\to i}=1.</annotation></semantics></math>
+它是一个条件比例，衡量方向判断的一致程度，<strong>不是因果效应的大小</strong>。</p>
+</div>
+<p>阈值
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+可以人为指定，也可以用 Scutari 与 Nagarajan（2013, <em>Artificial
+Intelligence in
+Medicine</em>）的方法估计：选取使“观测到的边强度的经验分布”与“理想情况下强度只取
+0 或 1 的渐近分布”之间
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>L</mi><mn>1</mn></msub><annotation encoding="application/x-tex">L_1</annotation></semantics></math>
+距离最小的阈值；<code>averaged.network()</code>
+默认使用由强度估计自动算出的阈值。</p>
+<p>阅读平均网络的图时要先看边的粗细表示什么。McNally 等（2017）正文的
+DAG
+图中，粗细表示<strong>方向概率</strong>；补充材料中另一张图的粗细表示该边的
+BIC
+值大小，即它对模型拟合的重要性。前者回答“方向有多确定”，后者回答“这条依赖对拟合有多重要”。</p>
+<h3
+id="马尔可夫等价方向为什么常常定不下来">马尔可夫等价：方向为什么常常定不下来</h3>
+<div class="callout-def">
+<p><strong>马尔可夫等价</strong>：蕴含同一组条件独立关系的 DAG
+互相等价。Verma 与 Pearl（1990）证明，两个 DAG
+马尔可夫等价，当且仅当它们<strong>骨架相同、v 结构相同</strong>（v
+结构即
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>→</mo><mi>C</mi><mo>←</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A\to C\leftarrow B</annotation></semantics></math>
+且
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+不相邻）。一个等价类可以用<strong>部分有向图</strong>（CPDAG）表示：类内所有
+DAG 方向一致的边画成箭头（“被迫定向”），可以翻转的边画成无向边。</p>
+</div>
+<p>仅凭观测数据，任何打分或检验方法最多只能识别到等价类。等价的 DAG
+有相同的似然和参数个数，BIC
+完全相同。对于等价类中可以翻转的边，爬山最终选哪个方向取决于搜索路径和随机起点，而不是数据；在
+bootstrap 中，这类边的方向概率会在 0.5 附近摇摆。</p>
+<p>例如三个症状
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>−</mo><mi>B</mi><mo>−</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">A - B - C</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+与
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>
+不直接相连。若数据显示
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>⟂</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">A\perp C</annotation></semantics></math>，但给定
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+后二者相关，唯一相容的结构是
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>→</mo><mi>B</mi><mo>←</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">A\to B\leftarrow C</annotation></semantics></math>，两个箭头都被迫定向；若数据显示
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>⟂</mo><mi>C</mi><mo>∣</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A\perp C\mid B</annotation></semantics></math>，则
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>→</mo><mi>B</mi><mo>→</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">A\to B\to C</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>←</mo><mi>B</mi><mo>←</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">A\leftarrow B\leftarrow C</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>←</mo><mi>B</mi><mo>→</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">A\leftarrow B\to C</annotation></semantics></math>
+三者等价，两条边的方向都无法识别。所以，“某症状位于 DAG
+顶端、驱动下游症状”这类结论，只有当通往下游的边由 v 结构（或由 v
+结构推出的定向规则）强制定向时，才有数据上的依据。</p>
+<p>打破等价需要干预：固定一个变量后，它的上游不再随之变化，而下游会变（基因调控网络中的讨论见<a
+href="gene-network-inference.bayesian-networks.html">马尔可夫等价与方向的可识别性</a>）。症状研究中对应的是针对单个症状的随机化干预（见<a
+href="symptom-networks.network-intervention.html">网络干预分析</a>）。</p>
+<h3 id="在横断面症状数据上使用-dag-的前提">在横断面症状数据上使用 DAG
+的前提</h3>
+<ol type="1">
+<li><strong>没有遗漏的共同原因</strong>：创伤严重程度、人格特质、躯体疾病等未测变量若同时影响多个症状，DAG
+会把它们造成的依赖画成症状之间的箭头。量表只覆盖部分症状时（例如用
+DSM-IV 条目而缺少 DSM-5 新增的症状），这一前提更难满足。</li>
+<li><strong>没有反馈环</strong>：DAG 不允许
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>→</mo><mi>B</mi><mo>→</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">A\to B\to A</annotation></semantics></math>。网络理论的核心恰恰是症状之间的相互强化（失眠与疲乏、疲乏与情绪低落互为因果）。用
+DAG 分析一个按理论应当含反馈的系统，本身就是一种近似。</li>
+<li><strong>样本独立、因果结构同质</strong>：每人一次观测，人与人相互独立，而且所有人共享同一个因果结构。若不同亚组的因果方向不同，平均网络可能不对应任何一个人（与<a
+href="symptom-networks.temporal-networks.html">个体内与个体间</a>的问题同源）。</li>
+<li><strong>忠实性与分布设定</strong>：连续或近似连续的条目常用线性高斯
+BN，有序条目也可以作为多项分布变量处理；分布设定不同，学到的结构可能不同。</li>
+<li><strong>没有按结果选样</strong>：按总分或诊断筛选样本会引入 Berkson
+偏倚（见上文 d-分离）。</li>
+</ol>
+<div class="callout-warn">
+<p><strong>常见误读</strong></p>
+<ul>
+<li><strong>“箭头就是因果”</strong>：箭头只是在上述前提下与数据相容的方向，而等价类内部的方向本来就不可识别。较稳妥的写法是：“在本样本的
+bootstrap 平均 DAG 中，A → B 的方向在 X% 含该边的网络中出现。”</li>
+<li><strong>“细边表示弱的因果作用”</strong>：在按方向概率画粗细的图中，细边表示<strong>方向不确定</strong>。两个症状若互为因果，DAG
+无法表示这种反馈，重抽样中两个方向都会经常出现，方向概率接近
+50%，图上只剩一条细边；McNally 等（2017）指出，“生理反应 →
+惊跳”这样的细边可能意味着双向作用。方向不可识别（处在同一等价类中）或信号太弱也会产生同样的细边。</li>
+<li><strong>“位于顶端的症状就是干预靶点”</strong>：层级由一串方向判断累积而成，其中任何一条方向概率接近
+0.5 的边翻转，层级就会改变；能否作为靶点，仍需干预研究检验。</li>
+<li><strong>“跑一次就够了”</strong>：单次爬山的结果依赖起点和随机数。McNally
+等报告，DAG
+结果在不同操作系统之间、甚至同一操作系统的不同版本之间有所不同，建议固定计算环境、报告随机种子与软件版本，并以
+bootstrap 平均网络为准。</li>
+<li><strong>“DAG 比 GGM 更接近真相”</strong>：DAG 用到的数据信息与 GGM
+相同（都是条件独立关系），多出来的方向来自额外的假设。两者不一致时，应先检查对撞结构、遗漏变量和反馈环，而不是默认相信其中一个。</li>
+</ul>
+</div>
+<div class="callout-bio">
+<p><strong>例：儿童期性侵犯经历者的 PTSD 症状
+DAG</strong>。McNally、Heeren 与 Robinaugh（2017, <em>European Journal
+of Psychotraumatology</em>）分析了 179 名报告儿童期性侵犯经历的成人的 17
+个 DSM-IV PTSD 症状（统一为 0–3 分）。先估计的 GGM
+中，对创伤提示物的生理反应、创伤相关噩梦和兴趣丧失的中心性较高，但介数、接近与强度中心性的
+CS 系数分别只有 0.13、0.05 与 0.13，都低于
+0.25，中心性排序不宜解读（见<a
+href="symptom-networks.stability.html">抽样不确定性</a>）。DAG 分析使用
+165 名无缺失数据者：bnlearn 爬山算法配 BIC
+打分，并做随机重启与扰动；重抽 10,000 个 bootstrap 样本，用 Scutari 与
+Nagarajan 的方法确定保留边的阈值，某方向在至少 51%
+的网络中出现才画出箭头。平均网络中，对创伤提示物的生理反应位于最上游，直接指向“遇到提示物时心烦”、闪回、噩梦、回避相关活动、过度惊跳和兴趣丧失；与他人疏离、睡眠困难和情感麻木位于下游。作者据此提出“对创伤提示物的生理与情绪反应可能驱动其他症状”的假说，同时列出局限：DAG
+不能表示反馈，细边可能代表隐藏的双向关系，但靠细边推测反馈的办法发现不了长度大于
+2 的环；结果在不同操作系统之间有差异。</p>
+</div>
+</section><section class="block related-box"><h2>继续阅读</h2><ul><li>交互可视化：<a href="lab.html#symptom">相关与偏相关症状网络</a></li><li>代码示例：<a href="ex-symptom-networks-0.html">相关网络与偏相关网络</a>、<a href="ex-symptom-networks-1.html">强度中心性与预期影响</a>、<a href="ex-symptom-networks-2.html">中心性稳定性——简化版病例删除 bootstrap</a>、<a href="ex-symptom-networks-3.html">EBICglasso——图形 LASSO 加 EBIC 选择惩罚参数</a></li><li>论文精读：<a href="paper-freeman1977_betweenness.html">一组基于“介于性”的中心性度量</a>、<a href="paper-borsboom2013_psychopathology.html">网络分析：理解精神病理结构的整合性方法</a>、<a href="paper-epskamp2018_accuracy.html">心理网络的估计及其准确性：教程</a>、<a href="paper-robinaugh2020_decade.html">心理病理学的网络方法：2008–2018 年文献综述与未来研究议程</a></li></ul></section><nav class="pager"><a href="symptom-networks.dependence-vs-causation.html"><small>上一页</small>横断面统计依赖与因果作用</a><a href="symptom-networks.centrality.html"><small>下一页</small>症状中心性及其解释</a></nav></article><aside class="toc" data-auto aria-label="本页目录"><b>本页目录</b></aside></div></main></div><div class="nav-scrim" hidden></div><footer class="site"><div><b>生物医学网络科学</b><span>Biomedical Network Science</span><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="about.html">关于本站</a></div></footer><script src="assets/js/site.js?v=f9da7610"></script></body></html>

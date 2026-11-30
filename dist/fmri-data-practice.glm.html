@@ -1,0 +1,119 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>一般线性模型与组水平推断 · fMRI 数据与脑网络分析实践 · 生物医学网络科学</title><meta name="description" content="fMRI 数据与脑网络分析实践 · 一般线性模型与组水平推断"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Serif+SC:wght@600;700&display=swap"><link rel="stylesheet" href="assets/css/site.css?v=27b56190"><script>try{var t=localStorage.getItem("bcna:theme");if(t)document.documentElement.setAttribute("data-theme",JSON.parse(t))}catch(e){}</script></head><body class="dom-brain"><header class="topbar"><div class="topbar-inner"><button class="menu-btn" type="button" aria-label="打开知识目录" aria-expanded="false">☰ 目录</button><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" opacity=".55"><line x1="6" y1="7" x2="18" y2="5"/><line x1="6" y1="7" x2="13" y2="19"/><line x1="18" y1="5" x2="13" y2="19"/><line x1="18" y1="5" x2="22" y2="15"/><line x1="13" y1="19" x2="22" y2="15"/></g><circle cx="6" cy="7" r="3" fill="#3047c2"/><circle cx="18" cy="5" r="2.4" fill="#3047c2"/><circle cx="13" cy="19" r="4" fill="#d9661f"/><circle cx="22" cy="15" r="2.2" fill="#3047c2"/></svg><span>生物医学网络科学<small>Biomedical Network Science</small></span></a><nav class="topnav" aria-label="主导航"><a href="index.html">首页</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html" aria-current="page">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a></nav><form class="top-search" action="search.html" role="search"><input type="search" name="q" placeholder="搜索概念、算法、论文…" aria-label="站内搜索"></form><button class="theme-btn" type="button" aria-label="切换深浅色">◐</button></div></header><div class="shell"><nav class="rail tree" aria-label="知识体系"><details class="dom-theory"><summary>网络基础理论</summary><ol><li><a href="d-theory.html">领域概览</a></li><li><a href="network-basics.html" data-lec="L01">复杂系统与网络的数学表示</a></li><li><a href="network-metrics.html" data-lec="L02">网络结构指标与随机图</a></li><li><a href="network-models.html" data-lec="L03">小世界与无标度网络模型</a></li><li><a href="community-structure.html" data-lec="L04">社团结构与社区发现</a></li><li><a href="degree-correlations.html">度相关性与网络结构的高阶统计</a></li><li><a href="network-construction.html">网络构建与统计验证</a></li></ol></details><details class="dom-dynamics"><summary>网络动力学与控制</summary><ol><li><a href="d-dynamics.html">领域概览</a></li><li><a href="spreading.html" data-lec="L05">网络上的传播与免疫</a></li><li><a href="synchronization.html" data-lec="L06">同步与协同动力学</a></li><li><a href="robustness.html">网络鲁棒性、渗流与级联失效</a></li><li><a href="controllability.html" data-lec="L07">网络可控性与稳定性</a></li></ol></details><details class="dom-brain" open><summary>脑网络与连接组</summary><ol><li><a href="d-brain.html">领域概览</a></li><li><a href="brain-connectome.html" data-lec="L09">脑连接组：结构与功能连接</a></li><li><a href="dynamic-brain-networks.html" data-lec="L10">动态功能连接与多层脑网络</a></li><li><a href="fmri-data-practice.html" data-lec="L17">fMRI 数据与脑网络分析实践</a><ol class="sub"><li><a href="fmri-data-practice.bold-signal.html"><span class="n">01</span>BOLD 信号与神经血管耦合</a></li><li><a href="fmri-data-practice.hrf-design.html"><span class="n">02</span>血流动力学响应与实验设计</a></li><li><a href="fmri-data-practice.glm.html" aria-current="page"><span class="n">03</span>一般线性模型与组水平推断</a></li><li><a href="fmri-data-practice.task-rest-naturalistic.html"><span class="n">04</span>任务态、静息态与自然观影</a></li><li><a href="fmri-data-practice.preprocessing-pipeline.html"><span class="n">05</span>预处理流程</a></li><li><a href="fmri-data-practice.motion-denoising.html"><span class="n">06</span>头动与去噪</a></li><li><a href="fmri-data-practice.data-formats.html"><span class="n">07</span>数据格式：DICOM、NIfTI 与 BIDS</a></li><li><a href="fmri-data-practice.tool-ecosystem.html"><span class="n">08</span>分析工具生态</a></li><li><a href="fmri-data-practice.nilearn-pipeline.html"><span class="n">09</span>从 4D 影像到连接矩阵</a></li><li><a href="fmri-data-practice.group-inference-pitfalls.html"><span class="n">10</span>组间比较与预测建模的统计陷阱</a></li><li><a href="fmri-data-practice.open-data.html"><span class="n">11</span>公开数据资源与使用规范</a></li><li><a href="fmri-data-practice.methods-reporting.html"><span class="n">12</span>方法部分怎么写</a></li><li><a href="fmri-data-practice.derivations.html"><span class="n">13</span>数学推导与算法</a></li><li><a href="fmri-data-practice.frontiers.html"><span class="n">14</span>研究前沿与开放问题</a></li><li><a href="fmri-data-practice.biomedical.html"><span class="n">15</span>生物医学应用</a></li><li><a href="fmri-data-practice.limitations.html"><span class="n">16</span>适用范围与常见误用</a></li></ol></li></ol></details><details class="dom-symptom"><summary>症状网络与网络精神病学</summary><ol><li><a href="d-symptom.html">领域概览</a></li><li><a href="symptom-networks.html" data-lec="L11">症状网络与网络精神病学</a></li></ol></details><details class="dom-molecular"><summary>分子网络与基因调控</summary><ol><li><a href="d-molecular.html">领域概览</a></li><li><a href="molecular-networks.html" data-lec="L12">生物分子网络与拓扑特征</a></li><li><a href="gene-network-inference.html" data-lec="L13">基因调控网络推断与共表达分析</a></li></ol></details><details class="dom-medicine"><summary>网络医学与药物网络</summary><ol><li><a href="d-medicine.html">领域概览</a></li><li><a href="network-medicine.html" data-lec="L14">疾病模块、网络邻近度与药物重定位</a></li></ol></details><details class="dom-methods"><summary>计算方法与研究规范</summary><ol><li><a href="d-methods.html">领域概览</a></li><li><a href="analysis-workflow.html" data-lec="L08">网络分析流程与 NetworkX 实践</a></li><li><a href="reproducible-research.html" data-lec="L15">研究问题、可复现分析与敏感性分析</a></li><li><a href="reporting-frontiers.html" data-lec="L16">结果呈现与研究前沿</a></li></ol></details><div class="tree-links"><a href="index.html">首页</a><a href="lab.html">可视化实验室</a><a href="code.html">计算方法与代码库</a><a href="papers.html">文献知识库</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="search.html">站内搜索</a><a href="about.html">关于本站</a></div></nav><main id="main"><div class="lec-grid"><article style="min-width:0"><header class="doc-head"><nav class="crumb"><a href="d-brain.html">脑网络与连接组</a> <span class="sep">/</span> <a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a></nav><div class="eyebrow" style="margin-top:14px"><b>fMRI 数据与脑网络分析实践</b><span>03 / 16</span></div><h1>一般线性模型与组水平推断</h1><dl class="doc-meta"><div><dt>所属专题</dt><dd><a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a></dd></div><div><dt>阅读</dt><dd>约 4 分钟</dd></div></dl></header><section class="block prose" id="notes"><p>任务态 fMRI 分析的核心是<strong>一般线性模型</strong>（general linear
+model, GLM）。对每个体素，把
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+个时间点的信号写成</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>X</mi><mi>β</mi><mo>+</mo><mi>ε</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>y</mi><mo>∈</mo><msup><mi mathvariant="double-struck">ℝ</mi><mi>T</mi></msup><mo>,</mo><mspace width="0.222em"></mspace><mi>X</mi><mo>∈</mo><msup><mi mathvariant="double-struck">ℝ</mi><mrow><mi>T</mi><mo>×</mo><mi>p</mi></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">y=X\beta+\varepsilon,\qquad y\in\mathbb R^{T},\ X\in\mathbb R^{T\times p}.</annotation></semantics></math></p>
+<p>设计矩阵
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+的每一列是一个回归量：各实验条件的预测响应（刺激序列卷积 HRF）、HRF
+导数、头动参数等混杂变量、低频漂移项和常数项。Friston 等（1994, <em>Hum
+Brain Mapp</em>）把这一框架引入功能成像，形成了“统计参数图”（statistical
+parametric
+mapping）的分析范式：对每个体素分别拟合一次，几万到几十万个体素就得到一张全脑统计图。</p>
+<h3 id="估计与对比">估计与对比</h3>
+<p>普通最小二乘（OLS）估计为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msup><mi>X</mi><mi>⊤</mi></msup><mi>X</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>1</mn></mrow></msup><msup><mi>X</mi><mi>⊤</mi></msup><mi>y</mi></mrow><annotation encoding="application/x-tex">\hat\beta=(X^\top X)^{-1}X^\top y</annotation></semantics></math>。检验“条件
+A 的响应大于条件 B”，用对比向量
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>（如
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mo stretchy="false" form="prefix">[</mo><mn>1</mn><mo>,</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>0</mn><mo>,</mo><mi>…</mi><msup><mo stretchy="false" form="postfix">]</mo><mi>⊤</mi></msup></mrow><annotation encoding="application/x-tex">c=[1,-1,0,\dots]^\top</annotation></semantics></math>）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><msup><mi>c</mi><mi>⊤</mi></msup><mover><mi>β</mi><mo accent="true">̂</mo></mover></mrow><msqrt><mrow><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><mspace width="0.167em"></mspace><msup><mi>c</mi><mi>⊤</mi></msup><mo stretchy="false" form="prefix">(</mo><msup><mi>X</mi><mi>⊤</mi></msup><mi>X</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>c</mi></mrow></msqrt></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><mo>=</mo><mfrac><msup><mrow><mo stretchy="true" form="prefix">‖</mo><mi>y</mi><mo>−</mo><mi>X</mi><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo stretchy="true" form="postfix">‖</mo></mrow><mn>2</mn></msup><mrow><mi>T</mi><mo>−</mo><mi>p</mi></mrow></mfrac><mo>,</mo></mrow><annotation encoding="application/x-tex">t=\frac{c^\top\hat\beta}{\sqrt{\hat\sigma^2\,c^\top (X^\top X)^{-1}c}},\qquad \hat\sigma^2=\frac{\lVert y-X\hat\beta\rVert^2}{T-p},</annotation></semantics></math></p>
+<p>在误差独立同分布的正态假设下服从自由度
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">T-p</annotation></semantics></math>
+的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+分布。几个实践要点：</p>
+<ul>
+<li><strong>β 的含义取决于缩放</strong>：nilearn 的
+<code>signal_scaling</code>
+默认把信号换算成相对均值的百分比变化，跨研究比较 β
+前要确认缩放方式。</li>
+<li><strong>共线性抬高方差</strong>：两个条件的回归量高度相关（如刺激紧接反应）时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>c</mi><mi>⊤</mi></msup><mo stretchy="false" form="prefix">(</mo><msup><mi>X</mi><mi>⊤</mi></msup><mi>X</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>c</mi></mrow><annotation encoding="application/x-tex">c^\top(X^\top X)^{-1}c</annotation></semantics></math>
+变大，对比几乎无法估计。</li>
+<li><strong>混杂回归量放进同一个模型</strong>：头动参数让与头动同步的信号变化由它们“吸收”；但若头动与任务同步（如说话），也会吸收一部分任务效应。</li>
+</ul>
+<h3 id="时间自相关与预白化">时间自相关与预白化</h3>
+<p>fMRI
+噪声在时间上是自相关的（低频漂移、生理节律、缓慢的神经波动），残差并不独立。OLS
+估计仍然无偏，但
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><msup><mi>c</mi><mi>⊤</mi></msup><mo stretchy="false" form="prefix">(</mo><msup><mi>X</mi><mi>⊤</mi></msup><mi>X</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>c</mi></mrow><annotation encoding="application/x-tex">\hat\sigma^2 c^\top(X^\top X)^{-1}c</annotation></semantics></math>
+不再是
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>c</mi><mi>⊤</mi></msup><mover><mi>β</mi><mo accent="true">̂</mo></mover></mrow><annotation encoding="application/x-tex">c^\top\hat\beta</annotation></semantics></math>
+方差的正确估计；当任务回归量变化缓慢（如组块设计）而噪声正自相关时，方差被低估，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+值虚高。代码示例中，在 AR(1) 噪声（系数
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>φ</mi><annotation encoding="application/x-tex">\varphi</annotation></semantics></math>）上模拟无激活的体素：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>φ</mi><mo>=</mo><mn>0.3</mn></mrow><annotation encoding="application/x-tex">\varphi=0.3</annotation></semantics></math>
+时 OLS 在名义 5% 水平下的假阳性率为
+14.2%，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>φ</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\varphi=0.5</annotation></semantics></math>
+时为 24.2%；用残差估计
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>φ</mi><annotation encoding="application/x-tex">\varphi</annotation></semantics></math>
+后<strong>预白化</strong>，假阳性率回到
+6%–7%。这两个数字可以用一个近似公式预先算出（见<a
+href="fmri-data-practice.derivations.html">数学推导与算法</a>）。</p>
+<p>各软件的处理方式不同：SPM 用 ReML 估计全脑共享的 AR(1)
+加白噪声模型；FSL 的 FILM
+在高通滤波后估计每个体素的自相关并做空间平滑后预白化（Woolrich 等, 2001,
+<em>NeuroImage</em>
+比较了各种估计方法，发现这样可把偏差降到接近零）；nilearn 的
+<code>FirstLevelModel</code> 默认
+<code>noise_model="ar1"</code>，把体素按 AR 系数分箱后预白化。</p>
+<h3 id="从个体到组">从个体到组</h3>
+<p>单个被试的 GLM
+称为<strong>一级分析</strong>，得到每人一张对比图。要回答“人群中这个区域是否参与该任务”，需要<strong>二级分析</strong>：把所有被试的对比图作为因变量，做单样本
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+检验、组间比较或带协变量的回归，被试被视为随机效应。</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> nilearn.glm.first_level <span class="im">import</span> FirstLevelModel</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> nilearn.glm.second_level <span class="im">import</span> SecondLevelModel</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> nilearn.glm <span class="im">import</span> threshold_stats_img</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co"># 一级：每个被试一个模型（bold_imgs、events_list、confounds_list 为各被试的数据）</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>con_imgs <span class="op">=</span> []</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> bold, events, conf <span class="kw">in</span> <span class="bu">zip</span>(bold_imgs, events_list, confounds_list):</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    flm <span class="op">=</span> FirstLevelModel(t_r<span class="op">=</span><span class="fl">2.0</span>, hrf_model<span class="op">=</span><span class="st">&quot;spm + derivative&quot;</span>,</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>                          drift_model<span class="op">=</span><span class="st">&quot;cosine&quot;</span>, high_pass<span class="op">=</span><span class="fl">0.01</span>,</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>                          noise_model<span class="op">=</span><span class="st">&quot;ar1&quot;</span>, smoothing_fwhm<span class="op">=</span><span class="dv">6</span>)</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>    flm <span class="op">=</span> flm.fit(bold, events<span class="op">=</span>events, confounds<span class="op">=</span>conf)</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>    con_imgs.append(flm.compute_contrast(<span class="st">&quot;task&quot;</span>, output_type<span class="op">=</span><span class="st">&quot;effect_size&quot;</span>))</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co"># 二级：单样本 t 检验（截距），FDR 控制</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>design <span class="op">=</span> pd.DataFrame({<span class="st">&quot;intercept&quot;</span>: [<span class="dv">1</span>] <span class="op">*</span> <span class="bu">len</span>(con_imgs)})</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>slm <span class="op">=</span> SecondLevelModel().fit(con_imgs, design_matrix<span class="op">=</span>design)</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>z_map <span class="op">=</span> slm.compute_contrast(<span class="st">&quot;intercept&quot;</span>, output_type<span class="op">=</span><span class="st">&quot;z_score&quot;</span>)</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>thr_map, z_thr <span class="op">=</span> threshold_stats_img(z_map, alpha<span class="op">=</span><span class="fl">0.05</span>, height_control<span class="op">=</span><span class="st">&quot;fdr&quot;</span>,</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>                                     cluster_threshold<span class="op">=</span><span class="dv">0</span>, two_sided<span class="op">=</span><span class="va">True</span>)</span></code></pre></div>
+<p>这段代码在 nilearn 0.13.0 与 0.14.1 上用模拟影像（8 名“被试”，一个 27
+体素的激活块）运行核对过：FDR 阈值约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>3.24</mn></mrow><annotation encoding="application/x-tex">z=3.24</annotation></semantics></math>，检出
+28 个体素。</p>
+<h3 id="多重比较">多重比较</h3>
+<p>全脑数万次检验，不校正就会有成千上万个假阳性。常用的控制方式：</p>
+<ul>
+<li><strong>族错误率</strong>（FWE）：Bonferroni（过于保守，因为相邻体素高度相关）、高斯随机场理论、置换检验（Nichols
+&amp; Holmes, 2002, <em>Hum Brain Mapp</em>）；</li>
+<li><strong>错误发现率</strong>（FDR）：控制被宣布显著的结果中假发现的期望比例（Genovese
+等, 2002, <em>NeuroImage</em> 把 Benjamini–Hochberg
+方法引入神经影像；推导见<a
+href="fmri-data-practice.derivations.html">数学推导与算法</a>）；</li>
+<li><strong>团块水平推断</strong>：先用一个初始阈值（cluster-defining
+threshold, CDT）得到连通的团块，再按团块大小判断显著性；TFCE（Smith
+&amp; Nichols, 2009, <em>NeuroImage</em>）避免了人为选择初始阈值。</li>
+</ul>
+<div class="callout-warn">
+<p><strong>团块推断的初始阈值不能太宽。</strong> Eklund 等（2016,
+<em>PNAS</em>）用真实静息态数据构造约 300 万次“无效应”的随机组分析，发现
+SPM、FSL、AFNI 的参数法团块推断的实际族错误率远高于名义的
+5%，主要原因是空间自相关函数不符合假定的高斯形状，而非参数的置换检验能给出名义水平。Woo
+等（2014, <em>NeuroImage</em>）调查了 814 篇 fMRI 论文，发现
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>&lt;</mo><mn>0.01</mn></mrow><annotation encoding="application/x-tex">p&lt;0.01</annotation></semantics></math>
+这类宽松初始阈值普遍存在，且选择主要由软件默认值决定，建议把
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>&lt;</mo><mn>0.001</mn></mrow><annotation encoding="application/x-tex">p&lt;0.001</annotation></semantics></math>
+作为初始阈值的下限。团块显著只说明“团块内某处有信号”，不能说团块中每个位置都显著。</p>
+</div>
+<div class="callout-bio">
+<p><strong>任务态 fMRI 的个体信度有限。</strong> Elliott 等（2020,
+<em>Psychol Sci</em>）对 90 个实验（1008
+人）做荟萃分析，任务激活的平均组内相关系数（ICC）只有 0.397；HCP 与
+Dunedin 研究中 11 种常用任务的先验脑区激活，ICC 在 0.067–0.485
+之间。组水平稳定的激活图，不等于能可靠地区分个体——用于个体差异或生物标志物研究时必须先评估信度。</p>
+</div>
+</section><section class="block related-box"><h2>继续阅读</h2><ul><li>代码示例：<a href="ex-fmri-data-practice-0.html">双伽马 HRF 与刺激卷积——组块设计和事件相关设计的预测响应</a>、<a href="ex-fmri-data-practice-1.html">GLM 的最小二乘估计、对比 t 值，以及忽略自相关的代价</a>、<a href="ex-fmri-data-practice-2.html">由头动参数计算帧位移 FD、DVARS 与 scrubbing 时间掩膜</a>、<a href="ex-fmri-data-practice-3.html">混杂回归是投影——滤波与回归的顺序为什么重要</a></li><li>论文精读：<a href="paper-gorgolewski2016_bids.html">脑影像数据结构：组织与描述神经影像实验数据的格式</a>、<a href="paper-esteban2019_fmriprep.html">fMRIPrep：稳健的功能磁共振预处理流程</a></li></ul></section><nav class="pager"><a href="fmri-data-practice.hrf-design.html"><small>上一页</small>血流动力学响应与实验设计</a><a href="fmri-data-practice.task-rest-naturalistic.html"><small>下一页</small>任务态、静息态与自然观影</a></nav></article><aside class="toc" data-auto aria-label="本页目录"><b>本页目录</b></aside></div></main></div><div class="nav-scrim" hidden></div><footer class="site"><div><b>生物医学网络科学</b><span>Biomedical Network Science</span><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="about.html">关于本站</a></div></footer><script src="assets/js/site.js?v=f9da7610"></script></body></html>

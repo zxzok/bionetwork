@@ -1123,6 +1123,513 @@
      "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L6-14.mp4"
     }
    ]
+  },
+  {
+   "n": 7,
+   "title": "脑网络构建与分析",
+   "en": "Building and analysing brain networks",
+   "dek": "从定义节点和边开始构建脑网络：脑图谱、结构/功能/有效连接、阈值、高阶网络，以及小世界、模块、枢纽与疾病中的脑网络。",
+   "topics": [
+    "brain-connectome",
+    "dynamic-brain-networks"
+   ],
+   "episodes": [
+    {
+     "id": "L7-01",
+     "ep": 1,
+     "title": "大脑是一张网络",
+     "full_title": "大脑是一张网络",
+     "ppt": "4–9",
+     "content": "连接组与脑的“接线图”；人类连接组计划的数据；脑网络分析的基本框架（定义节点 → 定义边 → 构网 → 指标 → 统计与解释）；与前面图论、模型、社团、控制内容的衔接",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L7-02",
+     "ep": 2,
+     "title": "定义节点：电极、图谱与脑网络组图谱",
+     "full_title": "定义节点：电极、图谱与脑网络组图谱",
+     "ppt": "10–15",
+     "content": "脑电/脑磁以电极或源空间为节点；影像数据用脑图谱划分脑区；脑网络组图谱（Brainnetome，246个亚区，按连接模式划分）；AAL、Harvard–Oxford、Schaefer、HCP-MMP 等常用图谱的划分依据与区数",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L7-03",
+     "ep": 3,
+     "title": "节点尺度与数据驱动分区",
+     "full_title": "节点尺度与数据驱动分区",
+     "ppt": "16–17",
+     "content": "ICA 成分与体素作节点；分区数改变密度、聚类系数、路径长度等指标；跨研究比较时必须固定图谱与尺度",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L7-04",
+     "ep": 4,
+     "title": "三类连接：结构、功能、有效",
+     "full_title": "三类连接：结构、功能、有效",
+     "ppt": "18–21",
+     "content": "结构连接：弥散成像与纤维追踪；功能连接：BOLD 时间序列的统计依赖；有效连接：方向与因果作用",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L7-05",
+     "ep": 5,
+     "title": "相关、偏相关与四种网络",
+     "full_title": "相关、偏相关与四种网络",
+     "ppt": "22–23",
+     "content": "相关与偏相关的区别（直接与间接关联）；有向/无向 × 加权/二值四种网络",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L7-06",
+     "ep": 6,
+     "title": "稀疏化与阈值：从矩阵到网络",
+     "full_title": "稀疏化与阈值：从矩阵到网络",
+     "ppt": "24–29",
+     "content": "绝对阈值与比例阈值；负相关与全局信号回归；有向网络与有效连接；个体网络与组水平网络；构建脑网络的六个决定",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L7-07",
+     "ep": 7,
+     "title": "高阶脑网络：超图、动态连接与多层网络",
+     "full_title": "高阶脑网络：超图、动态连接与多层网络",
+     "ppt": "30–38",
+     "content": "超图：一条超边连多个脑区及其构建方法；滑动窗口动态功能连接与窗长的影响；动态“脑状态”；多层脑网络的三种用法",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L7-08",
+     "ep": 8,
+     "title": "脑网络拓扑：小世界、模块与枢纽",
+     "full_title": "脑网络拓扑：小世界、模块与枢纽",
+     "ppt": "39–44",
+     "content": "先与零模型比较；小世界：分离与整合；功能模块；地方枢纽与连接者枢纽（参与系数）",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L7-09",
+     "ep": 9,
+     "title": "富人俱乐部、连线经济与动手“体检”",
+     "full_title": "富人俱乐部、连线经济与动手“体检”",
+     "ppt": "45–47",
+     "content": "富人俱乐部系数与归一化；连线代价与网络经济性；用 Python 给一张模拟脑网络计算全套图指标",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L7-10",
+     "ep": 10,
+     "title": "脑网络与疾病",
+     "full_title": "脑网络与疾病",
+     "ppt": "48–54",
+     "content": "疾病常常“打击”枢纽；阿尔茨海默病、精神分裂症（失连接假说）、抑郁症（网络失衡与治疗靶点）、癫痫（致痫网络）中的脑网络发现",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L7-11",
+     "ep": 11,
+     "title": "机器学习、可控性与常见陷阱",
+     "full_title": "机器学习、可控性与常见陷阱",
+     "ppt": "55–60",
+     "content": "以连接组为特征的预测与分类；脑网络的可控性；阈值、图谱、头动与多重比较等常见陷阱；本讲小结、课堂小测与课后任务",
+     "points": "",
+     "ready": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "脑影像数据与脑网络实践",
+   "en": "Brain imaging data in practice",
+   "dek": "从扫描仪到连接矩阵：BOLD 信号与 GLM、预处理与头动、DICOM/NIfTI/BIDS、fMRIPrep 与 nilearn，以及组间比较和分类中的统计陷阱。",
+   "topics": [
+    "fmri-data-practice",
+    "brain-connectome"
+   ],
+   "episodes": [
+    {
+     "id": "L8-01",
+     "ep": 1,
+     "title": "BOLD 信号从何而来",
+     "full_title": "BOLD 信号从何而来",
+     "ppt": "5–8",
+     "content": "fMRI 测量的是血氧水平依赖信号；神经活动 → 血流与血容量变化 → 脱氧血红蛋白浓度下降 → 信号升高；血流动力学响应函数（HRF）的形状与时间尺度",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L8-02",
+     "ep": 2,
+     "title": "任务设计与一般线性模型",
+     "full_title": "任务设计与一般线性模型",
+     "ppt": "9–14",
+     "content": "组块设计与事件相关设计；刺激序列与 HRF 卷积得到预测响应；GLM 的设计矩阵、参数估计与对比；从个体到组的统计推断；任务态与静息态",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L8-03",
+     "ep": 3,
+     "title": "预处理与头动",
+     "full_title": "预处理与头动",
+     "ppt": "15–17",
+     "content": "预处理流程总览（时间层校正、头动校正、配准、标准化、平滑、去混杂、滤波）；每一步解决什么问题；头动是功能连接的头号混杂",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L8-04",
+     "ep": 4,
+     "title": "分析工具与 DPABI",
+     "full_title": "分析工具与 DPABI",
+     "ppt": "18–19",
+     "content": "SPM、FSL、AFNI、FreeSurfer、fMRIPrep、nilearn 等工具的定位与平台；DPABI 图形界面工具箱的流程",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L8-05",
+     "ep": 5,
+     "title": "DICOM、NIfTI 与 BIDS",
+     "full_title": "DICOM、NIfTI 与 BIDS",
+     "ppt": "20–27",
+     "content": "常见影像文件格式；用 dcm2niix 把 DICOM 转为 NIfTI；NIfTI-1 头文件与仿射矩阵；用 NiBabel 读写；BIDS 的命名规则与目录结构（func 是数据类型，bold 是后缀）",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L8-06",
+     "ep": 6,
+     "title": "从扫描仪到分析：fMRIPrep 工作流",
+     "full_title": "从扫描仪到分析：fMRIPrep 工作流",
+     "ppt": "28–30",
+     "content": "一条完整工作流：DICOM → BIDS → 校验 → fMRIPrep → 去噪与建网；fMRIPrep 的输出与可视化报告；工具推荐清单",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L8-07",
+     "ep": 7,
+     "title": "nilearn 入门与可视化",
+     "full_title": "nilearn 入门与可视化",
+     "ppt": "31–36",
+     "content": "nilearn 能做什么、不能做什么；常用可视化函数；掩膜、平滑、标准化与去混杂的轻量预处理；环境准备（nilearn 0.13–0.14）",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L8-08",
+     "ep": 8,
+     "title": "从 4D 影像到连接矩阵",
+     "full_title": "从 4D 影像到连接矩阵",
+     "ppt": "37–43",
+     "content": "实战路线：获取发育数据集（观看动画电影时的 fMRI，儿童与成人）；选择图谱；提取脑区时间序列；混杂变量与 scrubbing 规则；相关、偏相关与 tangent 连接矩阵",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L8-09",
+     "ep": 9,
+     "title": "可视化、阈值化与图指标",
+     "full_title": "可视化、阈值化与图指标",
+     "ppt": "44–46",
+     "content": "连接矩阵与连接组图；阈值化后转成 NetworkX 图；计算脑网络“体检报告”",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L8-10",
+     "ep": 10,
+     "title": "组间比较与分类中的统计陷阱",
+     "full_title": "组间比较与分类中的统计陷阱",
+     "ppt": "47–50",
+     "content": "逐边 GLM：组别为自变量、平均 FD 为协变量，FDR 校正（控制头动后显著边由 8 条减为 3 条）；儿童/成人分类要报告平衡准确率与多数类基线（平衡准确率 0.65；普通准确率 0.82，基线 0.78）；常见陷阱与检查清单",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L8-11",
+     "ep": 11,
+     "title": "拓展：GLM、解码与方法写作",
+     "full_title": "拓展：GLM、解码与方法写作",
+     "ppt": "51–53",
+     "content": "nilearn 中的一阶与二阶 GLM；多体素模式解码与按 run 分组的交叉验证；方法部分应报告的内容",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L8-12",
+     "ep": 12,
+     "title": "公开数据资源",
+     "full_title": "公开数据资源",
+     "ppt": "54–61",
+     "content": "常用公开数据一览；OpenNeuro 与 BIDS；两类经典问题与对应数据；使用公开数据的规矩；本讲小结、课堂小测与课后任务",
+     "points": "",
+     "ready": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "精神卫生的症状网络分析",
+   "en": "Symptom networks in mental health",
+   "dek": "把精神障碍看成症状之间相互作用的网络：网络理论、EBICglasso 与 Ising 模型、中心性与稳健性检验、研究案例与争议。",
+   "topics": [
+    "symptom-networks"
+   ],
+   "episodes": [
+    {
+     "id": "L9-01",
+     "ep": 1,
+     "title": "从疾病到症状",
+     "full_title": "从疾病到症状",
+     "ppt": "4–9",
+     "content": "网络医学从疾病到症状；什么是症状网络；潜变量模型（共同原因）的传统视角；分类与维度两种观点；被忽略的症状相互作用",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L9-02",
+     "ep": 2,
+     "title": "心理病理学网络理论",
+     "full_title": "心理病理学网络理论",
+     "ppt": "10–14",
+     "content": "网络理论的五条原理；障碍发生的四个阶段；韧性网络与易感网络；障碍是强连接网络的稳定状态",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L9-03",
+     "ep": 3,
+     "title": "相关、偏相关与 EBICglasso",
+     "full_title": "相关、偏相关与 EBICglasso",
+     "ppt": "15–20",
+     "content": "从量表数据到症状网络；相关与偏相关；高斯图模型与 EBICglasso；正则化的效果；读一张 PTSD 症状网络图",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L9-04",
+     "ep": 4,
+     "title": "Ising、混合图模型与贝叶斯网络",
+     "full_title": "Ising、混合图模型与贝叶斯网络",
+     "ppt": "21–24",
+     "content": "二值数据的 Ising 模型与混合数据的 MGM；贝叶斯网络估计方向；马尔可夫假设与有向无环图的局限；几类症状网络模型对比",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L9-05",
+     "ep": 5,
+     "title": "中心性：核心症状、预期影响力与桥症状",
+     "full_title": "中心性：核心症状、预期影响力与桥症状",
+     "ppt": "25–30",
+     "content": "强度、紧密度与介数；核心症状与边缘症状；考虑负边的预期影响力；桥中心性与共病；节点可预测性",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L9-06",
+     "ep": 6,
+     "title": "网络连接性与稳健性检验",
+     "full_title": "网络连接性与稳健性检验",
+     "ppt": "31–34",
+     "content": "全局强度与密度；多米诺骨牌类比；边权的 bootstrap 置信区间；case-dropping 与 CS 系数",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L9-07",
+     "ep": 7,
+     "title": "动手：bootnet 与 Python",
+     "full_title": "动手：bootnet 与 Python",
+     "ppt": "35–36",
+     "content": "用 R 包 bootnet/qgraph 跑完整流程（centralityPlot 用 scale = \"z-scores\"）；用 Python 估计一个小网络",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L9-08",
+     "ep": 8,
+     "title": "案例一：青少年问题性网络使用",
+     "full_title": "案例一：青少年问题性网络使用",
+     "ppt": "37–43",
+     "content": "Chen 网络成瘾量表；症状网络与五个症状簇；整体核心症状；早、中、晚期的核心症状；研究启示与批判性阅读",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L9-09",
+     "ep": 9,
+     "title": "案例二与十年研究进展",
+     "full_title": "案例二与十年研究进展",
+     "ppt": "44–49",
+     "content": "大学生领悟社会支持与焦虑的桥预期影响；症状网络研究十年发展（Robinaugh 等 2020 综述 363 篇文献，研究最多的是抑郁和 PTSD）；PTSD 与共病研究的发现；网络视角的临床意义；症状网络的控制",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L9-10",
+     "ep": 10,
+     "title": "纵向与个体网络：EMA",
+     "full_title": "纵向与个体网络：EMA",
+     "ppt": "50–53",
+     "content": "从横断面到纵向数据；经验取样时间序列的时间网络、同期网络与个体间网络；时间尺度问题",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L9-11",
+     "ep": 11,
+     "title": "异质性、网络比较与可重复性",
+     "full_title": "异质性、网络比较与可重复性",
+     "ppt": "54–58",
+     "content": "平均网络代表谁；网络比较检验（NCT）；跨样本整合与可重复性；与潜变量理论结合；症状严重程度与选择偏差",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L9-12",
+     "ep": 12,
+     "title": "争议与研究检查清单",
+     "full_title": "争议与研究检查清单",
+     "ppt": "59–64",
+     "content": "中心性是不是干预靶点之争；症状网络研究检查清单；展望；本讲小结、课堂小测与课后任务",
+     "points": "",
+     "ready": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "基因调控网络推断",
+   "en": "Gene regulatory network inference",
+   "dek": "从表达数据推断“谁调控谁”：共表达与 WGCNA、互信息与 GENIE3、布尔网络与微分方程、单细胞方法，以及怎样评价推断结果。",
+   "topics": [
+    "gene-network-inference",
+    "molecular-networks"
+   ],
+   "episodes": [
+    {
+     "id": "L10-01",
+     "ep": 1,
+     "title": "基因表达调控与 GRN",
+     "full_title": "基因表达调控与 GRN",
+     "ppt": "4–12",
+     "content": "从中心法则到基因表达调控；基因调控网络的定义；转录因子与顺式调控元件；枢纽、模块、度分布与稀疏性等拓扑特征；为什么研究 GRN；推断问题：从表达矩阵到网络",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L10-02",
+     "ep": 2,
+     "title": "推断用的数据",
+     "full_title": "推断用的数据",
+     "ppt": "13–19",
+     "content": "五类数据；表达矩阵与“大 p 小 n”；群体与单细胞转录组；TF 结合与染色质开放数据；扰动与时间序列；推断方法地图",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L10-03",
+     "ep": 3,
+     "title": "共表达与 WGCNA",
+     "full_title": "共表达与 WGCNA",
+     "ppt": "20–23",
+     "content": "相关系数构建共表达网络；WGCNA 的软阈值与拓扑重叠；模块、特征基因与性状关联",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L10-04",
+     "ep": 4,
+     "title": "偏相关、互信息与 ARACNE/CLR",
+     "full_title": "偏相关、互信息与 ARACNE/CLR",
+     "ppt": "24–27",
+     "content": "偏相关去掉间接关联；互信息捕捉非线性关系；ARACNE 的数据处理不等式（DPI）剪枝；CLR 按背景分布校正互信息",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L10-05",
+     "ep": 5,
+     "title": "回归与树模型：GENIE3",
+     "full_title": "回归与树模型：GENIE3",
+     "ppt": "28–30",
+     "content": "每个基因一个预测问题；GENIE3 用随机森林给边打分；GRNBoost2 用于大规模数据",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L10-06",
+     "ep": 6,
+     "title": "动手：谁找对了边",
+     "full_title": "动手：谁找对了边",
+     "ppt": "31–32",
+     "content": "在已知真值的小调控网络模拟数据上，比较相关网络、互信息网络与 DPI 剪枝各找对了几条边",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L10-07",
+     "ep": 7,
+     "title": "布尔网络、线性与马尔可夫模型",
+     "full_title": "布尔网络、线性与马尔可夫模型",
+     "ppt": "33–37",
+     "content": "布尔网络的开关式调控逻辑；吸引子与细胞类型；线性模型；一阶线性马尔可夫模型",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L10-08",
+     "ep": 8,
+     "title": "贝叶斯网络与动态贝叶斯网络",
+     "full_title": "贝叶斯网络与动态贝叶斯网络",
+     "ppt": "38–39",
+     "content": "贝叶斯网络的条件独立结构与方向；动态贝叶斯网络用时间展开处理反馈环",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L10-09",
+     "ep": 9,
+     "title": "微分方程与随机微分方程",
+     "full_title": "微分方程与随机微分方程",
+     "ppt": "40–43",
+     "content": "常微分方程模型；Hill 函数与拨动开关（Hill 系数 n）；随机微分方程加入噪声；随机方程推断的三条经验",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L10-10",
+     "ep": 10,
+     "title": "单细胞推断：SCENIC、拟时序与 CellOracle",
+     "full_title": "单细胞推断：SCENIC、拟时序与 CellOracle",
+     "ppt": "44–49",
+     "content": "单细胞数据的机会与挑战；SCENIC 从共表达到调控子；基于拟时序的推断；CellOracle 在计算机里做转录因子扰动（斑马鱼中实验验证）；推断方法总对比",
+     "points": "",
+     "ready": false
+    },
+    {
+     "id": "L10-11",
+     "ep": 11,
+     "title": "评价与应用",
+     "full_title": "评价与应用",
+     "ppt": "50–60",
+     "content": "怎样评价推断结果（AUPR、早期精度）；DREAM5 群体智慧；BEELINE 单细胞基准；间接效应与因果性难题；寻找主调控因子与药物靶点；总结与展望、课堂小测与课后任务",
+     "points": "",
+     "ready": false
+    }
+   ]
   }
  ]
 }

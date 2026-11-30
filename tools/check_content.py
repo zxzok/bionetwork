@@ -81,8 +81,8 @@ def check_data_refs(p, src, sources=False):
 
 def check_quiz(p):
     errs = []
-    if not re.fullmatch(r"L(0[1-9]|1[0-6])|V[1-6]", p.stem):
-        errs.append(f"{p.name}: file name must be L01…L16 or V1…V6")
+    if not re.fullmatch(r"L(0[1-9]|[1-9]\d)|V[1-9]\d?", p.stem):
+        errs.append(f"{p.name}: file name must be Lnn (a topic's legacy id in taxonomy.yaml) or Vn (a lecture in lectures.json)")
     d = json.loads(p.read_text(encoding="utf-8"))
     pos = collections.Counter()
     for sec, qs in d.items():

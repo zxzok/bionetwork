@@ -1,0 +1,10 @@
+{
+ "topic": "fmri-data-practice",
+ "index": 1,
+ "title": "GLM 的最小二乘估计、对比 t 值，以及忽略自相关的代价",
+ "hash": "9eb88ad74c49133e3bdf2390c34ef7a0b7bd52eb",
+ "ok": true,
+ "figures": 1,
+ "stdout": "激活体素：beta_task = 0.95，t = 5.9（自由度 165）\nphi = 0.0：OLS 假阳性率 0.051，预白化后 0.058\nphi = 0.3：OLS 假阳性率 0.142，预白化后 0.061\nphi = 0.5：OLS 假阳性率 0.242，预白化后 0.069",
+ "stderr": ""
+}

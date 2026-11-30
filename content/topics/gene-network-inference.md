@@ -4,11 +4,11 @@ title: 基因调控网络推断与共表达分析
 en: Gene network inference and co-expression
 domain: molecular
 legacy: L13
-summary: 从表达数据推断基因网络：共表达与 WGCNA、偏相关、互信息、回归、贝叶斯网络与动力学模型，以及推断结果的评估与局限
-keywords: [网络推断, 共表达网络, WGCNA, 软阈值, 拓扑重叠, 模块保守性, 差异共表达, 偏相关, 收缩估计, 互信息, ARACNe, CLR, GENIE3, 贝叶斯网络, 常微分方程模型, 拟时序, SCENIC, 先验知识, DREAM, BEELINE, AUPR, 早期精度]
-synonyms: [网络推断, network inference, 网络反演, reverse engineering, 基因调控网络, gene regulatory network, GRN, 转录调控网络, transcriptional regulatory network, 共表达, co-expression, 共表达网络, co-expression network, 加权基因共表达网络分析, weighted gene co-expression network analysis, WGCNA, 软阈值, soft thresholding, 拓扑重叠矩阵, topological overlap matrix, TOM, 模块特征基因, module eigengene, ME, 模块成员度, kME, 模块保守性, 模块保留, module preservation, Zsummary, medianRank, 差异共表达, differential co-expression, DC, 差异连接度, differential connectivity, DiffCoEx, Fisher z 检验, 偏相关, partial correlation, 高斯图模型, Gaussian graphical model, GGM, 精度矩阵, precision matrix, 收缩估计, shrinkage estimator, James-Stein, Ledoit-Wolf, GeneNet, 图形 LASSO, graphical lasso, glasso, 互信息, mutual information, MI, 数据处理不等式, data processing inequality, DPI, ARACNe, ARACNE, CLR, context likelihood of relatedness, MRNET, 回归推断, LASSO, Inferelator, GENIE3, GRNBoost2, 随机森林, random forest, 贝叶斯网络, Bayesian network, BN, 动态贝叶斯网络, dynamic Bayesian network, DBN, 马尔可夫等价类, Markov equivalence class, 有向无环图, DAG, 常微分方程, ordinary differential equation, ODE, NIR, 格兰杰因果, Granger causality, 拟时序, pseudotime, SCODE, SINCERITIES, LEAP, PIDC, SCENIC, SCENIC+, pySCENIC, 调控子, regulon, AUCell, RcisTarget, 先验知识, prior knowledge, TF–靶基因, TF-target, DoRothEA, CollecTRI, TRRUST, RegulonDB, ChIP-seq, ATAC-seq, 染色质可及性, chromatin accessibility, 基序, motif, 金标准, gold standard, AUROC, AUPR, AUPRC, 早期精度, early precision, EPR, DREAM4, DREAM5, BEELINE, 群体智慧, wisdom of crowds]
+summary: 从表达数据推断基因网络：共表达与 WGCNA、偏相关、互信息、回归、贝叶斯网络与动力学模型，扰动模拟，以及推断结果的评估与局限
+keywords: [网络推断, 共表达网络, WGCNA, 软阈值, 拓扑重叠, 模块保守性, 差异共表达, 偏相关, 收缩估计, 互信息, ARACNe, CLR, GENIE3, 贝叶斯网络, 常微分方程模型, 布尔网络, 吸引子, Hill 函数, 拨动开关, 随机微分方程, 表达噪声, 拟时序, SCENIC, CellOracle, 扰动模拟, 先验知识, DREAM, BEELINE, AUPR, 早期精度]
+synonyms: [网络推断, network inference, 网络反演, reverse engineering, 基因调控网络, gene regulatory network, GRN, 转录调控网络, transcriptional regulatory network, 共表达, co-expression, 共表达网络, co-expression network, 加权基因共表达网络分析, weighted gene co-expression network analysis, WGCNA, 软阈值, soft thresholding, 拓扑重叠矩阵, topological overlap matrix, TOM, 模块特征基因, module eigengene, ME, 模块成员度, kME, 模块保守性, 模块保留, module preservation, Zsummary, medianRank, 差异共表达, differential co-expression, DC, 差异连接度, differential connectivity, DiffCoEx, Fisher z 检验, 偏相关, partial correlation, 高斯图模型, Gaussian graphical model, GGM, 精度矩阵, precision matrix, 收缩估计, shrinkage estimator, James-Stein, Ledoit-Wolf, GeneNet, 图形 LASSO, graphical lasso, glasso, 互信息, mutual information, MI, 数据处理不等式, data processing inequality, DPI, ARACNe, ARACNE, CLR, context likelihood of relatedness, MRNET, 回归推断, LASSO, Inferelator, GENIE3, GRNBoost2, 随机森林, random forest, 贝叶斯网络, Bayesian network, BN, 动态贝叶斯网络, dynamic Bayesian network, DBN, 马尔可夫等价类, Markov equivalence class, 有向无环图, DAG, 常微分方程, ordinary differential equation, ODE, NIR, 格兰杰因果, Granger causality, 拟时序, pseudotime, SCODE, SINCERITIES, LEAP, PIDC, SCENIC, SCENIC+, pySCENIC, 调控子, regulon, AUCell, RcisTarget, 先验知识, prior knowledge, TF–靶基因, TF-target, DoRothEA, CollecTRI, TRRUST, RegulonDB, ChIP-seq, ATAC-seq, 染色质可及性, chromatin accessibility, 基序, motif, 金标准, gold standard, AUROC, AUPR, AUPRC, 早期精度, early precision, EPR, DREAM4, DREAM5, BEELINE, 群体智慧, wisdom of crowds, 布尔网络, Boolean network, 同步更新, 异步更新, synchronous update, asynchronous update, 状态空间, state space, 吸引子, attractor, 不动点, fixed point, 吸引域, basin of attraction, 概率布尔网络, probabilistic Boolean network, PBN, BoolNet, REVEAL, 最佳拟合扩展, best-fit extension, Hill 函数, Hill function, Hill 系数, Hill coefficient, 超敏感, ultrasensitivity, 协同性, cooperativity, 拨动开关, toggle switch, 双稳态, bistability, 零斜线, nullcline, 鞍点, saddle, 随机微分方程, stochastic differential equation, SDE, 化学朗之万方程, chemical Langevin equation, CLE, 化学主方程, chemical master equation, Gillespie 算法, 维纳过程, Wiener process, Euler–Maruyama, 表达噪声, gene expression noise, 内在噪声, intrinsic noise, 外在噪声, extrinsic noise, 转录爆发, transcriptional bursting, Fano 因子, 李雅普诺夫方程, BoolODE, 马尔可夫链, Markov chain, 转移矩阵, transition matrix, VAR(1), CellOracle, 扰动模拟, in silico perturbation, 计算机模拟敲除, in silico knockout, 基础 GRN, base GRN, Cicero, 共可及性, co-accessibility, 岭回归, ridge regression, 信号传播, signal propagation, 扰动得分, perturbation score, PS, RNA 速度, RNA velocity, Perturb-seq, CRISPR 筛选, 数据阶梯, 总效应, total effect]
 demos: [ffl]
-reviewed: 2026-11-15
+reviewed: 2026-11-30
 ---
 
 ## 概述 {#overview}
@@ -17,7 +17,7 @@ reviewed: 2026-11-15
 
 网络推断（network inference）是系统生物学最早的“逆问题”之一。前向问题是：已知调控网络，预测表达如何变化；逆问题是：观测到表达，反推网络。逆问题通常是**欠定**的——很多不同的网络能产生几乎相同的数据——所以每种方法都要加入假设：稀疏性、线性或单调关系、无环、稳态、已知转录因子列表，等等。理解一种方法，关键是理解它加了什么假设、需要什么数据、它的“边”究竟表示什么。
 
-本专题按以下顺序展开：先说明推断问题本身为什么难，并给出方法家族的全景；然后讲最常用的共表达网络方法 WGCNA、共表达模块的解读、模块保守性检验与差异共表达分析；接着依次介绍偏相关与收缩估计、互信息与树模型、贝叶斯网络、动力学模型与单细胞拟时序方法，以及如何把 TF–靶基因数据库、ChIP-seq 与 ATAC-seq 等先验知识整合进推断；最后讲推断结果的评估指标与金标准的局限。[症状网络与网络精神病学](symptom-networks.html)中的偏相关、[网络构建与统计验证](network-construction.html)中的收缩与阈值、[社团结构与社区发现](community-structure.html)中的层次聚类会在这里再次出现。推断网络中的边属于“统计共表达或推断的调控关系”，与实验验证的物理相互作用、数据库推断的功能关联含义不同（区分见[生物分子网络的类型与数据来源](molecular-networks.network-types.html)）。
+本专题按以下顺序展开：先说明推断问题本身为什么难，并给出方法家族的全景；然后讲最常用的共表达网络方法 WGCNA、共表达模块的解读、模块保守性检验与差异共表达分析；接着依次介绍偏相关与收缩估计、互信息与树模型、贝叶斯网络、动力学模型与单细胞拟时序方法，布尔网络、Hill 函数与随机微分方程等调控动力学模型，以 CellOracle 为代表的单细胞扰动模拟与“关联 → 方向 → 因果”的数据阶梯，以及如何把 TF–靶基因数据库、ChIP-seq 与 ATAC-seq 等先验知识整合进推断；最后讲推断结果的评估指标与金标准的局限。[症状网络与网络精神病学](symptom-networks.html)中的偏相关、[网络构建与统计验证](network-construction.html)中的收缩与阈值、[社团结构与社区发现](community-structure.html)中的层次聚类会在这里再次出现。推断网络中的边属于“统计共表达或推断的调控关系”，与实验验证的物理相互作用、数据库推断的功能关联含义不同（区分见[生物分子网络的类型与数据来源](molecular-networks.network-types.html)）。
 
 ## 网络推断问题：从“一起变化”到“谁调控谁” {#inference-problem}
 
@@ -426,6 +426,239 @@ $A_{ij}$ 表示基因 $j$ 的水平对基因 $i$ 变化率的影响（$A_{ij}\ne
 BEELINE（Pratapa 等, 2020）在 12 种单细胞 GRN 推断算法上的结论值得记住：不需要拟时序的方法（GENIE3、GRNBoost2、PIDC）总体上更准确，在精心构建的布尔模型与真实数据上表现最稳定；依赖拟时序的方法在简单合成网络上可能得分很高，但对拟时序质量敏感——把拟时序打乱后性能明显下降。拟时序本身是推断结果，把它当作真实时间使用会把排序误差传递给网络。
 :::
 
+## 调控动力学模型：布尔网络、Hill 函数与随机微分方程 {#regulatory-dynamics}
+
+[动力学模型、时间序列与单细胞拟时序](gene-network-inference.dynamic-models.html)把调控写成线性方程，目的是从数据中**估计**连接矩阵。本页换一个方向：调控结构已知（或已假设）时，怎样写出能产生开关、记忆、振荡和细胞间差异的**机理模型**。这类模型有三个用途：解释细胞类型这样的稳定状态从何而来；模拟敲除、过表达的后果；生成“真实网络已知”的模拟数据，用来评测推断方法。按抽象程度从高到低，依次是布尔网络（只有开和关）、带 Hill 函数的常微分方程（连续浓度、非线性调控）和随机微分方程（再加上分子噪声）。同一个“相互抑制”结构会在三个层次上反复出现，便于对照。
+
+### 布尔网络：状态空间与吸引子
+
+::: {.callout-def}
+**布尔网络**（Boolean network）：每个基因 $i$ 只有两种状态 $x_i\in\{0,1\}$（不表达 / 表达），下一时刻的状态由其调控者的当前状态经一个布尔函数（与、或、非的组合）决定：
+$$x_i(t+1)=f_i\big(x_{j_1}(t),\dots,x_{j_{k_i}}(t)\big).$$
+$n$ 个基因共有 $2^n$ 个状态，构成有限的**状态空间**；把每个状态指向它的下一状态，得到**状态转移图**。
+:::
+
+Kauffman（1969, *Journal of Theoretical Biology*）最早用随机连接的布尔网络研究基因调控的整体动力学，并提出不同细胞类型可能对应网络动力学中不同的稳定行为模式。这一设想后来被概括为“细胞类型是吸引子”。
+
+**更新方式**。**同步更新**让所有基因按上一时刻的状态同时更新，每个状态只有一个后继，动力学是确定的；**异步更新**每一步只更新一个（随机选取的）基因，一个状态可以有多个后继。同步更新隐含“所有调控在同一时间尺度上完成”，生物学上很少成立；异步更新更保守，但引入了随机性。两种方式的**不动点相同**（不动点满足 $x=f(x)$，与更新顺序无关），**周期吸引子却可能不同**。Garg 等（2008, *Bioinformatics*）系统比较了两种转移模型，并给出在较大网络中计算吸引子的算法。
+
+**吸引子与吸引域**。状态空间有限，所以从任何初始状态出发，轨迹最终都会进入一个**吸引子**：同步更新下是**不动点**（$f(x)=x$）或**周期环**；异步更新下是状态转移图中只进不出的强连通分支。最终进入同一吸引子的全部初始状态构成它的**吸引域**，吸引域的大小可以看作该状态的稳健程度。
+
+::: {.callout-bio}
+**三基因例子**：A 与 B 相互抑制，A 激活下游标志基因 C：$A(t{+}1)=\lnot B(t)$，$B(t{+}1)=\lnot A(t)$，$C(t{+}1)=A(t)$。同步更新下，8 个状态全部落入 3 个吸引子：不动点 $(A,B,C)=(1,0,1)$ 与 $(0,1,0)$，对应两种“谱系”；以及在 $110$ 与 $001$ 之间来回跳动的周期 2 环。改为异步更新后，周期环消失，只剩两个不动点。周期环是“两个基因恰好同时翻转”这一同步假设的产物：建模假设会改变结论。造血分化中 PU.1 与 GATA1 的相互拮抗是这类相互抑制开关的经典生物学原型。
+:::
+
+::: {.callout-bio}
+**芽殖酵母细胞周期**：Li 等（2004, *PNAS*）把芽殖酵母细胞周期调控网络简化为 11 个节点（另加一个信号节点）的布尔网络，激活边权记为 $+1$、抑制边权记为 $-1$，每个节点按输入的加权和更新。$2^{11}=2048$ 个初始状态全部流入 7 个不动点之一，其中对应生物学 G1 期的不动点吸引了 1764 个状态（约 86%），细胞周期的状态序列是一条全局吸引的轨迹；小幅改动网络后这些性质大体保持。实验方面，Huang 等（2005, *Physical Review Letters*）观察到中性粒细胞分化的轨迹从 2773 维基因表达空间中的不同方向汇聚到同一状态，被视为“细胞表型对应高维稳定吸引子”的实验证据。
+:::
+
+**概率布尔网络与马尔可夫链**。Shmulevich 等（2002, *Bioinformatics*）的概率布尔网络让每个基因有若干候选布尔函数，每一步按概率选用其中一个，以表达对规则的不确定性；这样的系统是 $2^n$ 个状态上的马尔可夫链（见下文“马尔可夫模型的正确表述”）。
+
+**怎样把系统推向指定吸引子**属于非线性网络控制问题：反馈顶点集控制与稳定基序方法见[非线性网络的控制](controllability.nonlinear-control.html)，这里不再重复。
+
+**优点与局限**。布尔网络只需要调控的符号与逻辑，不需要动力学参数，适合整理文献知识、分析稳态与扰动；但它丢失了剂量效应和连续变化，难以表示噪声，状态数随基因数以 $2^n$ 增长，同步更新的假设还可能制造出虚假的振荡。
+
+### 从数据推断布尔规则
+
+从数据推断布尔网络通常分三步：
+
+1. **二值化**：用阈值、聚类或双峰分布把连续表达转成 0/1。结果对阈值敏感，接近阈值的样本最容易被分错。
+2. **构造输入–输出对**：时间序列中相邻两个时间点组成一个“转移”样本 $\big(x(t),\,x_i(t+1)\big)$；单细胞快照可沿拟时序排序后近似构造，同时引入拟时序的误差（见[拟时序方法](gene-network-inference.dynamic-models.html)）。
+3. **为每个基因选函数**：在入度不超过 $k$ 的候选调控者组合中，寻找与全部观测转移一致的布尔函数（一致性问题）；数据有噪声时，改为寻找错误最少的函数（Lähdesmäki、Shmulevich 与 Yli-Harja 2003 的最佳拟合扩展）。REVEAL 一类方法先用互信息筛选候选输入。R 包 BoolNet 实现了这两种重建方法，并支持同步、异步与概率布尔网络的模拟和吸引子分析。
+
+这一过程的局限来自组合数量：$k$ 个输入的布尔函数共有 $2^{2^k}$ 个（$k=2$ 为 16 个，$k=3$ 为 256 个），而要唯一确定一个 $k$ 输入函数，需要观察到全部 $2^k$ 种输入组合。没有观察到的组合是“不确定项”，许多函数都与数据一致，BoolNet 会把它们作为并列解返回。处在稳定细胞类型中的样本几乎只提供不动点附近的信息，对转移规则的约束很弱。因此，实际研究中的布尔模型多数先依据文献构建，再用已知的稳定状态和扰动表型检验与修正（Wang、Saadatpour 与 Albert 2012 的综述介绍了这一流程）；纯数据驱动的布尔推断只适用于少数基因。
+
+### Hill 函数：连续的开关
+
+把表达看作连续浓度，每个基因写成“产生减去降解”：
+
+$$
+\frac{dx_i}{dt}=f_i(\mathbf x)-\gamma_i x_i .
+$$
+
+调控函数 $f_i$ 最常用 Hill 函数：
+
+$$
+h^{+}(x)=\frac{x^{n}}{K^{n}+x^{n}}\quad(\text{激活}),\qquad
+h^{-}(x)=\frac{K^{n}}{K^{n}+x^{n}}=\frac{1}{1+(x/K)^{n}}\quad(\text{抑制}).
+$$
+
+::: {.callout-def}
+- $K$：半最大浓度（阈值），调控者浓度等于 $K$ 时响应达到最大值的一半。
+- $n$：**Hill 系数**，刻画曲线的陡度。$n=1$ 时是米氏型双曲线，没有拐点；$n>1$ 时曲线呈 S 形，$n\to\infty$ 时趋于阶跃函数，也就是布尔网络里的开关。$n>1$ 通常来自协同结合，例如转录因子以多聚体或在多个位点上结合。
+- **超敏感**：$n>1$ 时，从 10% 响应到 90% 响应所需的输入倍数为 $81^{1/n}$，$n$ 越大响应越像开关（推导与 MAPK 级联的例子见[信号转导网络](molecular-networks.signaling-networks.html)）。
+:::
+
+多个调控者的组合可以用 Hill 项的乘积近似“与”、用加和近似“或”。更系统的做法是按统计热力学模型，把布尔真值表中每种“哪些调控者结合”的组合都写成一个概率项，BoolODE 就是这样把布尔模型转成微分方程的（见下文）。
+
+### 拨动开关：两方程模型与双稳态条件
+
+Gardner、Cantor 与 Collins（2000, *Nature*）在大肠杆菌中用两个相互抑制的阻遏蛋白构建了合成**拨动开关**（toggle switch），并用一个两方程模型预测双稳态所需的条件。无量纲形式为
+
+$$
+\frac{du}{dt}=\frac{\alpha_1}{1+v^{\beta}}-u,\qquad
+\frac{dv}{dt}=\frac{\alpha_2}{1+u^{\gamma}}-v ,
+$$
+
+$u$、$v$ 是两种阻遏蛋白的浓度，$\alpha_1$、$\alpha_2$ 是各自启动子的有效合成速率，$\beta$、$\gamma$ 是抑制的协同性（即 Hill 系数），降解与稀释速率归一为 1。
+
+**零斜线分析**。令 $du/dt=0$ 得 $u$ 的零斜线 $u=\alpha_1/(1+v^{\beta})$，令 $dv/dt=0$ 得 $v$ 的零斜线 $v=\alpha_2/(1+u^{\gamma})$。两条零斜线的交点就是不动点。两条曲线都单调下降：只交于一点时，系统只有一个稳态；交于三点时，外侧两点稳定、中间一点是鞍点，系统**双稳**，鞍点的稳定流形把相平面分成两个吸引域。
+
+**对称情形的双稳态条件**。取 $\alpha_1=\alpha_2=\alpha$，$\beta=\gamma=n$。对称不动点 $u=v=x^*$ 满足 $x^*(1+x^{*n})=\alpha$（左边单调递增，所以 $x^*$ 唯一）。在该点的雅可比矩阵为
+
+$$
+J=\begin{pmatrix}-1 & -g\\ -g & -1\end{pmatrix},\qquad
+g=\frac{\alpha\,n\,x^{*\,n-1}}{(1+x^{*n})^{2}}=\frac{n\,x^{*n}}{1+x^{*n}},
+$$
+
+第二个等号用了 $\alpha=x^*(1+x^{*n})$。特征值为 $-1\pm g$，所以对称点是鞍点（从而出现两个不对称的稳定态）当且仅当 $g>1$，即
+
+$$
+(n-1)\,x^{*n}>1 .
+$$
+
+由此得到三条结论：
+
+1. **没有协同性就没有开关**：$n=1$ 时 $g=x^*/(1+x^*)<1$，无论 $\alpha$ 多大都只有一个稳态。Cherry 与 Adler（2000, *Journal of Theoretical Biology*）更一般地指出，米氏型的抑制不能构成开关，正协同结合等机制才行。
+2. **合成速率要足够大**：$n>1$ 时，双稳要求 $x^*>(n-1)^{-1/n}$，即 $\alpha>\alpha_c=n\,(n-1)^{-(n+1)/n}$。$n=2$ 时 $\alpha_c=2$。
+3. **算例**：$\alpha=5$，$n=2$。对称点 $x^*\approx1.516$，特征值约为 $0.39$ 与 $-2.39$，是鞍点；两个稳定态约为 $(u,v)=(4.79,\,0.21)$ 与 $(0.21,\,4.79)$，特征值约为 $-0.6$ 与 $-1.4$。由于对称性，对角线 $u=v$ 就是分界线：初值略在对角线上方或下方，系统就走向不同的稳态。一次短暂的诱导（让一方暂时失活）把系统推过分界线，撤去诱导后新状态仍能保持，这就是“细胞记忆”。
+
+两个启动子强度明显不平衡时，较强的一方压倒另一方，零斜线只交于一点，双稳态消失；协同性越高，允许双稳的参数区域越大。布尔例子里的两个不动点对应这里的两个稳定态，但微分方程还能给出阈值、切换时间以及参数区域。同样的“替代稳定态”思想也出现在[症状网络的网络理论](symptom-networks.network-theory.html)中。由三个依次抑制的阻遏蛋白构成的负反馈环则可以产生振荡（repressilator，Elowitz 与 Leibler 2000），见[网络基序](molecular-networks.network-motifs.html)。
+
+### 随机微分方程、化学朗之万方程与表达噪声
+
+常微分方程描述的是大量分子的平均行为。单个细胞中一种 mRNA 往往只有几个到几十个分子，转录又常以“爆发”的方式发生，同一基因型、同一环境的细胞之间表达差异很大。严格的描述是化学主方程，可用 Gillespie 随机模拟算法精确抽样；分子数不太少时，常用其近似：
+
+::: {.callout-def}
+**化学朗之万方程**（chemical Langevin equation，Gillespie 2000）：设反应 $j$ 的倾向函数为 $a_j(\mathbf X)$、化学计量向量为 $\boldsymbol\nu_j$，
+$$d\mathbf X=\sum_j\boldsymbol\nu_j\,a_j(\mathbf X)\,dt+\sum_j\boldsymbol\nu_j\sqrt{a_j(\mathbf X)}\;dW_j(t),$$
+每个反应通道对应一个独立的维纳过程 $W_j(t)$。成立条件是：在时间步长 $dt$ 内各倾向函数几乎不变，同时每个反应又发生了很多次。
+:::
+
+对单个基因（产生速率 $f$，降解速率 $\gamma x$）：
+
+$$
+dx=\big(f(\mathbf x)-\gamma x\big)\,dt+\sqrt{f(\mathbf x)}\;dW_1(t)-\sqrt{\gamma x}\;dW_2(t).
+$$
+
+确定性部分与分子数 $x$ 同量级，噪声项与 $\sqrt{x}$ 同量级，所以**相对噪声约与 $1/\sqrt{x}$ 成正比**。以恒定速率 $k$ 产生、速率 $\gamma$ 降解时，稳态分布是均值 $\mu=k/\gamma$ 的泊松分布，变异系数的平方 $\mathrm{CV}^2=1/\mu$：平均 10 个分子时 $\mathrm{CV}\approx0.32$，平均 1000 个时约 0.03。转录爆发（每次爆发平均产生 $b$ 个分子）使方差超过泊松水平，Fano 因子（方差/均值）约为 $1+b$。Elowitz 等（2002, *Science*）用同一细胞中两种荧光报告基因区分了**内在噪声**（同一基因两个拷贝之间的差异）与**外在噪声**（细胞状态差异造成的共同波动），Swain、Elowitz 与 Siggia（2002, *PNAS*）给出了相应的理论；Raj 与 van Oudenaarden（2008, *Cell*）综述了表达噪声的来源与后果。
+
+不追究反应细节时，常用唯象形式
+
+$$
+dx_i=f_i(\mathbf x)\,dt+\sigma_i\,dW_i(t),
+$$
+
+每个基因各有一个独立的维纳过程 $W_i(t)$，$\sigma_i$ 是噪声强度。数值上用 Euler–Maruyama 格式：$x_{t+h}=x_t+f(x_t)\,h+\sigma\sqrt{h}\,\xi_t$，$\xi_t\sim\mathcal N(0,1)$；注意噪声项按 $\sqrt h$ 缩放，并需防止浓度变为负值。
+
+噪声对网络推断有两层意义：
+
+- **噪声让拨动开关做出“选择”**：从对称点出发，没有噪声时系统停在鞍点上；加入噪声后，细胞随机地落入两个稳态之一。用上面的算例（$\alpha=5$，$n=2$，每个分量加独立的小噪声）模拟 1000 个细胞，大约各有一半走向两个稳态。噪声越大、两个稳态之间的“势垒”越低，已定型的细胞自发切换越频繁。
+- **噪声是快照数据中网络信息的来源**：在稳态附近线性化，$d\mathbf x=A\mathbf x\,dt+D^{1/2}d\mathbf W$，平稳协方差 $\Sigma$ 满足李雅普诺夫方程 $A\Sigma+\Sigma A^{\top}+D=0$（与[控制能量](controllability.control-energy.html)中的 Gramian 方程同形）。细胞间的共变来自噪声沿调控边的传播，所以单细胞快照里的相关结构确实携带了 $A$ 的信息；但 $\Sigma$ 或 $\Sigma^{-1}$ 并不等于 $A$，从共表达或偏相关直接读出调控方向仍然不成立。此外，测序中的技术噪声（捕获效率、dropout）叠加在生物噪声之上，二者需要分开建模（见[单细胞数据的特点](gene-network-inference.dynamic-models.html)）。
+
+### 用模拟数据评测推断方法：BoolODE
+
+真实调控网络从未被完整测定，评测推断方法往往要靠“真值已知”的模拟数据。BEELINE（Pratapa 等 2020）为此开发了 **BoolODE**：从文献中已发表的布尔模型出发，把每个基因的真值表转成带噪声的微分方程，模拟出类似单细胞的数据。
+
+1. **真值表转 ODE**：每个基因有 mRNA $x_i$ 与蛋白 $p_i$ 两个变量，
+$$\frac{dx_i}{dt}=m\,f(R_i)-l_x\,x_i,\qquad \frac{dp_i}{dt}=r\,x_i-l_p\,p_i .$$
+$f(R_i)=\sum_{S\subseteq R_i}\alpha_S\Pr(S)$，$\Pr(S)$ 是“调控者集合 $S$ 处于结合状态”的概率，由 $(p_q/k)^n$ 形式的 Hill 项按统计热力学方式组合而成；若真值表规定 $S$ 这种组合使基因“开”，则 $\alpha_S=1$，否则为 0。这样布尔逻辑就变成了连续、可微的调控函数。
+2. **加入噪声**：在两个方程中加入随机项，用 Euler–Maruyama 格式积分；在作者公开的实现中，噪声幅度与变量的平方根成正比，与化学朗之万方程的标度一致。动力学参数在参考值附近随机扰动。
+3. **采样成“细胞”**：每次模拟取一个时间点当作一个细胞。对文献布尔模型，每组参数做 2000 次模拟、每次取一个细胞；还可以模拟 dropout：对每个基因，把表达量处在最低 $q$ 百分位的细胞以 $q\%$ 的概率置零（$q$ 取 50 或 70）；再用 Slingshot 计算拟时序，供需要拟时序的方法使用。
+
+作者说明了不直接用 GeneNetWeaver 等工具模拟的原因：在他们的测试中，那样模拟出的数据在二维投影上看不出发育轨迹。BoolODE 模拟的四个文献模型规模都很小：哺乳动物皮层区域发育 5 个转录因子、腹侧脊髓发育 8 个、造血干细胞分化 11 个、性腺性别决定 18 个基因加 1 个输入节点。BEELINE 的结论（方法在合成网络上比在布尔模型上表现好，不需要拟时序的方法总体更准）见[推断结果的评估](gene-network-inference.evaluation.html)。
+
+::: {.callout-warn}
+**模拟评测的循环风险**：评测数据由某种动力学假设（Hill 型调控、布尔逻辑、特定的噪声形式）生成，与这些假设相近的推断方法会占优势。模拟上的排名只说明方法“在这类生成机制下”的表现，不能直接外推到真实数据；真实数据上的金标准又不完整。两类评测应结合起来看。
+:::
+
+### 马尔可夫模型的正确表述
+
+基因调控的文献中，“马尔可夫”一词至少有四种用法，含义不同：
+
+| 用法 | 对象 | 含义 |
+|---|---|---|
+| 马尔可夫性质（过程） | 任何随机过程 | 未来只通过现在依赖过去：$P(X_{t+1}\mid X_t,X_{t-1},\dots)=P(X_{t+1}\mid X_t)$ |
+| 马尔可夫链 | 离散状态 | 转移矩阵 $T_{ab}=P(X_{t+1}=b\mid X_t=a)$ 作用于**状态的概率分布**：$\boldsymbol\pi_{t+1}^{\top}=\boldsymbol\pi_t^{\top}T$，每行之和为 1 |
+| DAG 的马尔可夫性质 | 贝叶斯网络 | 给定父节点，变量与非后代条件独立（见[贝叶斯网络与因果结构学习](gene-network-inference.bayesian-networks.html)） |
+| 马尔可夫等价 | DAG 的集合 | 蕴含相同条件独立关系的 DAG 无法用观测数据区分 |
+
+“$C(t)=J\,C(t-1)$，$J$ 为转移矩阵”这种写法，容易把第一、二种用法混在一起。这里 $J$ 直接作用于**表达向量**，$J_{ij}$ 是基因 $j$ 对基因 $i$ 的调控系数，可正可负，行和没有约束；加上噪声项后它就是一阶向量自回归 VAR(1)，与[线性动力学模型](gene-network-inference.dynamic-models.html)和格兰杰因果是同一个对象。VAR(1) 确实是马尔可夫过程（状态连续），但 $J$ 不是马尔可夫链的转移矩阵。真正以马尔可夫链描述基因调控的例子是布尔网络：异步随机更新或概率布尔网络在 $2^n$ 个状态上定义了 $2^n\times2^n$ 的转移矩阵，吸引子对应链中的闭类（进入后不再离开的状态集合），平稳分布给出长期停留在各状态的比例。$k$ 阶 VAR 的参数约为 $k\,n^2$ 个，阶数一高就需要远多于基因数的时间点。
+
+## 单细胞 GRN 与扰动模拟：CellOracle {#perturbation-simulation}
+
+[SCENIC](gene-network-inference.beyond-correlation.html) 回答的是“哪些转录因子程序在哪些细胞中活跃”。CellOracle（Kamimoto 等 2023, *Nature*；[精读](paper-kamimoto2023_celloracle.html)）进一步问：**如果敲除某个转录因子，细胞会往哪里去？** 它把推断出的调控网络当作一个模拟器，在计算机中做扰动，预测细胞在已有发育轨迹上的移动方向，用来在实验之前筛选值得检验的转录因子。理解它的每一步做了什么假设，也就理解了“从观测数据推断的网络能在多大程度上预测干预”这一普遍问题。
+
+### 流程
+
+**第 1 步：基础 GRN（base GRN）**。目的是列出“哪个转录因子**可能**结合哪个基因的调控区”。有单细胞 ATAC-seq 时，先找开放染色质峰，用 Cicero 计算峰之间的共可及性，把与转录起始位点（TSS）共可及（得分不低于 0.8）的远端峰连到对应基因，再用 gimmemotifs 扫描这些序列中的转录因子基序，得到候选的“转录因子 → 靶基因”列表。没有 ATAC 数据时，可用只基于启动子序列的基础 GRN，论文中为 10 个物种、23 个参考基因组准备了这类网络；作者还用约 10 万个细胞、13 种组织的小鼠 scATAC-seq 图谱构建了通用的小鼠基础 GRN。基础 GRN 只表示结合的**可能性**，不表示在某种细胞中实际起作用（先验知识的一般讨论见[先验知识整合](gene-network-inference.prior-knowledge.html)）。
+
+**第 2 步：按细胞簇的正则化线性回归**。把 scRNA-seq 数据按细胞类型或状态分簇，在每个簇 $c$ 内对每个靶基因 $j$ 拟合
+
+$$
+x_j=\sum_{i\in\mathcal T_j}b^{(c)}_{ij}\,x_i+\varepsilon_j ,
+$$
+
+$\mathcal T_j$ 是基础 GRN 中可能调控 $j$ 的转录因子。回归使用 L2（岭）正则化，以贝叶斯岭回归或装袋岭回归（bagging ridge）得到系数的分布，再按 $p$ 值和系数绝对值过滤弱边，得到该簇特异的有向、带符号网络 $B^{(c)}$。作者特意选择线性模型：线性关系下基因之间的“导数”是常数，下一步的扰动传播才可以写成系数的乘积；因此 GENIE3、GRNBoost2 这类树模型方法不能直接替代这一步。分簇拟合相当于在每个细胞状态附近做局部线性化。
+
+**第 3 步：信号传播模拟扰动**。敲除时把目标转录因子的表达设为 0，得到初始变化量 $\Delta x_{\text{TF}}=-x_{\text{TF}}$；变化沿网络线性传播，
+
+$$
+\Delta x_j=\sum_i b^{(c)}_{ij}\,\Delta x_i ,
+$$
+
+逐轮迭代，每一轮把变化再向下游推一步，从而计入间接效应。默认迭代 3 轮；作者提醒，迭代次数更多可能产生意料之外的行为。由于多数系数的绝对值小于 1，信号通常会随传播衰减。模拟后为负的表达值被截为 0。
+
+**第 4 步：从基因变化到细胞移动**。对每个细胞，把模拟得到的表达变化向量与它到近邻细胞（默认在嵌入空间取 200 个近邻）的表达差向量计算皮尔逊相关，用 softmax（默认温度 $T=0.05$）转成“向各近邻移动”的转移概率，再按概率对二维嵌入中的位移加权平均，得到每个细胞的移动向量，并在网格上平滑成向量场。这一步借用了 RNA 速度（La Manno 等 2018, *Nature*）的做法，只是把 RNA 速度换成了模拟的表达变化。作者还在此基础上做马尔可夫随机游走，估计扰动后细胞在各状态的分布。
+
+**第 5 步：扰动得分**。用扩散伪时间（DPT）等方法算出拟时序，在网格上求其梯度，得到“正常分化方向”的向量场 $\mathbf v_{\text{dev}}$；把它与敲除模拟的向量场 $\mathbf v_{\text{KO}}$ 在每个网格点上做内积，得到**扰动得分**（perturbation score, PS）：
+
+$$
+\mathrm{PS}=\mathbf v_{\text{KO}}\cdot\mathbf v_{\text{dev}} .
+$$
+
+PS 为负，表示敲除后细胞被推向与正常分化相反的方向，提示该转录因子在正常情况下促进这一分化；PS 为正，表示敲除反而顺着分化方向推动细胞。系统筛选时，按负 PS 之和给转录因子排序，并用随机化 GRN 得到的零分布的第 99 百分位作为阈值（对应 0.01 的假阳性率）。
+
+### 实验验证到了哪一步
+
+- **斑马鱼：做了湿实验验证**。作者在 38,731 个细胞的斑马鱼胚胎发育图谱上，对 232 个在网络中有连接的“活跃”转录因子逐一模拟敲除。模拟预测脊索调控因子 noto 缺失后会增强脊索前板的分化，这是此前未报道的表型；作者对 noto 突变体（flh$^{n1/n1}$）胚胎在受精后 10 小时做了单细胞测序，与同胞对照相比，标为脊索的细胞减少 98%，脊索前板细胞增加 38.6%，noto 的 CRISPR 突变胚胎给出同样的趋势。模拟还提示 lhx1a 是轴中胚层的调控因子；在 lhx1a 的 CRISPR 突变胚胎中，早期脊索细胞群扩大 70.2%，较晚期的脊索与脊索前板细胞群减少，与“lhx1a 缺失抑制早期轴中胚层继续分化”的预测一致。
+- **小鼠与人造血：重现已知扰动表型**。在小鼠髓系祖细胞数据上，Spi1（PU.1）与 Gata1 的敲除模拟重现了已知的谱系偏转：Spi1 促进中性粒与单核谱系，Gata1 促进红系；另外 8 个已知的髓系调控因子（Klf1、Gfi1b、Fli1、Gfi1、Gata2、Lmo2、Runx1、Irf8）的模拟结果也与文献报道的敲除表型一致；在这套数据（Paul 等的 2730 个小鼠髓系祖细胞）上对 90 个转录因子做系统筛选，排名前 30 的有 85% 是已报道的髓系分化调控因子。作者把分析推广到另一套小鼠造血数据和一套人类造血数据。这些是与已知表型的对照，不是新做的实验。同时，模拟没有检出已报道的 Spi1 敲除后红系祖细胞减少，作者认为这可能来自模型不预测的细胞增殖变化。
+
+### 能回答什么，不能回答什么
+
+**能回答**：在**已有**的细胞状态与发育轨迹中，失去（或升高）某个转录因子后细胞更可能朝哪个方向偏移；哪些转录因子值得优先做敲除实验；同一个转录因子在不同细胞簇中的调控对象有何不同。
+
+**不能回答**：
+
+1. **新的细胞状态**：模拟向量只在输入数据已有的轨迹空间中展示，数据中不存在的细胞状态无法分析。
+2. **没有基序或表达过于稀疏的转录因子**：基础 GRN 依赖已知基序，转录因子表达太稀疏时回归无法估计。
+3. **幅度与细胞数量的变化**：模拟给出的是细胞身份的相对偏移方向，而不是绝对表达量；增殖、死亡等改变细胞数量的效应不在模型中。
+4. **非线性与组合逻辑**：线性传播不能表示协同、阈值和开关行为（见[调控动力学模型](gene-network-inference.regulatory-dynamics.html)），也只考虑有限几步传播内的间接效应。
+5. **转录以外的调控**：转录因子的活性受修饰、定位、蛋白降解等调控，mRNA 水平未必反映活性。
+6. **因果性本身**：网络系数来自簇内的共变，方向来自“转录因子可能结合靶基因”的先验；如果共变来自未测的共同调控者，模拟的“扰动”只是把相关性外推成了干预效应。作者也指出，单一的负 PS 不能概括整个向量场，可能把转录因子的作用过度简化。
+
+因此，CellOracle 的输出是**可检验的干预假设**，其可信度取决于底层网络的质量，最终要靠真实扰动实验确认，这正是下面数据阶梯的最后一级。
+
+### 关联 → 方向 → 因果：数据阶梯
+
+不同数据能支持的结论强弱不同。把[数据类型决定能回答什么](gene-network-inference.inference-problem.html)中的数据按结论强度排成阶梯：
+
+| 阶梯 | 数据 | 最多能支持的结论 | 额外需要的假设 | 常见陷阱 |
+|---|---|---|---|---|
+| 关联 | 横断面 bulk 或单细胞表达 | 共变、模块、条件依赖（偏相关） | 无 | 细胞组成、批次、共同上游调控者；方向不可识别 |
+| 方向：结构与先验 | 观测数据中的 v 结构；转录因子列表、基序、染色质可及性 | 部分边的方向，“转录因子 → 靶”的候选 | 无隐变量、忠实性（v 结构）；先验正确 | GENIE3、SCENIC、CellOracle 的方向都来自先验而非数据 |
+| 方向：时间 | 时间序列、拟时序、RNA 速度 | 先后次序，格兰杰意义上的预测 | 采样足够密；共同驱动因素已测；拟时序正确 | 细胞周期等共同驱动制造伪先后；拟时序误差传入网络 |
+| 因果 | 敲除、敲低、过表达、CRISPR 筛选、Perturb-seq | 干预的**总效应** | 扰动特异、无明显脱靶；补偿效应可忽略 | 总效应包含间接效应：A → B → C 中敲除 A，C 也会变 |
+| 机制 | 多重或组合扰动 + 动力学模型 | 直接调控、组合逻辑、动力学参数 | 模型形式正确 | 参数不可识别；模型只在测过的条件附近可信 |
+
+三点说明：
+
+1. **每上一级都要付出假设或实验的代价**。观测数据本身最多到“关联”；“方向”要么来自 v 结构（加上无隐变量等假设，见[马尔可夫等价与方向的可识别性](gene-network-inference.bayesian-networks.html)），要么来自外部先验，要么来自时间次序。
+2. **干预给出总效应，不直接给出边**。Perturb-seq（Dixit 等 2016, *Cell*）把 CRISPR 扰动与单细胞测序结合，一次实验扰动多个基因并读出全转录组响应；从“敲除 A 后 C 变了”到“A 直接调控 C”，还需要多个扰动的组合或在模型中控制中间节点。全基因组规模的扰动数据如何与观测数据结合，见[研究前沿与开放问题](gene-network-inference.frontiers.html)。
+3. **扰动模拟不能代替扰动数据**。CellOracle 用第一、二级的数据加先验，生成第四级的**预测**；它在斑马鱼中被湿实验证实的那部分，才真正走到了因果这一级。
+
+同一阶梯也适用于[症状网络](symptom-networks.html)：横断面偏相关网络位于“关联”级，[贝叶斯网络](symptom-networks.bayesian-networks.html)借 v 结构与额外假设尝试“方向”，[个体动态网络](symptom-networks.temporal-networks.html)利用时间次序，而[网络干预分析](symptom-networks.network-intervention.html)依靠随机化试验才到达“因果”。
+
 ## 先验知识整合：TF–靶基因数据库、ChIP-seq 与 ATAC {#prior-knowledge}
 
 ### 为什么需要先验
@@ -606,7 +839,7 @@ $$
 
 1. **共表达网络如何去混杂？** Parsana 等（2019, *Genome Biology*，DOI: [10.1186/s13059-019-1700-9](https://doi.org/10.1186/s13059-019-1700-9)）显示，技术因素和细胞组成会制造大量虚假共表达，用主成分校正可减少假边，但也可能去掉真实的全局信号。校正多少才“恰好”，尚无公认标准。
 2. **扰动数据能否让推断真正因果？** 全基因组 Perturb-seq（Replogle 等, 2022, *Cell*，DOI: [10.1016/j.cell.2022.05.013](https://doi.org/10.1016/j.cell.2022.05.013)）提供了大规模敲低–表达响应。如何把这类数据与观测数据结合、在何种假设下可识别调控方向，是活跃的方法学问题。
-3. **计算机模拟扰动是否可信？** CellOracle（Kamimoto 等, 2023, *Nature*，DOI: [10.1038/s41586-022-05688-9](https://doi.org/10.1038/s41586-022-05688-9)）用推断的 GRN 模拟转录因子扰动。这类预测在发育以外的疾病情境中准确率如何，系统性验证仍然缺乏。
+3. **计算机模拟扰动是否可信？** CellOracle（Kamimoto 等, 2023, *Nature*，DOI: [10.1038/s41586-022-05688-9](https://doi.org/10.1038/s41586-022-05688-9)）用推断的 GRN 模拟转录因子扰动（见[单细胞 GRN 与扰动模拟](gene-network-inference.perturbation-simulation.html)），其湿实验验证集中在斑马鱼发育，在造血体系中主要是与已知表型对照。这类预测在发育以外的疾病情境中准确率如何、能否用大规模 Perturb-seq 数据系统检验，仍然缺乏答案。
 4. **单细胞多组学推断**：同时测量转录组与染色质可及性的多组学数据使“增强子–基因–转录因子”三元调控可以被直接建模（SCENIC+，Bravo González-Blas 等, 2023）。Badia-i-Mompel 等（2023, *Nature Reviews Genetics*）的综述指出，这类方法的评估仍缺乏统一的金标准与基准，不同方法在同一数据上给出的网络重叠有限。
 5. **网络如何连接 GWAS 与疾病机制？** “全基因模型”（Boyle, Li & Pritchard, 2017, *Cell*，DOI: [10.1016/j.cell.2017.05.038](https://doi.org/10.1016/j.cell.2017.05.038)）认为大量外周基因通过调控网络影响少数核心基因。能否用组织特异的调控网络定量检验这一假说，仍是开放问题。
 6. **差异网络的统计推断**：在两种条件间比较整个网络（而不是逐边比较）时，如何在高维、小样本、细胞组成变化的情况下控制假阳性，仍缺少被广泛接受的标准做法。
@@ -640,14 +873,18 @@ $$
 9. **误用**：贝叶斯网络学出的箭头就是因果方向。→ **正解**：仅用观测数据只能确定到马尔可夫等价类，多数箭头不可识别；需要干预或时间信息。
 10. **误用**：用某数据库作先验，再用同一数据库作金标准评估。→ **正解**：这是循环论证；评估用的金标准应独立于推断时使用的先验。
 11. **误用**：只报告 AUROC。→ **正解**：真边极稀少时 AUROC 区分度低，应报告 AUPR 及其相对随机的比值、早期精度，以及金标准的来源与覆盖范围。
+12. **误用**：把 CellOracle 等计算机扰动模拟的结果写成“敲除该转录因子会导致……”。→ **正解**：模拟基于簇内共变与基序先验的线性网络，只能预测已有细胞状态之间的相对偏移；结论应写成“模拟提示”，并用真实扰动实验验证。
+13. **误用**：把 $\mathbf x(t)=J\,\mathbf x(t-1)$ 中的 $J$ 称为马尔可夫转移矩阵。→ **正解**：$J$ 作用于表达向量，是 VAR(1) 的系数矩阵；马尔可夫链的转移矩阵作用于状态的概率分布，行和为 1。
+14. **误用**：布尔网络的周期吸引子就是生物学振荡。→ **正解**：同步更新可能制造出异步更新下并不存在的周期环；结论应在不同更新方式下检验。
 
 ## 关联知识 {#related}
 
 - [生物分子网络与拓扑特征](molecular-networks.html)：实验验证的物理相互作用、数据库推断的功能关联与统计共表达三类边的区别，以及网络基序（ARACNe 可能误删前馈环）。
 - [网络构建与统计验证](network-construction.html)：边权估计（相关、偏相关、互信息、收缩与正则化）、阈值选择、Fisher $z$ 变换与置换检验的一般原理。
-- [症状网络与网络精神病学](symptom-networks.html)：偏相关与正则化高斯图模型（EBICglasso），是“直接关联”类推断方法在另一领域的应用。
+- [症状网络与网络精神病学](symptom-networks.html)：偏相关与正则化高斯图模型（EBICglasso），是“直接关联”类推断方法在另一领域的应用；其[贝叶斯网络与有向无环图](symptom-networks.bayesian-networks.html)讨论了同一套方向识别问题，也可以放到“关联 → 方向 → 因果”的数据阶梯上比较。
 - [社团结构与社区发现](community-structure.html)：WGCNA 的模块检测本质上是基于 TOM 距离的层次聚类与社团划分。
-- [网络可控性与稳定性](controllability.html)：线性 ODE 模型 $\dot{\mathbf x}=A\mathbf x+B\mathbf u$ 是可控性分析的出发点；推断得到的有向网络可作为可控性分析的输入，但其边的不确定性应一并考虑。
+- [网络可控性与稳定性](controllability.html)：线性 ODE 模型 $\dot{\mathbf x}=A\mathbf x+B\mathbf u$ 是可控性分析的出发点；推断得到的有向网络可作为可控性分析的输入，但其边的不确定性应一并考虑。布尔网络与吸引子的控制（反馈顶点集、稳定基序）见[非线性网络的控制](controllability.nonlinear-control.html)。
+- [信号转导网络](molecular-networks.signaling-networks.html)与[网络基序](molecular-networks.network-motifs.html)：Hill 函数、超敏感、拨动开关与振荡子的生物学背景，与[调控动力学模型](gene-network-inference.regulatory-dynamics.html)互为补充。
 - [脑连接组：结构与功能连接](brain-connectome.html)：功能连接同样是从相关估计网络，面临相同的间接效应与混杂问题。
 - [疾病模块、网络邻近度与药物重定位](network-medicine.html)：推断得到的模块与关键基因如何进一步用于疾病模块分析与药物重定位。
 - [研究问题、可复现分析与敏感性分析](reproducible-research.html)：模块与 hub 的稳定性检验、样本量与参数敏感性。
@@ -718,6 +955,19 @@ $$
 - **阅读提示**：注意作者如何构建模拟数据（用 BoolODE 从已知布尔模型模拟单细胞表达），以及 AUPR 比值、早期精度比等指标的定义。
 - **思考题**：如果推断方法在真实数据上接近随机，SCENIC 为什么仍被广泛使用？它的哪一步弥补了纯共表达推断的不足？
 
+### Kamimoto 等 2023：Dissecting cell identity via network inference and in silico gene perturbation
+
+- **背景**：单细胞 GRN 推断大多止于“列出调控关系”，难以直接回答“改变某个转录因子会怎样”。*Nature* 614:742–751，DOI [10.1038/s41586-022-05688-9](https://doi.org/10.1038/s41586-022-05688-9)。论文精读见 [Kamimoto 2023](paper-kamimoto2023_celloracle.html)。
+- **核心内容**：CellOracle 用 scATAC-seq 与基序构建基础 GRN，在每个细胞簇内用正则化线性回归估计调控系数，沿网络传播转录因子敲除的影响，把表达变化转换为细胞在发育轨迹上的移动，并用扰动得分与分化方向比较；在斑马鱼中做了实验验证，在小鼠与人造血中重现了已知扰动表型。
+- **阅读提示**：对照[单细胞 GRN 与扰动模拟](gene-network-inference.perturbation-simulation.html)理解每一步的假设；重点看作者在讨论部分列出的局限。
+- **思考题**：如果某个转录因子与其“靶基因”的共变来自一个未测的共同上游，CellOracle 的模拟会给出什么结果？怎样设计实验区分这两种情形？
+
+### Gardner、Cantor & Collins 2000：Construction of a genetic toggle switch in *Escherichia coli*
+
+- **背景**：合成生物学希望从简单的调控元件出发，构建具有指定动力学性质的基因线路。*Nature* 403:339–342，DOI [10.1038/35002131](https://doi.org/10.1038/35002131)。
+- **核心内容**：用两个相互抑制的启动子构建双稳态的拨动开关，给出预测双稳态条件的简单理论（抑制的协同性、两个启动子强度的平衡），并用短暂的化学或温度诱导在两个稳态之间切换。
+- **阅读提示**：配合[调控动力学模型](gene-network-inference.regulatory-dynamics.html)中的零斜线分析，自己推导对称情形的双稳态条件。
+
 ### 其他引用文献（按专题内出现顺序）
 
 - Oldham MC 等 2008. Functional organization of the transcriptome in human brain. *Nature Neuroscience* 11:1271–1282. DOI [10.1038/nn.2207](https://doi.org/10.1038/nn.2207)
@@ -738,6 +988,22 @@ $$
 - Papili Gao N 等 2018. SINCERITIES. *Bioinformatics* 34:258–266. DOI [10.1093/bioinformatics/btx575](https://doi.org/10.1093/bioinformatics/btx575)
 - Specht AT, Li J 2017. LEAP. *Bioinformatics* 33:764–766. DOI [10.1093/bioinformatics/btw729](https://doi.org/10.1093/bioinformatics/btw729)
 - Chan TE, Stumpf MPH, Babtie AC 2017. Gene regulatory network inference from single-cell data using multivariate information measures（PIDC）. *Cell Systems* 5:251–267. DOI [10.1016/j.cels.2017.08.014](https://doi.org/10.1016/j.cels.2017.08.014)
+- Kauffman SA 1969. Metabolic stability and epigenesis in randomly constructed genetic nets. *Journal of Theoretical Biology* 22:437–467. DOI [10.1016/0022-5193(69)90015-0](https://doi.org/10.1016/0022-5193(69)90015-0)
+- Garg A 等 2008. Synchronous versus asynchronous modeling of gene regulatory networks. *Bioinformatics* 24:1917–1925. DOI [10.1093/bioinformatics/btn336](https://doi.org/10.1093/bioinformatics/btn336)
+- Li F 等 2004. The yeast cell-cycle network is robustly designed. *PNAS* 101:4781–4786. DOI [10.1073/pnas.0305937101](https://doi.org/10.1073/pnas.0305937101)
+- Huang S 等 2005. Cell fates as high-dimensional attractor states of a complex gene regulatory network. *Physical Review Letters* 94:128701. DOI [10.1103/PhysRevLett.94.128701](https://doi.org/10.1103/PhysRevLett.94.128701)
+- Shmulevich I 等 2002. Probabilistic Boolean networks: a rule-based uncertainty model for gene regulatory networks. *Bioinformatics* 18:261–274. DOI [10.1093/bioinformatics/18.2.261](https://doi.org/10.1093/bioinformatics/18.2.261)
+- Lähdesmäki H, Shmulevich I, Yli-Harja O 2003. On learning gene regulatory networks under the Boolean network model. *Machine Learning* 52:147–167. DOI [10.1023/A:1023905711304](https://doi.org/10.1023/A:1023905711304)
+- Müssel C, Hopfensitz M, Kestler HA 2010. BoolNet—an R package for generation, reconstruction and analysis of Boolean networks. *Bioinformatics* 26:1378–1380. DOI [10.1093/bioinformatics/btq124](https://doi.org/10.1093/bioinformatics/btq124)
+- Wang RS, Saadatpour A, Albert R 2012. Boolean modeling in systems biology: an overview of methodology and applications. *Physical Biology* 9:055001. DOI [10.1088/1478-3975/9/5/055001](https://doi.org/10.1088/1478-3975/9/5/055001)
+- Cherry JL, Adler FR 2000. How to make a biological switch. *Journal of Theoretical Biology* 203:117–133. DOI [10.1006/jtbi.2000.1068](https://doi.org/10.1006/jtbi.2000.1068)
+- Elowitz MB, Leibler S 2000. A synthetic oscillatory network of transcriptional regulators. *Nature* 403:335–338. DOI [10.1038/35002125](https://doi.org/10.1038/35002125)
+- Gillespie DT 2000. The chemical Langevin equation. *Journal of Chemical Physics* 113:297–306. DOI [10.1063/1.481811](https://doi.org/10.1063/1.481811)
+- Elowitz MB 等 2002. Stochastic gene expression in a single cell. *Science* 297:1183–1186. DOI [10.1126/science.1070919](https://doi.org/10.1126/science.1070919)
+- Swain PS, Elowitz MB, Siggia ED 2002. Intrinsic and extrinsic contributions to stochasticity in gene expression. *PNAS* 99:12795–12800. DOI [10.1073/pnas.162041399](https://doi.org/10.1073/pnas.162041399)
+- Raj A, van Oudenaarden A 2008. Nature, nurture, or chance: stochastic gene expression and its consequences. *Cell* 135:216–226. DOI [10.1016/j.cell.2008.09.050](https://doi.org/10.1016/j.cell.2008.09.050)
+- La Manno G 等 2018. RNA velocity of single cells. *Nature* 560:494–498. DOI [10.1038/s41586-018-0414-6](https://doi.org/10.1038/s41586-018-0414-6)
+- Dixit A 等 2016. Perturb-Seq: dissecting molecular circuits with scalable single-cell RNA profiling of pooled genetic screens. *Cell* 167:1853–1866. DOI [10.1016/j.cell.2016.11.038](https://doi.org/10.1016/j.cell.2016.11.038)
 - Han H 等 2018. TRRUST v2. *Nucleic Acids Research* 46:D380–D386. DOI [10.1093/nar/gkx1013](https://doi.org/10.1093/nar/gkx1013)
 - Garcia-Alonso L 等 2019. Benchmark and integration of resources for the estimation of human transcription factor activities（DoRothEA）. *Genome Research* 29:1363–1375. DOI [10.1101/gr.240663.118](https://doi.org/10.1101/gr.240663.118)
 - Müller-Dott S 等 2023. Expanding the coverage of regulons from high-confidence prior knowledge for accurate estimation of transcription factor activities（CollecTRI）. *Nucleic Acids Research* 51:10934–10949. DOI [10.1093/nar/gkad841](https://doi.org/10.1093/nar/gkad841)
@@ -764,6 +1030,9 @@ $$
 | 教程 | [pySCENIC 文档](https://pyscenic.readthedocs.io/) 与 Van de Sande 等 2020 流程论文 [doi.org/10.1038/s41596-020-0336-2](https://doi.org/10.1038/s41596-020-0336-2) | 单细胞 GRN 标准流程；需下载数 GB 的 cisTarget 数据库 |
 | 工具 | [BEELINE（GitHub）](https://github.com/Murali-group/Beeline) | 用统一流程比较多种推断算法并计算 AUPRC 与早期精度，可复现评估论文 |
 | 工具 | [decoupler](https://decoupler-py.readthedocs.io/) | 用 CollecTRI、DoRothEA 等先验调控网络估计转录因子活性 |
+| 工具 | [CellOracle](https://github.com/morris-lab/CellOracle)（[文档](https://morris-lab.github.io/CellOracle.documentation/)） | Python 包：基础 GRN 构建、按簇 GRN 推断与转录因子扰动模拟；许可证为仅限非商业学术用途的修改版 Apache 2.0 |
+| 软件 | [BoolNet（CRAN）](https://cran.r-project.org/package=BoolNet) | R 包：同步、异步与概率布尔网络的模拟、吸引子分析，以及从时间序列重建布尔规则（REVEAL、最佳拟合扩展） |
+| 工具 | [BoolODE](https://github.com/Murali-group/BoolODE)（[文档](https://murali-group.github.io/Beeline/BoolODE.html)） | 把布尔模型转成带噪声的微分方程并模拟单细胞数据，BEELINE 用它生成评测数据 |
 | 教材 | Barabási, *Network Science*, http://networksciencebook.com/ | 该书不设基因网络推断专章；度分布与无标度拟合（Ch. 4 The Scale-Free Property）、社团（Ch. 9 Communities）可作为 WGCNA 背景阅读 |
 
 ## 开放问题 {#questions}

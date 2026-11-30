@@ -27,13 +27,13 @@
 
 <table>
 <tr>
-<td align="center"><b>19</b><br><sub>知识专题</sub></td>
+<td align="center"><b>20</b><br><sub>知识专题</sub></td>
 <td align="center"><b>300+</b><br><sub>知识页面</sub></td>
 <td align="center"><b>50+</b><br><sub>讲解视频</sub></td>
 <td align="center"><b>14</b><br><sub>交互可视化</sub></td>
 <td align="center"><b>200+</b><br><sub>Python 示例</sub></td>
-<td align="center"><b>43</b><br><sub>论文精读</sub></td>
-<td align="center"><b>55</b><br><sub>数据库与软件</sub></td>
+<td align="center"><b>49</b><br><sub>论文精读</sub></td>
+<td align="center"><b>70</b><br><sub>数据库与软件</sub></td>
 </tr>
 </table>
 
@@ -44,7 +44,7 @@
 <td width="50%" valign="top">
 <a href="https://bionetwork.xizhe.net/courses.html"><img src=".github/readme/courses.jpg" alt="课程视频"></a>
 <h3>🎬 课程视频</h3>
-按讲次组织的系列讲解：绪论、图论基础、网络模型、社团发现。每集七到十二分钟，配中文字幕和文字稿，可以按自己的节奏观看，下次打开从上次停下的地方继续。
+按讲次组织的系列讲解：绪论、图论基础、网络模型、社团发现、网络上的传播、网络控制六讲已上线；脑网络构建、脑影像数据实践、症状网络、基因调控网络推断四讲先提供分集大纲与测验。每集七到十五分钟，配中文字幕和文字稿，可以按自己的节奏观看，下次打开从上次停下的地方继续。
 </td>
 <td width="50%" valign="top">
 <a href="https://bionetwork.xizhe.net/network-models.html"><img src=".github/readme/topic.jpg" alt="专题页面"></a>
@@ -62,9 +62,9 @@
 <h3>💻 代码库</h3>
 两百多个完整、可运行的 Python 示例，附输出图与解读，可在浏览器中直接运行，也可下载为 Notebook。
 <h3>📚 文献知识库</h3>
-43 篇重要论文的中文精读：研究问题、设计、方法、结论、证据与局限。
+49 篇重要论文的中文精读：研究问题、设计、方法、结论、证据与局限。
 <h3>🗂️ 数据与软件</h3>
-55 个常用的生物医学网络数据库与分析软件，每个都有中文介绍。
+70 个常用的生物医学网络数据库与分析软件，每个都有中文介绍。
 <h3>🔎 知识索引与搜索</h3>
 汇集全站的正式定义与公式；搜索支持中文、英文和常见缩写，如 FC、PPI、modularity。
 </td>
@@ -77,7 +77,7 @@
 |:-:|---|---|
 | 🔵 | [**网络基础理论**](https://bionetwork.xizhe.net/d-theory.html) | 复杂系统与网络的数学表示 · 网络结构指标与随机图 · 小世界与无标度网络模型 · 社团结构与社区发现 · 度相关性与网络结构的高阶统计 · 网络构建与统计验证 |
 | 🟣 | [**网络动力学与控制**](https://bionetwork.xizhe.net/d-dynamics.html) | 网络上的传播与免疫 · 同步与协同动力学 · 网络鲁棒性、渗流与级联失效 · 网络可控性与稳定性 |
-| 🧠 | [**脑网络与连接组**](https://bionetwork.xizhe.net/d-brain.html) | 脑连接组：结构与功能连接 · 动态功能连接与多层脑网络 |
+| 🧠 | [**脑网络与连接组**](https://bionetwork.xizhe.net/d-brain.html) | 脑连接组：结构与功能连接 · 动态功能连接与多层脑网络 · fMRI 数据与脑网络分析实践 |
 | 🟠 | [**症状网络与网络精神病学**](https://bionetwork.xizhe.net/d-symptom.html) | 症状网络与网络精神病学 |
 | 🧬 | [**分子网络与基因调控**](https://bionetwork.xizhe.net/d-molecular.html) | 生物分子网络与拓扑特征 · 基因调控网络推断与共表达分析 |
 | 💊 | [**网络医学与药物网络**](https://bionetwork.xizhe.net/d-medicine.html) | 疾病模块、网络邻近度与药物重定位 |

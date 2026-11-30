@@ -52,6 +52,7 @@ topics:
   - {id: controllability, domain: dynamics, legacy: L07, title: 网络可控性与稳定性, en: Network controllability and stability}
   - {id: brain-connectome, domain: brain, legacy: L09, title: 脑连接组：结构与功能连接, en: "The connectome: structural and functional connectivity"}
   - {id: dynamic-brain-networks, domain: brain, legacy: L10, title: 动态功能连接与多层脑网络, en: Dynamic and multilayer brain networks}
+  - {id: fmri-data-practice, domain: brain, legacy: L17, title: fMRI 数据与脑网络分析实践, en: "fMRI data in practice: from scanner to connectivity matrix"}
   - {id: symptom-networks, domain: symptom, legacy: L11, title: 症状网络与网络精神病学, en: Symptom networks and network psychiatry}
   - {id: molecular-networks, domain: molecular, legacy: L12, title: 生物分子网络与拓扑特征, en: Biomolecular networks and their topology}
   - {id: gene-network-inference, domain: molecular, legacy: L13, title: 基因调控网络推断与共表达分析, en: Gene network inference and co-expression}

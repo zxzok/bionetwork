@@ -1,0 +1,112 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>脑影像数据结构：组织与描述神经影像实验数据的格式 · 生物医学网络科学</title><meta name="description" content="论文精读：The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Serif+SC:wght@600;700&display=swap"><link rel="stylesheet" href="assets/css/site.css?v=27b56190"><script>try{var t=localStorage.getItem("bcna:theme");if(t)document.documentElement.setAttribute("data-theme",JSON.parse(t))}catch(e){}</script></head><body class="dom-brain"><header class="topbar"><div class="topbar-inner"><button class="menu-btn" type="button" aria-label="打开知识目录" aria-expanded="false">☰ 目录</button><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" opacity=".55"><line x1="6" y1="7" x2="18" y2="5"/><line x1="6" y1="7" x2="13" y2="19"/><line x1="18" y1="5" x2="13" y2="19"/><line x1="18" y1="5" x2="22" y2="15"/><line x1="13" y1="19" x2="22" y2="15"/></g><circle cx="6" cy="7" r="3" fill="#3047c2"/><circle cx="18" cy="5" r="2.4" fill="#3047c2"/><circle cx="13" cy="19" r="4" fill="#d9661f"/><circle cx="22" cy="15" r="2.2" fill="#3047c2"/></svg><span>生物医学网络科学<small>Biomedical Network Science</small></span></a><nav class="topnav" aria-label="主导航"><a href="index.html">首页</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html" aria-current="page">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a></nav><form class="top-search" action="search.html" role="search"><input type="search" name="q" placeholder="搜索概念、算法、论文…" aria-label="站内搜索"></form><button class="theme-btn" type="button" aria-label="切换深浅色">◐</button></div></header><div class="shell"><nav class="rail tree" aria-label="知识体系"><details class="dom-theory"><summary>网络基础理论</summary><ol><li><a href="d-theory.html">领域概览</a></li><li><a href="network-basics.html" data-lec="L01">复杂系统与网络的数学表示</a></li><li><a href="network-metrics.html" data-lec="L02">网络结构指标与随机图</a></li><li><a href="network-models.html" data-lec="L03">小世界与无标度网络模型</a></li><li><a href="community-structure.html" data-lec="L04">社团结构与社区发现</a></li><li><a href="degree-correlations.html">度相关性与网络结构的高阶统计</a></li><li><a href="network-construction.html">网络构建与统计验证</a></li></ol></details><details class="dom-dynamics"><summary>网络动力学与控制</summary><ol><li><a href="d-dynamics.html">领域概览</a></li><li><a href="spreading.html" data-lec="L05">网络上的传播与免疫</a></li><li><a href="synchronization.html" data-lec="L06">同步与协同动力学</a></li><li><a href="robustness.html">网络鲁棒性、渗流与级联失效</a></li><li><a href="controllability.html" data-lec="L07">网络可控性与稳定性</a></li></ol></details><details class="dom-brain" open><summary>脑网络与连接组</summary><ol><li><a href="d-brain.html">领域概览</a></li><li><a href="brain-connectome.html" data-lec="L09">脑连接组：结构与功能连接</a></li><li><a href="dynamic-brain-networks.html" data-lec="L10">动态功能连接与多层脑网络</a></li><li><a href="fmri-data-practice.html" aria-current="page" data-lec="L17">fMRI 数据与脑网络分析实践</a><ol class="sub"><li><a href="fmri-data-practice.bold-signal.html"><span class="n">01</span>BOLD 信号与神经血管耦合</a></li><li><a href="fmri-data-practice.hrf-design.html"><span class="n">02</span>血流动力学响应与实验设计</a></li><li><a href="fmri-data-practice.glm.html"><span class="n">03</span>一般线性模型与组水平推断</a></li><li><a href="fmri-data-practice.task-rest-naturalistic.html"><span class="n">04</span>任务态、静息态与自然观影</a></li><li><a href="fmri-data-practice.preprocessing-pipeline.html"><span class="n">05</span>预处理流程</a></li><li><a href="fmri-data-practice.motion-denoising.html"><span class="n">06</span>头动与去噪</a></li><li><a href="fmri-data-practice.data-formats.html"><span class="n">07</span>数据格式：DICOM、NIfTI 与 BIDS</a></li><li><a href="fmri-data-practice.tool-ecosystem.html"><span class="n">08</span>分析工具生态</a></li><li><a href="fmri-data-practice.nilearn-pipeline.html"><span class="n">09</span>从 4D 影像到连接矩阵</a></li><li><a href="fmri-data-practice.group-inference-pitfalls.html"><span class="n">10</span>组间比较与预测建模的统计陷阱</a></li><li><a href="fmri-data-practice.open-data.html"><span class="n">11</span>公开数据资源与使用规范</a></li><li><a href="fmri-data-practice.methods-reporting.html"><span class="n">12</span>方法部分怎么写</a></li><li><a href="fmri-data-practice.derivations.html"><span class="n">13</span>数学推导与算法</a></li><li><a href="fmri-data-practice.frontiers.html"><span class="n">14</span>研究前沿与开放问题</a></li><li><a href="fmri-data-practice.biomedical.html"><span class="n">15</span>生物医学应用</a></li><li><a href="fmri-data-practice.limitations.html"><span class="n">16</span>适用范围与常见误用</a></li></ol></li></ol></details><details class="dom-symptom"><summary>症状网络与网络精神病学</summary><ol><li><a href="d-symptom.html">领域概览</a></li><li><a href="symptom-networks.html" data-lec="L11">症状网络与网络精神病学</a></li></ol></details><details class="dom-molecular"><summary>分子网络与基因调控</summary><ol><li><a href="d-molecular.html">领域概览</a></li><li><a href="molecular-networks.html" data-lec="L12">生物分子网络与拓扑特征</a></li><li><a href="gene-network-inference.html" data-lec="L13">基因调控网络推断与共表达分析</a></li></ol></details><details class="dom-medicine"><summary>网络医学与药物网络</summary><ol><li><a href="d-medicine.html">领域概览</a></li><li><a href="network-medicine.html" data-lec="L14">疾病模块、网络邻近度与药物重定位</a></li></ol></details><details class="dom-methods"><summary>计算方法与研究规范</summary><ol><li><a href="d-methods.html">领域概览</a></li><li><a href="analysis-workflow.html" data-lec="L08">网络分析流程与 NetworkX 实践</a></li><li><a href="reproducible-research.html" data-lec="L15">研究问题、可复现分析与敏感性分析</a></li><li><a href="reporting-frontiers.html" data-lec="L16">结果呈现与研究前沿</a></li></ol></details><div class="tree-links"><a href="index.html">首页</a><a href="lab.html">可视化实验室</a><a href="code.html">计算方法与代码库</a><a href="papers.html">文献知识库</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="search.html">站内搜索</a><a href="about.html">关于本站</a></div></nav><main id="main"><div class="lec-grid"><div style="min-width:0"><div class="lec-head"><nav class="crumb"><a href="papers.html">文献知识库</a> › 脑网络与连接组</nav><div class="eyebrow"><b>经典论文</b><span>难度：入门</span></div><h1>脑影像数据结构：组织与描述神经影像实验数据的格式</h1><p class="porig big">The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments</p><p class="small">Gorgolewski KJ, Auer T, Calhoun VD, Craddock RC, Das S, Duff EP, et al. · <i>Scientific Data</i> 2016 · <a href="https://doi.org/10.1038/sdata.2016.44" target="_blank" rel="noopener">DOI: 10.1038/sdata.2016.44</a></p><div class="chips"><span class="chip">BIDS</span><span class="chip">数据标准</span><span class="chip">NIfTI</span><span class="chip">JSON 元数据</span><span class="chip">数据共享</span><span class="chip">OpenNeuro</span><span class="chip">BIDS Validator</span></div><div class="objectives"><h2>一句话</h2><p style="margin:0">提出用目录结构、命名规则和 JSON/TSV 元数据组织 MRI 数据的 BIDS 标准，使数据可被人和程序直接理解。</p><p class="small" style="margin:8px 0 0">相关专题：<a href="fmri-data-practice.html">fMRI 数据与脑网络分析实践</a>、<a href="brain-connectome.html">脑连接组：结构与功能连接</a></p></div></div><section class="block prose" id="notes"><h2 id="一句话看懂">一句话看懂</h2>
+<p>同一个实验室里，不同人存放 MRI
+数据的方式都可能不一样，换个人、换个软件就得重新整理。BIDS（Brain
+Imaging Data Structure）规定了一套简单的约定：影像用 NIfTI
+存储，扫描参数写进同名的 JSON 文件，被试信息和实验事件写成 TSV
+表格，<strong>文件夹层级和文件名本身就说明了文件是什么</strong>。这样，数据不经人工解释就能被别人读懂，也能被自动化流程直接处理。</p>
+<h2 id="研究背景与问题">研究背景与问题</h2>
+<p>每年有数万名被试为研究接受扫描，但如何组织和描述这些数据一直没有共识：别人难以理解和复用数据，变量含义不明导致错误，软件也无法自动读取元数据或检查数据是否完整。</p>
+<p>已有方案各有缺陷。完整的数据库管理系统对小实验室负担太重，而且多数分析软件需要的是硬盘上的文件。基于
+XML 的 XCEDE 允许文件任意放置、也不规定影像格式，作者认为 XML
+对非信息学背景的研究者太难用、缺乏格式细节、分析软件支持有限，因而没有被广泛采用。OpenfMRI
+数据库的格式依靠固定的文件名和路径，用压缩 NIfTI
+存储影像，简单实用，但不支持生理记录、弥散成像和场图，也没有多次扫描（纵向研究）的正式方案。</p>
+<h2 id="核心思想与方法">核心思想与方法</h2>
+<div class="callout-def">
+<p><strong>BIDS 的四条核心约定</strong></p>
+<ol type="1">
+<li><strong>复用现成格式</strong>：影像用 NIfTI（压缩为
+<code>.nii.gz</code>）；键值型元数据用 JSON；表格型元数据用制表符分隔的
+TSV，缺失值写 <code>n/a</code>。</li>
+<li><strong>文件名即说明</strong>：文件名由一串“键-值”对加文件类型组成，如
+<code>sub-01_task-stopsignal_bold.nii.gz</code>；键和文件类型由标准预定义，值由用户选择。目录按
+<code>sub-&lt;标签&gt;/[ses-&lt;标签&gt;/]</code>
+和数据类型（<code>anat</code>、<code>func</code>、<code>dwi</code>、<code>fmap</code>）分层。</li>
+<li><strong>分级的元数据要求</strong>：只把完成基本分析所需的最少字段设为必需，其余为推荐或可选，以降低采用门槛。</li>
+<li><strong>继承原则</strong>：元数据文件可以放在数据集、被试、会话或单次采集四个层级，下层自动继承上层，并可覆盖上层的值。</li>
+</ol>
+</div>
+<p><strong>必需与推荐的元数据</strong>（v1.0）：结构像只需标明类型（如
+T1w、T2w）；功能像必须给出任务名（静息态可写
+<code>rest</code>）、以秒为单位的重复时间，以及任务中所有事件的开始时间和持续时间（<code>_events.tsv</code>
+中的 <code>onset</code>、<code>duration</code> 两列）；弥散像必须提供 b
+值和梯度方向文件；生理记录须给出相对于扫描开始的起始时间和采样频率。层采集时间、相位编码方向、有效回波间隔、回波时间等是<strong>推荐</strong>字段，缺失时相应的校正（层间时间校正、畸变校正）就无法进行。缺少必需项，验证器报错；缺少推荐项，验证器给出警告。</p>
+<p><strong>原始数据与衍生数据分开</strong>：处理结果放在单独的
+<code>derivatives</code>
+目录，沿用相似的目录结构，避免误改原始数据。</p>
+<p><strong>示例流程</strong>：作者以 OpenfMRI 的 ds000009 数据集（29
+名被试，含结构像、弥散像和 4 个任务）演示了五步：用 dcm2niix 把 DICOM
+转为 NIfTI 并生成含大部分必需与推荐字段的
+JSON；按规则建目录、重命名；编写各任务的 <code>_events.tsv</code>
+和根目录的 <code>participants.tsv</code>；补充任务名并编写
+<code>dataset_description.json</code>；最后用 BIDS Validator 检查。</p>
+<pre><code>ds000009/                         （示意）
+├── dataset_description.json
+├── participants.tsv
+├── task-stopsignal_bold.json      ← 数据集层面的元数据，各被试继承
+└── sub-01/
+    ├── anat/sub-01_T1w.nii.gz
+    └── func/sub-01_task-stopsignal_bold.nii.gz（及同名 .json、_events.tsv）</code></pre>
+<h2 id="主要发现">主要发现</h2>
+<p>本文是标准描述而不是实验研究，“发现”是标准本身及其形成与采用情况：</p>
+<ol type="1">
+<li><strong>社区共建</strong>：工作始于 2015 年 1 月 INCF
+神经影像数据共享工作组在斯坦福的会议，初稿脱胎于 OpenfMRI
+格式；之后通过社交媒体、学术会议和 SPM、FSL、FreeSurfer
+等软件的邮件列表征求意见（覆盖 5000 多名研究者），2015 年 9 月 21
+日发布首个候选版本，附 22 个示例数据集、验证器和 OpenfMRI
+格式转换工具；随本文发表成为 1.0.0 版。</li>
+<li><strong>验证器的设计</strong>：除检查必需和推荐元数据外，还内置启发式规则，能发现缺失值写成
+<code>NA</code>、时间单位误用毫秒、缺失扫描和被试间扫描参数不一致等问题；网页版在浏览器本地运行，数据不上传，适合不公开的敏感数据。</li>
+<li><strong>初步采用</strong>：OpenfMRI 自 2015 年 12 月改用 BIDS
+后已发布 13 个新数据集；SciTran、QAP、MRIQC 等已支持
+BIDS，C-PAC、heudiconv 等工具和 XNAT、COINS、LORIS
+等数据库正在或计划加入。</li>
+<li><strong>与自动化流程衔接</strong>：任何 BIDS 数据集都可直接输入
+MRIQC 等质控工具而无需额外元数据，这也是后来 fMRIPrep
+能自动适应数据集的基础。</li>
+</ol>
+<h2 id="怎样读这篇论文">怎样读这篇论文</h2>
+<p>全文很短：先读引言，再读“创建 BIDS
+数据集”五个步骤和讨论中的局限，并对照图 1
+的目录树看一遍自己的数据。真正的规范细节在补充材料和在线规范中，写代码或整理数据时应以当前在线版本为准（截至
+2026 年 11 月的稳定版为 1.11.2）。</p>
+<h2 id="局限与后续工作">局限与后续工作</h2>
+<ul>
+<li><strong>格式上的折中</strong>：为便于采用而选择 NIfTI，而 DICOM 或
+HDF5 能保存更完整的元数据；元数据放在单独的 JSON
+中，与数据分离，容易出错。</li>
+<li><strong>模态有限</strong>：1.0 版只覆盖 MRI，不含
+EEG、MEG、PET、动脉自旋标记和波谱。此后规范陆续扩展到 MEG（Niso 等,
+2018）、EEG（Pernet 等, 2019）、颅内 EEG、PET
+等，并加入了衍生数据的约定。</li>
+<li><strong>不能代替文字描述</strong>：机器可读的描述只能补充、不能替代数据论文对研究动机和实验设计的叙述。</li>
+<li><strong>生态建设</strong>：BIDS 的价值依赖支持它的软件。随后提出的
+BIDS Apps（Gorgolewski 等, 2017）把以 BIDS
+数据为输入的分析流程封装为容器，fMRIPrep 即是其中之一（<a
+href="paper-esteban2019_fmriprep.html">Esteban 2019</a>）；公开数据平台
+<a href="r-openneuro.html">OpenNeuro</a> 要求数据按 BIDS 组织。</li>
+</ul>
+<h2 id="关联知识">关联知识</h2>
+<ul>
+<li><a
+href="fmri-data-practice.data-formats.html">数据格式：DICOM、NIfTI 与
+BIDS</a>系统讲解了从扫描仪输出到 BIDS 数据集的转换；<a
+href="fmri-data-practice.open-data.html">公开数据资源与使用规范</a>介绍了按
+BIDS 组织的公开数据。</li>
+<li>BIDS 让预处理流程能自动读取 TR、层采集时间和场图参数，见<a
+href="fmri-data-practice.preprocessing-pipeline.html">预处理流程</a>；方法部分应写明数据组织与验证方式，见<a
+href="fmri-data-practice.methods-reporting.html">方法部分怎么写</a>。</li>
+<li>数据与代码共享的一般原则见<a
+href="reproducible-research.open-data-code.html">数据与代码共享</a>。</li>
+</ul>
+<h2 id="延伸思考">延伸思考</h2>
+<ol type="1">
+<li>BIDS
+只把极少数字段设为必需。这种“低门槛”设计有什么好处？对于静息态功能连接研究，哪些推荐字段缺失会直接影响结果的可信度？</li>
+<li>一批多年积累的 DICOM 数据按扫描日期分文件夹，被试信息记在 Excel
+表里。请列出把它整理成 BIDS 数据集的步骤，以及最可能出错的环节。</li>
+<li>公开 BIDS 数据前，需要采取哪些去标识化措施（文件头、JSON
+字段、结构像面部等）？</li>
+</ol>
+</section><nav class="pager"><a href="paper-fan2016_brainnetome.html">← 人类脑网络组图谱：基于连接结构的新脑图谱</a><a href="paper-guney2016_drugefficacy.html">基于网络的药物疗效计算机筛选 →</a></nav></div><aside class="toc" data-auto aria-label="本页目录"><b>本页目录</b></aside></div></main></div><div class="nav-scrim" hidden></div><footer class="site"><div><b>生物医学网络科学</b><span>Biomedical Network Science</span><a href="courses.html">课程视频</a><a href="project.html">课程论文</a><a href="domains.html">知识领域</a><a href="lab.html">可视化实验室</a><a href="code.html">代码库</a><a href="papers.html">文献</a><a href="resources.html">数据与软件</a><a href="glossary.html">知识索引</a><a href="about.html">关于本站</a></div></footer><script src="assets/js/site.js?v=f9da7610"></script></body></html>
