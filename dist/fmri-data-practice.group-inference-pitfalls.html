@@ -39,8 +39,12 @@ class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a hr
 中，组别系数检验的是“控制平均头动后的组间差异”，即协方差分析（ANCOVA）。几点要注意：</p>
 <ul>
 <li><strong>两组 FD 差异“不显著”不等于可以不控制。</strong> 这里两组平均
-FD 的差异
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.15</mn></mrow><annotation encoding="application/x-tex">p=0.15</annotation></semantics></math>，但把
+FD 的差异，方差齐性
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+检验
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.15</mn></mrow><annotation encoding="application/x-tex">p=0.15</annotation></semantics></math>、Welch
+检验
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.04</mn></mrow><annotation encoding="application/x-tex">p=0.04</annotation></semantics></math>，结论本身就随检验方法摇摆；把
 FD 放进模型后，显著边从 8 条降到 3 条。显著性检验回答的是“差异是否可与 0
 区分”，而混杂的大小取决于 FD 对连接的影响有多大。</li>
 <li><strong>ANCOVA 不能“校正”掉真实的组间差异。</strong>

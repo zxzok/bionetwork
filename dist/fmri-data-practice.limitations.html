@@ -14,8 +14,12 @@ QC-FC 检查残余效应。</li>
 分钟扫描带通后只剩约 46 个自由度。示例中不排除高头动被试的 scrubbing
 反而使 QC-FC 最差。</li>
 <li><strong>误区</strong>：两组平均 FD 差异不显著，就不必控制头动。→
-<strong>正解</strong>：示例中
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.15</mn></mrow><annotation encoding="application/x-tex">p=0.15</annotation></semantics></math>，但控制
+<strong>正解</strong>：示例中方差齐性
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+检验
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.15</mn></mrow><annotation encoding="application/x-tex">p=0.15</annotation></semantics></math>（Welch
+检验
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.04</mn></mrow><annotation encoding="application/x-tex">p=0.04</annotation></semantics></math>），而控制
 FD 后显著边由 8 条降为 3 条。头动应进入模型并报告分组分布。</li>
 <li><strong>误区</strong>：先带通滤波，再回归头动参数即可。→
 <strong>正解</strong>：回归量未经同样滤波会把噪声带回已滤掉的频段；应同时滤波或使用正交化的单一投影（nilearn

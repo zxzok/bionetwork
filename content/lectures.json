@@ -1141,88 +1141,115 @@
      "full_title": "大脑是一张网络",
      "ppt": "4–9",
      "content": "连接组与脑的“接线图”；人类连接组计划的数据；脑网络分析的基本框架（定义节点 → 定义边 → 构网 → 指标 → 统计与解释）；与前面图论、模型、社团、控制内容的衔接",
-     "points": "",
-     "ready": false
+     "points": "把脑区当节点、脑区之间的联系当边，就得到脑网络；连接组可以在微观、介观、宏观三个尺度上做，只有宏观尺度能在活人、大样本上测量；人类连接组计划提供了约1200名健康青年的多模态公开数据；脑网络研究的主线是“数据 → 节点 → 边 → 网络 → 指标 → 疾病”，每一步的选择都会影响结论。",
+     "ready": true,
+     "duration": 449.2,
+     "size": 59544402,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L7-01.mp4"
     },
     {
      "id": "L7-02",
      "ep": 2,
-     "title": "定义节点：电极、图谱与脑网络组图谱",
+     "title": "定义节点",
      "full_title": "定义节点：电极、图谱与脑网络组图谱",
      "ppt": "10–15",
      "content": "脑电/脑磁以电极或源空间为节点；影像数据用脑图谱划分脑区；脑网络组图谱（Brainnetome，246个亚区，按连接模式划分）；AAL、Harvard–Oxford、Schaefer、HCP-MMP 等常用图谱的划分依据与区数",
-     "points": "",
-     "ready": false
+     "points": "节点有两种来源——硬件决定（脑电、脑磁的电极）和软件划分（脑图谱）；电极网络时间分辨率高，但容积传导会让相邻电极天然相关；影像数据先配准到标准空间再套用图谱；Brainnetome 按解剖连接模式把大脑分为246个亚区；选图谱要与研究问题和数据模态匹配，同一研究内统一，关键结论换图谱复核。",
+     "ready": true,
+     "duration": 446.9,
+     "size": 58735059,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L7-02.mp4"
     },
     {
      "id": "L7-03",
      "ep": 3,
-     "title": "节点尺度与数据驱动分区",
+     "title": "节点尺度",
      "full_title": "节点尺度与数据驱动分区",
      "ppt": "16–17",
      "content": "ICA 成分与体素作节点；分区数改变密度、聚类系数、路径长度等指标；跨研究比较时必须固定图谱与尺度",
-     "points": "",
-     "ready": false
+     "points": "数据驱动的节点有组独立成分分析（ICA）、模板加字典学习和体素级网络三种；模板法便于跨研究比较，数据驱动法更贴合数据但节点不统一；同一份数据划分成20到320个脑区，边密度从约0.50降到约0.02，小世界系数从约1.2升到约11——不同图谱、不同分辨率的指标不能直接比较。",
+     "ready": true,
+     "duration": 437.1,
+     "size": 65732230,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L7-03.mp4"
     },
     {
      "id": "L7-04",
      "ep": 4,
-     "title": "三类连接：结构、功能、有效",
+     "title": "三类连接",
      "full_title": "三类连接：结构、功能、有效",
      "ppt": "18–21",
      "content": "结构连接：弥散成像与纤维追踪；功能连接：BOLD 时间序列的统计依赖；有效连接：方向与因果作用",
-     "points": "",
-     "ready": false
+     "points": "结构连接是白质纤维（弥散 MRI，无向、相对稳定），功能连接是活动的统计依赖（fMRI、脑电，随状态变化），有效连接是有方向的因果影响（需要模型估计）；纤维方向由水分子扩散估计，FA 衡量各向异性；功能连接最常用 Pearson 相关，组统计前做 Fisher z 变换；功能连接强不代表有直接纤维。",
+     "ready": true,
+     "duration": 431.3,
+     "size": 38261877,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L7-04.mp4"
     },
     {
      "id": "L7-05",
      "ep": 5,
-     "title": "相关、偏相关与四种网络",
+     "title": "偏相关",
      "full_title": "相关、偏相关与四种网络",
      "ppt": "22–23",
      "content": "相关与偏相关的区别（直接与间接关联）；有向/无向 × 加权/二值四种网络",
-     "points": "",
-     "ready": false
+     "points": "A 同时驱动 B 和 C 时，B 与 C 的相关可达0.64，但偏相关为0；偏相关是控制其余脑区后剩下的相关，可由精度矩阵 Θ = Σ⁻¹ 直接得到，时间点少时用 graphical lasso 估计稀疏的 Θ；按方向和权重组合，脑网络有无向加权、无向二值、有向加权、有向二值四种，最常见的是无向加权的相关矩阵。",
+     "ready": true,
+     "duration": 427.3,
+     "size": 46526836,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L7-05.mp4"
     },
     {
      "id": "L7-06",
      "ep": 6,
-     "title": "稀疏化与阈值：从矩阵到网络",
+     "title": "稀疏化与阈值",
      "full_title": "稀疏化与阈值：从矩阵到网络",
      "ppt": "24–29",
      "content": "绝对阈值与比例阈值；负相关与全局信号回归；有向网络与有效连接；个体网络与组水平网络；构建脑网络的六个决定",
-     "points": "",
-     "ready": false
+     "points": "相关矩阵是全连接的，要稀疏化；绝对阈值会让各人边数不同，比例阈值让边数相同、便于组间比较，并应在多个密度上检验；负相关可能由全局信号回归引入，处理方式要写明并做敏感性分析；有向网络来自 Granger 因果或 DCM；246个脑区有30135条边，逐边检验需用 NBS 等方法控制错误率；构建脑网络要做六个决定。",
+     "ready": true,
+     "duration": 442.4,
+     "size": 47969737,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L7-06.mp4"
     },
     {
      "id": "L7-07",
      "ep": 7,
-     "title": "高阶脑网络：超图、动态连接与多层网络",
+     "title": "高阶脑网络",
      "full_title": "高阶脑网络：超图、动态连接与多层网络",
      "ppt": "30–38",
      "content": "超图：一条超边连多个脑区及其构建方法；滑动窗口动态功能连接与窗长的影响；动态“脑状态”；多层脑网络的三种用法",
-     "points": "",
-     "ready": false
+     "points": "三种高阶脑网络各放开简单图的一个限制——超图让一条边连多个脑区（用稀疏回归构建超边），动态网络让连接随时间变（滑动窗口，窗长按 Leonardi 规则不短于 1/f_min，0.01 Hz 高通时约100秒），多层网络把多种关系叠在一起（超邻接矩阵）；纯噪声下30个时间点的窗口相关系数标准差约0.19，100个点约0.10；模型越复杂，越需要大样本和严格验证。",
+     "ready": true,
+     "duration": 437.6,
+     "size": 66856163,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L7-07.mp4"
     },
     {
      "id": "L7-08",
      "ep": 8,
-     "title": "脑网络拓扑：小世界、模块与枢纽",
+     "title": "小世界与枢纽",
      "full_title": "脑网络拓扑：小世界、模块与枢纽",
      "ppt": "39–44",
      "content": "先与零模型比较；小世界：分离与整合；功能模块；地方枢纽与连接者枢纽（参与系数）",
-     "points": "",
-     "ready": false
+     "points": "全局效率是距离倒数的平均，网络不连通也能算；任何指标先和零模型比较，σ = γ/λ > 1 视为小世界；相关网络有“传递性”，纯噪声建出的网络聚类系数也偏高（本课程模拟0.136对随机图0.100）；人脑在多种模态上都呈小世界，静息态功能连接可稳定分出7个大尺度网络；参与系数区分地方枢纽（P = 0）与连接者枢纽（度7、分到三个模块时 P ≈ 0.65）。",
+     "ready": true,
+     "duration": 438.1,
+     "size": 50558392,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L7-08.mp4"
     },
     {
      "id": "L7-09",
      "ep": 9,
-     "title": "富人俱乐部、连线经济与动手“体检”",
+     "title": "富人俱乐部",
      "full_title": "富人俱乐部、连线经济与动手“体检”",
      "ppt": "45–47",
      "content": "富人俱乐部系数与归一化；连线代价与网络经济性；用 Python 给一张模拟脑网络计算全套图指标",
-     "points": "",
-     "ready": false
+     "points": "富人俱乐部系数 φ(k) 是度大于 k 的节点之间实际边数占可能边数的比例，必须除以随机网络的值，归一化后大于1才算；人脑的富人俱乐部由楔前叶、额上回、顶上皮层及壳核、海马、丘脑等组成，承担跨模块的长程通信；本课程模拟中，把10条短边换成枢纽间长边，连线代价只增加约29%，全局效率却从0.289升到0.341；同一个矩阵在10%、20%、30%密度下，模块度从0.83降到0.34——要在多个密度上报告。",
+     "ready": true,
+     "duration": 427.2,
+     "size": 54485271,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L7-09.mp4"
     },
     {
      "id": "L7-10",
@@ -1231,18 +1258,24 @@
      "full_title": "脑网络与疾病",
      "ppt": "48–54",
      "content": "疾病常常“打击”枢纽；阿尔茨海默病、精神分裂症（失连接假说）、抑郁症（网络失衡与治疗靶点）、癫痫（致痫网络）中的脑网络发现",
-     "points": "",
-     "ready": false
+     "points": "许多脑疾病是“连接障碍”，问题从“哪个脑区异常”变成“哪些连接、哪个子网络异常”；26种脑疾病的元分析显示灰质异常集中在枢纽；本课程模拟中随机删除40%节点效率仍保留84%，先删枢纽则删到20%效率只剩34%；阿尔茨海默病的默认网络受损、精神分裂症的失连接与富人俱乐部连接减少、抑郁症的默认网络与 sgACC 失衡及 TMS 靶点、癫痫的致痫网络，是四个代表性发现。",
+     "ready": true,
+     "duration": 433.2,
+     "size": 77451725,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L7-10.mp4"
     },
     {
      "id": "L7-11",
      "ep": 11,
-     "title": "机器学习、可控性与常见陷阱",
+     "title": "预测与陷阱",
      "full_title": "机器学习、可控性与常见陷阱",
      "ppt": "55–60",
      "content": "以连接组为特征的预测与分类；脑网络的可控性；阈值、图谱、头动与多重比较等常见陷阱；本讲小结、课堂小测与课后任务",
-     "points": "",
-     "ready": false
+     "points": "连接组可以作为特征做分类和预测（CPM、功能连接指纹），但多中心自闭症数据上最好的流程准确率约67%；特征选择放在交叉验证外面会严重泄漏——本课程模拟中纯噪声数据的准确率从约49%虚高到约99%；结构网络的平均、模态、边界可控性为神经调控选靶提供依据；头动、阈值、图谱、预处理和小样本是五大陷阱；本讲三句话：脑网络是建出来的，低代价换高效率，疾病常打击枢纽。",
+     "ready": true,
+     "duration": 436.1,
+     "size": 69991268,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L7-11.mp4"
     }
    ]
   },
@@ -1259,22 +1292,28 @@
     {
      "id": "L8-01",
      "ep": 1,
-     "title": "BOLD 信号从何而来",
+     "title": "信号从何而来",
      "full_title": "BOLD 信号从何而来",
      "ppt": "5–8",
      "content": "fMRI 测量的是血氧水平依赖信号；神经活动 → 血流与血容量变化 → 脱氧血红蛋白浓度下降 → 信号升高；血流动力学响应函数（HRF）的形状与时间尺度",
-     "points": "",
-     "ready": false
+     "points": "fMRI 不直接测神经放电，测的是血氧水平依赖（BOLD）信号；神经活动增加 → 血流大幅增加、供氧“过量” → 脱氧血红蛋白减少 → T2* 加权信号升高；一个短暂事件引起的 BOLD 变化叫 HRF，约 5 秒达峰、随后下冲，二三十秒才回到基线，所以 BOLD 是神经活动间接而滞后的指标。",
+     "ready": true,
+     "duration": 471.7,
+     "size": 60683692,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L8-01.mp4"
     },
     {
      "id": "L8-02",
      "ep": 2,
-     "title": "任务设计与一般线性模型",
+     "title": "任务设计",
      "full_title": "任务设计与一般线性模型",
      "ppt": "9–14",
      "content": "组块设计与事件相关设计；刺激序列与 HRF 卷积得到预测响应；GLM 的设计矩阵、参数估计与对比；从个体到组的统计推断；任务态与静息态",
-     "points": "",
-     "ready": false
+     "points": "任务态实验用组块或事件相关设计，并且都需要基线；把刺激序列与 HRF 卷积得到预测响应，放进设计矩阵，用一般线性模型 Y = Xβ + ε 对每个体素拟合，用对比和 t 值得到全脑统计图；从个体到组要做二级分析和多重比较校正；静息态不做任务，关心哪些脑区一起波动，这是本课程脑网络的主线。",
+     "ready": true,
+     "duration": 474.1,
+     "size": 42710300,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L8-02.mp4"
     },
     {
      "id": "L8-03",
@@ -1283,98 +1322,128 @@
      "full_title": "预处理与头动",
      "ppt": "15–17",
      "content": "预处理流程总览（时间层校正、头动校正、配准、标准化、平滑、去混杂、滤波）；每一步解决什么问题；头动是功能连接的头号混杂",
-     "points": "",
-     "ready": false
+     "points": "原始 fMRI 要经过格式转换、去除前几帧、时间层校正、头动校正、配准、标准化、平滑、协变量回归、时间滤波和质量控制，每一步去掉一种干扰；帧位移 FD 是相邻时间点 6 个头动参数变化量的绝对值之和，旋转按 50 mm 半径换算；头动会让短距离连接偏高、长距离连接偏低，儿童、老人和患者动得更多，组间比较必须控制头动。",
+     "ready": true,
+     "duration": 458.2,
+     "size": 54677314,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L8-03.mp4"
     },
     {
      "id": "L8-04",
      "ep": 4,
-     "title": "分析工具与 DPABI",
+     "title": "分析工具",
      "full_title": "分析工具与 DPABI",
      "ppt": "18–19",
      "content": "SPM、FSL、AFNI、FreeSurfer、fMRIPrep、nilearn 等工具的定位与平台；DPABI 图形界面工具箱的流程",
-     "points": "",
-     "ready": false
+     "points": "SPM、FSL、AFNI 是三大经典软件包，fMRIPrep 负责标准化、可复现的预处理，CONN 和 DPABI 提供图形界面，nilearn 是 Python 里的分析与绘图库；工具没有绝对好坏，建议预处理用 fMRIPrep 或 DPABI、网络分析用 nilearn 加 NetworkX；DPABI 常算的 ALFF 和 ReHo 分别度量低频波动的幅度和局部同步性，都可以手算。",
+     "ready": true,
+     "duration": 450.8,
+     "size": 52055265,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L8-04.mp4"
     },
     {
      "id": "L8-05",
      "ep": 5,
-     "title": "DICOM、NIfTI 与 BIDS",
+     "title": "数据格式",
      "full_title": "DICOM、NIfTI 与 BIDS",
      "ppt": "20–27",
      "content": "常见影像文件格式；用 dcm2niix 把 DICOM 转为 NIfTI；NIfTI-1 头文件与仿射矩阵；用 NiBabel 读写；BIDS 的命名规则与目录结构（func 是数据类型，bold 是后缀）",
-     "points": "",
-     "ready": false
+     "points": "DICOM 是扫描仪导出的原始格式，用 dcm2niix 转成研究用的 NIfTI；NIfTI 由 348 字节的头和数据组成，affine 矩阵把体素下标映射为毫米坐标；BIDS 不是文件格式，而是文件夹组织和命名的规范（func 是数据类型，bold 是后缀）；打个比方，DICOM 是原片，NIfTI 是冲印好的照片，BIDS 是相册的整理规则。",
+     "ready": true,
+     "duration": 471.9,
+     "size": 58513724,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L8-05.mp4"
     },
     {
      "id": "L8-06",
      "ep": 6,
-     "title": "从扫描仪到分析：fMRIPrep 工作流",
+     "title": "完整工作流",
      "full_title": "从扫描仪到分析：fMRIPrep 工作流",
      "ppt": "28–30",
      "content": "一条完整工作流：DICOM → BIDS → 校验 → fMRIPrep → 去噪与建网；fMRIPrep 的输出与可视化报告；工具推荐清单",
-     "points": "",
-     "ready": false
+     "points": "一条完整工作流是 DICOM → 格式转换 → BIDS 与 Validator 检查 → fMRIPrep 预处理与 MRIQC 质控 → derivatives 中的预处理像与混杂变量表 → nilearn 与 NetworkX 分析；原始数据只读，所有结果放在 derivatives 下；fMRIPrep 输出预处理像、混杂变量表和每人一份 HTML 报告，默认不做去噪回归和平滑，这些留给分析者。",
+     "ready": true,
+     "duration": 429.5,
+     "size": 62046455,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L8-06.mp4"
     },
     {
      "id": "L8-07",
      "ep": 7,
-     "title": "nilearn 入门与可视化",
+     "title": "nilearn入门",
      "full_title": "nilearn 入门与可视化",
      "ppt": "31–36",
      "content": "nilearn 能做什么、不能做什么；常用可视化函数；掩膜、平滑、标准化与去混杂的轻量预处理；环境准备（nilearn 0.13–0.14）",
-     "points": "",
-     "ready": false
+     "points": "nilearn 是建立在 scikit-learn 和 NiBabel 之上的 Python 神经影像库，核心思想是把脑影像变成“样本 × 特征”的矩阵；它擅长连接组、可视化、解码，GLM 和数据下载也不错，预处理只提供轻量工具，扩散成像和脑电不在它的范围；掩膜、平滑、标准化、去混杂可以在一个 masker 里一次完成，平滑只做一次。",
+     "ready": true,
+     "duration": 404.9,
+     "size": 38488927,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L8-07.mp4"
     },
     {
      "id": "L8-08",
      "ep": 8,
-     "title": "从 4D 影像到连接矩阵",
+     "title": "从影像到矩阵",
      "full_title": "从 4D 影像到连接矩阵",
      "ppt": "37–43",
      "content": "实战路线：获取发育数据集（观看动画电影时的 fMRI，儿童与成人）；选择图谱；提取脑区时间序列；混杂变量与 scrubbing 规则；相关、偏相关与 tangent 连接矩阵",
-     "points": "",
-     "ready": false
+     "points": "实战用 OpenNeuro ds000228 的发育数据集——儿童和成人观看同一段动画短片时的 fMRI（观影态，不等同于静息态）；用 Schaefer 100 区图谱定义节点，NiftiLabelsMasker 把每人的 4D 影像变成“168 个时间点 × 100 个脑区”的矩阵；去噪方案要写清，scrubbing 剔除 FD > 0.5 mm 或标准化 DVARS > 1.5 的帧；ConnectivityMeasure 算出相关、偏相关或 tangent 连接矩阵，相关会把间接联系也当成边。",
+     "ready": true,
+     "duration": 482.1,
+     "size": 42056061,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L8-08.mp4"
     },
     {
      "id": "L8-09",
      "ep": 9,
-     "title": "可视化、阈值化与图指标",
+     "title": "建图与体检",
      "full_title": "可视化、阈值化与图指标",
      "ppt": "44–46",
      "content": "连接矩阵与连接组图；阈值化后转成 NetworkX 图；计算脑网络“体检报告”",
-     "points": "",
-     "ready": false
+     "points": "先把组平均连接矩阵画成热图和玻璃脑连接组，检查有无错误；负相关置零后按密度取阈值，100 个脑区、密度 15% 时保留 742 条边，转成 NetworkX 加权无向图；40 人组平均网络的“体检报告”是加权平均聚类系数 0.28、全局效率 0.50、Louvain 找到 5 个模块、模块度 0.52；效率和介数按二值图算，Louvain 要固定随机种子，指标要和同规模随机网络比较才有意义。",
+     "ready": true,
+     "duration": 420.6,
+     "size": 47807267,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L8-09.mp4"
     },
     {
      "id": "L8-10",
      "ep": 10,
-     "title": "组间比较与分类中的统计陷阱",
+     "title": "统计陷阱",
      "full_title": "组间比较与分类中的统计陷阱",
      "ppt": "47–50",
      "content": "逐边 GLM：组别为自变量、平均 FD 为协变量，FDR 校正（控制头动后显著边由 8 条减为 3 条）；儿童/成人分类要报告平衡准确率与多数类基线（平衡准确率 0.65；普通准确率 0.82，基线 0.78）；常见陷阱与检查清单",
-     "points": "",
-     "ready": false
+     "points": "组间比较对 4950 条边逐边拟合 GLM，自变量是组别、协变量是平均 FD，再做 FDR 校正；在 40 人的真实数据中，不控制头动有 8 条边显著，控制后只剩 3 条；分类时儿童约占 78%，永远猜“儿童”就有 0.78 的准确率，所以要报告平衡准确率（这里是 0.65 ± 0.20，普通准确率 0.82 与基线相差无几）；tangent 必须放进 Pipeline，所有“看全体样本”的步骤都要在交叉验证内部。",
+     "ready": true,
+     "duration": 448.7,
+     "size": 45997279,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L8-10.mp4"
     },
     {
      "id": "L8-11",
      "ep": 11,
-     "title": "拓展：GLM、解码与方法写作",
+     "title": "拓展与写作",
      "full_title": "拓展：GLM、解码与方法写作",
      "ppt": "51–53",
      "content": "nilearn 中的一阶与二阶 GLM；多体素模式解码与按 run 分组的交叉验证；方法部分应报告的内容",
-     "points": "",
-     "ready": false
+     "points": "nilearn 的 FirstLevelModel 用事件表自动生成设计矩阵、逐体素拟合并计算对比，SecondLevelModel 做组水平分析；解码问的是“能不能从活动模式判断被试在看什么”，同一 run 内相邻时间点高度相关，必须按 run 分组做交叉验证，否则准确率虚高；方法部分要写清软件版本、图谱、去噪方案、滤波、连接定义与阈值、统计模型和协变量、分类的验证方案，以及按头动排除了哪些被试。",
+     "ready": true,
+     "duration": 387.8,
+     "size": 53183950,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L8-11.mp4"
     },
     {
      "id": "L8-12",
      "ep": 12,
-     "title": "公开数据资源",
+     "title": "公开数据",
      "full_title": "公开数据资源",
      "ppt": "54–61",
      "content": "常用公开数据一览；OpenNeuro 与 BIDS；两类经典问题与对应数据；使用公开数据的规矩；本讲小结、课堂小测与课后任务",
-     "points": "",
-     "ready": false
+     "points": "没有自己的数据，可以先用 OpenNeuro、HCP、ABIDE、ADHD-200、UK Biobank、REST-meta-MDD 等公开数据把流程跑通；OpenNeuro 的数据集都按 BIDS 整理，有编号、版本号和 DOI；任务态解码和静息态临床预测是两类经典问题，第三部分的流水线换数据和标签就能用；使用公开数据要遵守使用协议、按要求引用、保护隐私、记录版本；全讲三句话：BOLD 间接而滞后，每个分析选择都会改变结果，代码化加 BIDS 才能复现。",
+     "ready": true,
+     "duration": 460.6,
+     "size": 54443087,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L8-12.mp4"
     }
    ]
   },
@@ -1394,118 +1463,154 @@
      "full_title": "从疾病到症状",
      "ppt": "4–9",
      "content": "网络医学从疾病到症状；什么是症状网络；潜变量模型（共同原因）的传统视角；分类与维度两种观点；被忽略的症状相互作用",
-     "points": "",
-     "ready": false
+     "points": "症状网络的节点是量表条目测得的症状，边是从数据中估计出的统计关联；传统的潜变量模型把精神障碍看作症状的共同原因，并假定“局部独立性”——知道了潜变量，症状之间就再没有关联；临床上症状之间常有先后和闭环，这正是网络视角要补上的一块。",
+     "ready": true,
+     "duration": 451.4,
+     "size": 77109974,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L9-01.mp4"
     },
     {
      "id": "L9-02",
      "ep": 2,
-     "title": "心理病理学网络理论",
+     "title": "网络理论",
      "full_title": "心理病理学网络理论",
      "ppt": "10–14",
      "content": "网络理论的五条原理；障碍发生的四个阶段；韧性网络与易感网络；障碍是强连接网络的稳定状态",
-     "points": "",
-     "ready": false
+     "points": "Borsboom 的网络理论认为症状构成障碍而不是反映障碍；五条原理是复杂性、症状–成分一致、直接因果联系、遵循网络结构、滞后性；外部事件激活症状后，弱连接网络会恢复，强连接网络会自我维持；在简单平均场模型里，强连接使同一压力下出现两个稳定态，这就是滞后。",
+     "ready": true,
+     "duration": 451.8,
+     "size": 71824166,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L9-02.mp4"
     },
     {
      "id": "L9-03",
      "ep": 3,
-     "title": "相关、偏相关与 EBICglasso",
+     "title": "偏相关网络",
      "full_title": "相关、偏相关与 EBICglasso",
      "ppt": "15–20",
      "content": "从量表数据到症状网络；相关与偏相关；高斯图模型与 EBICglasso；正则化的效果；读一张 PTSD 症状网络图",
-     "points": "",
-     "ready": false
+     "points": "症状网络的边用偏相关，因为相关会把经由第三个症状的间接关联也算进来；偏相关可由精度矩阵算出，多元正态下偏相关为零等价于条件独立；样本有限时用 L1 正则化的 graphical lasso 压掉虚假小边，用 EBIC 选惩罚强度；读网络图看颜色、粗细和“没有边”的地方。",
+     "ready": true,
+     "duration": 435.0,
+     "size": 47111891,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L9-03.mp4"
     },
     {
      "id": "L9-04",
      "ep": 4,
-     "title": "Ising、混合图模型与贝叶斯网络",
+     "title": "二值与有向",
      "full_title": "Ising、混合图模型与贝叶斯网络",
      "ppt": "21–24",
      "content": "二值数据的 Ising 模型与混合数据的 MGM；贝叶斯网络估计方向；马尔可夫假设与有向无环图的局限；几类症状网络模型对比",
-     "points": "",
-     "ready": false
+     "points": "“有 / 无”型条目用 Ising 模型，边权 ω 等于“另一个症状出现时，这个症状出现的对数优势增加多少”，所以可以逐节点做 L1 logistic 回归来估计；变量类型混杂用 MGM；贝叶斯网络试图从横断面数据估计方向，但依赖马尔可夫假设，不允许反馈环，结构也常常不唯一；各类模型估计的都是统计依赖。",
+     "ready": true,
+     "duration": 444.2,
+     "size": 48967021,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L9-04.mp4"
     },
     {
      "id": "L9-05",
      "ep": 5,
-     "title": "中心性：核心症状、预期影响力与桥症状",
+     "title": "中心性指标",
      "full_title": "中心性：核心症状、预期影响力与桥症状",
      "ppt": "25–30",
      "content": "强度、紧密度与介数；核心症状与边缘症状；考虑负边的预期影响力；桥中心性与共病；节点可预测性",
-     "points": "",
-     "ready": false
+     "points": "强度是边权绝对值之和，紧密度和介数要先把 1/|w| 当作距离；同一个网络里三个指标的排序可以不同，紧密度和介数在症状网络中往往不稳定；有负边时用带符号相加的预期影响力；桥中心性只看连向其他症状群的边，用来理解共病；可预测性反过来问一个症状能被邻居解释多少。",
+     "ready": true,
+     "duration": 433.7,
+     "size": 52148382,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L9-05.mp4"
     },
     {
      "id": "L9-06",
      "ep": 6,
-     "title": "网络连接性与稳健性检验",
+     "title": "稳健性检验",
      "full_title": "网络连接性与稳健性检验",
      "ppt": "31–34",
      "content": "全局强度与密度；多米诺骨牌类比；边权的 bootstrap 置信区间；case-dropping 与 CS 系数",
-     "points": "",
-     "ready": false
+     "points": "全局强度和密度描述网络整体连接的紧密程度，对应网络理论里的易感与韧性；估计出来的边权和中心性都有抽样误差：用非参数 bootstrap 看每条边的区间，用 case-dropping 算 CS 系数看中心性排序稳不稳；CS 至少 0.25 才解释中心性，最好 0.5 以上；样本小时，“核心症状”很可能是噪声。",
+     "ready": true,
+     "duration": 421.0,
+     "size": 55491707,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L9-06.mp4"
     },
     {
      "id": "L9-07",
      "ep": 7,
-     "title": "动手：bootnet 与 Python",
+     "title": "动手估计网络",
      "full_title": "动手：bootnet 与 Python",
      "ppt": "35–36",
      "content": "用 R 包 bootnet/qgraph 跑完整流程（centralityPlot 用 scale = \"z-scores\"）；用 Python 估计一个小网络",
-     "points": "",
-     "ready": false
+     "points": "在 R 里十几行代码完成“估计—画图—中心性—bootstrap 区间—CS 系数”，centralityPlot 要设 scale = \"z-scores\"；在 Python 里用 GraphicalLassoCV 估计精度矩阵、换算成偏相关，再求强度和预期影响力；交叉验证选 λ 往往比 EBIC 保留更多弱边，正式分析建议用 EBICglasso 并做稳健性检验。",
+     "ready": true,
+     "duration": 389.8,
+     "size": 42245025,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L9-07.mp4"
     },
     {
      "id": "L9-08",
      "ep": 8,
-     "title": "案例一：青少年问题性网络使用",
+     "title": "青少年网络使用",
      "full_title": "案例一：青少年问题性网络使用",
      "ppt": "37–43",
      "content": "Chen 网络成瘾量表；症状网络与五个症状簇；整体核心症状；早、中、晚期的核心症状；研究启示与批判性阅读",
-     "points": "",
-     "ready": false
+     "points": "Liu 等（2022）用 Chen 网络成瘾量表的 26 个条目，估计达到临界分数的中国青少年的问题性网络使用症状网络；同簇条目聚在一起；整体核心症状对应强迫、戒断、耐受；早、中、晚期的核心症状不同；读这类研究要追问稳定性、组间检验、横断面解释和选择偏差。",
+     "ready": true,
+     "duration": 430.7,
+     "size": 86331400,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L9-08.mp4"
     },
     {
      "id": "L9-09",
      "ep": 9,
-     "title": "案例二与十年研究进展",
+     "title": "社会支持与十年",
      "full_title": "案例二与十年研究进展",
      "ppt": "44–49",
      "content": "大学生领悟社会支持与焦虑的桥预期影响；症状网络研究十年发展（Robinaugh 等 2020 综述 363 篇文献，研究最多的是抑郁和 PTSD）；PTSD 与共病研究的发现；网络视角的临床意义；症状网络的控制",
-     "points": "",
-     "ready": false
+     "points": "在 4105 名大学生中，家庭支持对焦虑条目的桥预期影响为负，朋友支持和其他支持为正；桥 EI 为正只表示条件正相关，方向需要纵向或干预研究确认；2008–2018 年共有 363 篇相关文献，研究最多的是抑郁和 PTSD；网络视角把共病落到具体症状上，把干预靶点从疾病细化到症状。",
+     "ready": true,
+     "duration": 438.6,
+     "size": 83887956,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L9-09.mp4"
     },
     {
      "id": "L9-10",
      "ep": 10,
-     "title": "纵向与个体网络：EMA",
+     "title": "纵向与个体网络",
      "full_title": "纵向与个体网络：EMA",
      "ppt": "50–53",
      "content": "从横断面到纵向数据；经验取样时间序列的时间网络、同期网络与个体间网络；时间尺度问题",
-     "points": "",
-     "ready": false
+     "points": "横断面网络回答“人群中哪些症状一起出现”，回答不了“对这个人，此刻的 A 会不会影响下一刻的 B”；经验取样（EMA）记录个体的密集时序，用图形向量自回归同时得到有向的时间网络、无向的同期网络和个体间网络；个体内与个体间的关系甚至可以符号相反；采样间隔决定了能看到什么。",
+     "ready": true,
+     "duration": 428.3,
+     "size": 65947087,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L9-10.mp4"
     },
     {
      "id": "L9-11",
      "ep": 11,
-     "title": "异质性、网络比较与可重复性",
+     "title": "异质性与比较",
      "full_title": "异质性、网络比较与可重复性",
      "ppt": "54–58",
      "content": "平均网络代表谁；网络比较检验（NCT）；跨样本整合与可重复性；与潜变量理论结合；症状严重程度与选择偏差",
-     "points": "",
-     "ready": false
+     "points": "把症状结构不同的亚群合在一起，得到的平均网络可能不代表任何人；两组网络是否不同要用置换检验（NCT），检验整体结构、全局强度和单条边；跨样本复现时，整体结构比单条边和中心性排序可靠；潜变量网络模型让两种视角互补；按总分筛选样本，会让本来无关的症状出现虚假的负相关。",
+     "ready": true,
+     "duration": 428.0,
+     "size": 68336198,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L9-11.mp4"
     },
     {
      "id": "L9-12",
      "ep": 12,
-     "title": "争议与研究检查清单",
+     "title": "争议与清单",
      "full_title": "争议与研究检查清单",
      "ppt": "59–64",
      "content": "中心性是不是干预靶点之争；症状网络研究检查清单；展望；本讲小结、课堂小测与课后任务",
-     "points": "",
-     "ready": false
+     "points": "中心性高的症状未必是最好的干预靶点：横断面无向边没有方向，个体间网络不等于个体内过程，条目内容重叠会抬高中心性，小样本排序不稳定，指标本身借自社会网络；中心性给出的是待检验的干预假设；做研究或读论文时对照一张七项检查清单。",
+     "ready": true,
+     "duration": 432.1,
+     "size": 70782608,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L9-12.mp4"
     }
    ]
   },
@@ -1522,12 +1627,15 @@
     {
      "id": "L10-01",
      "ep": 1,
-     "title": "基因表达调控与 GRN",
+     "title": "认识调控网络",
      "full_title": "基因表达调控与 GRN",
      "ppt": "4–12",
      "content": "从中心法则到基因表达调控；基因调控网络的定义；转录因子与顺式调控元件；枢纽、模块、度分布与稀疏性等拓扑特征；为什么研究 GRN；推断问题：从表达矩阵到网络",
-     "points": "",
-     "ready": false
+     "points": "基因调控网络以基因为节点、以“调控者指向靶基因”的有向带符号关系为边；它有枢纽、模块，出度长尾、入度窄，而且极其稀疏；前几讲都假设网络已知，这一讲要从表达数据把网络推断出来，难点在于两万个基因约有四亿条候选有向边，样本却只有几十到几千个。",
+     "ready": true,
+     "duration": 488.3,
+     "size": 70905591,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L10-01.mp4"
     },
     {
      "id": "L10-02",
@@ -1536,88 +1644,115 @@
      "full_title": "推断用的数据",
      "ppt": "13–19",
      "content": "五类数据；表达矩阵与“大 p 小 n”；群体与单细胞转录组；TF 结合与染色质开放数据；扰动与时间序列；推断方法地图",
-     "points": "",
-     "ready": false
+     "points": "表达谱、单细胞转录组、ChIP-seq、ATAC-seq、扰动与时间序列五类数据，能支持的结论从“关联”到“方向”再到“因果”逐级加强，也越来越贵；表达矩阵基因多、样本少（大p小n），必须靠稀疏假设、正则化和先验；群体数据里的细胞组成会凭空制造共表达。",
+     "ready": true,
+     "duration": 459.7,
+     "size": 68736094,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L10-02.mp4"
     },
     {
      "id": "L10-03",
      "ep": 3,
-     "title": "共表达与 WGCNA",
+     "title": "共表达网络",
      "full_title": "共表达与 WGCNA",
      "ppt": "20–23",
      "content": "相关系数构建共表达网络；WGCNA 的软阈值与拓扑重叠；模块、特征基因与性状关联",
-     "points": "",
-     "ready": false
+     "points": "共表达网络对每对基因算相关系数、超过阈值就连边，简单快速，可以“关联推定”未知基因的功能，但没有方向、只抓线性或单调关系、会被间接关联和离群值骗；WGCNA用软阈值“压弱留强”（β = 6时0.9变0.53、0.5变0.016），用拓扑重叠奖励共享邻居，再用1 − TOM聚类得到模块，以模块特征基因关联临床性状。",
+     "ready": true,
+     "duration": 435.8,
+     "size": 54930256,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L10-03.mp4"
     },
     {
      "id": "L10-04",
      "ep": 4,
-     "title": "偏相关、互信息与 ARACNE/CLR",
+     "title": "去掉间接边",
      "full_title": "偏相关、互信息与 ARACNE/CLR",
      "ppt": "24–27",
      "content": "偏相关去掉间接关联；互信息捕捉非线性关系；ARACNE 的数据处理不等式（DPI）剪枝；CLR 按背景分布校正互信息",
-     "points": "",
-     "ready": false
+     "points": "偏相关在控制其余基因后再看两两关系，链A→B→C→D中A–D的相关0.62、偏相关约0；p > n时要用图LASSO或收缩估计；互信息用熵定义，能看见相关看不见的U形；ARACNE用数据处理不等式在每个三角形里删去最弱的边，代价是可能误删前馈环；CLR把每个互信息值放回两个基因各自的背景分布里看它有多突出。",
+     "ready": true,
+     "duration": 455.1,
+     "size": 68201025,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L10-04.mp4"
     },
     {
      "id": "L10-05",
      "ep": 5,
-     "title": "回归与树模型：GENIE3",
+     "title": "回归与随机森林",
      "full_title": "回归与树模型：GENIE3",
      "ppt": "28–30",
      "content": "每个基因一个预测问题；GENIE3 用随机森林给边打分；GRNBoost2 用于大规模数据",
-     "points": "",
-     "ready": false
+     "points": "把推断拆成p个回归，“谁能预测靶基因，谁就可能调控它”；LASSO让大部分系数为零，正好对应网络稀疏，对其余全部基因回归时系数为零等价于偏相关为零；GENIE3对每个靶基因训练随机森林，以方差下降作边的权重，能抓非线性，但不分激活抑制，方向要靠“只让TF当调控者”的先验；GRNBoost2换成梯度提升树，可处理几十万个细胞，是SCENIC的第一步。",
+     "ready": true,
+     "duration": 441.2,
+     "size": 61327677,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L10-05.mp4"
     },
     {
      "id": "L10-06",
      "ep": 6,
-     "title": "动手：谁找对了边",
+     "title": "谁找对了边",
      "full_title": "动手：谁找对了边",
      "ppt": "31–32",
      "content": "在已知真值的小调控网络模拟数据上，比较相关网络、互信息网络与 DPI 剪枝各找对了几条边",
-     "points": "",
-     "ready": false
+     "points": "在已知真值（A→B线性、B→C为U形、B⊣D、D→E、F无关、500个样本）的模拟数据上，相关网络找到3/4条真边、漏掉U形的B–C（r = −0.11，互信息0.47），并多出3条间接边；互信息网络4/4全中但多出5条间接边；加上DPI剪枝后正好剩下4条真边；独立基因F的互信息约0.04–0.06，正是8×8分箱估计约0.049的正偏差。",
+     "ready": true,
+     "duration": 439.1,
+     "size": 43808616,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L10-06.mp4"
     },
     {
      "id": "L10-07",
      "ep": 7,
-     "title": "布尔网络、线性与马尔可夫模型",
+     "title": "布尔与线性模型",
      "full_title": "布尔网络、线性与马尔可夫模型",
      "ppt": "33–37",
      "content": "布尔网络的开关式调控逻辑；吸引子与细胞类型；线性模型；一阶线性马尔可夫模型",
-     "points": "",
-     "ready": false
+     "points": "布尔网络让每个基因只取0或1，用与、或、非描述调控；三基因相互抑制开关的8个状态最终落入3个吸引子——两个不动点对应两种细胞类型，一个周期吸引子来自同步更新；线性模型让下一时刻的表达等于当前表达的加权和，权重矩阵本身就是有向带符号的网络，本质是向量自回归与格兰杰因果；一阶马尔可夫形式C(t) = J·C(t−1)与之同形，k阶时参数约k·n²个。",
+     "ready": true,
+     "duration": 436.1,
+     "size": 41725430,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L10-07.mp4"
     },
     {
      "id": "L10-08",
      "ep": 8,
-     "title": "贝叶斯网络与动态贝叶斯网络",
+     "title": "贝叶斯网络",
      "full_title": "贝叶斯网络与动态贝叶斯网络",
      "ppt": "38–39",
      "content": "贝叶斯网络的条件独立结构与方向；动态贝叶斯网络用时间展开处理反馈环",
-     "points": "",
-     "ready": false
+     "points": "贝叶斯网络用有向无环图表示条件依赖，联合分布分解为“每个基因给定父节点的条件分布”之积，四个二值基因的参数从15个降到9个；共同调控者让两个靶基因相关（示例r = 0.64），给定调控者后独立；结构学习靠“打分 + 搜索”，有向无环图的个数随节点数超指数增长（10个节点约4.2 × 10¹⁸个）；观测数据只能确定到马尔可夫等价类，链与分叉分不开，只有对撞结构定得下方向；DAG不允许环，动态贝叶斯网络按时间展开来表示反馈。",
+     "ready": true,
+     "duration": 428.0,
+     "size": 51468155,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L10-08.mp4"
     },
     {
      "id": "L10-09",
      "ep": 9,
-     "title": "微分方程与随机微分方程",
+     "title": "微分方程模型",
      "full_title": "微分方程与随机微分方程",
      "ppt": "40–43",
      "content": "常微分方程模型；Hill 函数与拨动开关（Hill 系数 n）；随机微分方程加入噪声；随机方程推断的三条经验",
-     "points": "",
-     "ready": false
+     "points": "微分方程把表达变化率写成“产生减降解”，产生速率用Hill函数描述，Hill系数n越大越像开关（n = 4时调控者从θ/2到2θ，产出从0.06升到0.94）；两个相互抑制的基因（α = 5，n = 2）有两个稳态(4.79, 0.21)和(0.21, 4.79)，中间的对称点1.52是鞍点，初值稍偏就走向不同命运；没有协同性（n = 1）就没有开关；随机微分方程加入分子噪声，同一起点的细胞随机分向两种命运；推断时要稀疏、保持连续、采样够密。",
+     "ready": true,
+     "duration": 448.6,
+     "size": 45105323,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L10-09.mp4"
     },
     {
      "id": "L10-10",
      "ep": 10,
-     "title": "单细胞推断：SCENIC、拟时序与 CellOracle",
+     "title": "单细胞推断",
      "full_title": "单细胞推断：SCENIC、拟时序与 CellOracle",
      "ppt": "44–49",
      "content": "单细胞数据的机会与挑战；SCENIC 从共表达到调控子；基于拟时序的推断；CellOracle 在计算机里做转录因子扰动（斑马鱼中实验验证）；推断方法总对比",
-     "points": "",
-     "ready": false
+     "points": "单细胞数据细胞多、可分细胞类型、可排拟时序，但大量零值会压低相关（模拟中六成零值时r从0.73降到约0.2）；SCENIC三步——GRNBoost2找共表达靶基因、RcisTarget按基序剪枝成调控子、AUCell给每个细胞打调控子活性；拟时序方法沿发育轨迹看“谁先变”，但BEELINE发现不依赖拟时序的方法往往更准；CellOracle结合ATAC先验与簇内回归，在网络上模拟敲除，斑马鱼中预测的noto表型被实验证实；没有一种方法全面最好，先用关联方法全基因组筛选，再在小网络上做动力学建模。",
+     "ready": true,
+     "duration": 430.0,
+     "size": 54917553,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L10-10.mp4"
     },
     {
      "id": "L10-11",
@@ -1626,8 +1761,11 @@
      "full_title": "评价与应用",
      "ppt": "50–60",
      "content": "怎样评价推断结果（AUPR、早期精度）；DREAM5 群体智慧；BEELINE 单细胞基准；间接效应与因果性难题；寻找主调控因子与药物靶点；总结与展望、课堂小测与课后任务",
-     "points": "",
-     "ready": false
+     "points": "推断结果用金标准评价，真边极少时看AUPR和早期精度，比AUROC更实在（手算例：AUPR 0.72，是随机的2.4倍）；DREAM5发现没有全面最好的方法，多种方法排名取平均的“群体智慧”最稳；BEELINE发现单细胞推断仍接近随机水平；相关不等于调控，因果要靠干预与时间；推断出的网络可用来找主调控因子和干预靶点；最后回顾整门课：从网络基础到基因调控网络。",
+     "ready": true,
+     "duration": 454.8,
+     "size": 50981296,
+     "src": "https://github.com/zxzok/bionetwork/releases/download/lecture-videos/L10-11.mp4"
     }
    ]
   }
